@@ -1,1 +1,8 @@
 2017.2-Grupo5
+Bem vindo ao meRepresenta!
+
+## Equipe 
+
+|Nome|GitHub|
+|----|------|
+|Julliana do Couto Almeida|[@Jullianaa](https://github.com/Jullianaa)|
