@@ -12,7 +12,7 @@
 ### Artefatos de Gestão
 - [Termo de Abertura]()
 - [Orçamento]()
-- [Estrutura Analítica do Projeto]()
+- [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 - [Cronograma]()
 
 # Release 2
