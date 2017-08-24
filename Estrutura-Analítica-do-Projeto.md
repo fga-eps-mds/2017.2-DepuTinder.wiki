@@ -1,1 +1,1 @@
-![EAP Versão Inicial](http://imgur.com/rrYwEMw)
+![EAP Versão Inicial](http://imgur.com/a/DEoVa)
