@@ -10,8 +10,9 @@
 - [Protótipo]()
 
 ### Artefatos de Gestão
-- 
-- 
-- 
+- [Termo de Abertura]()
+- [Orçamento]()
+- [Estrutura Analítica do Projeto]()
+- [Cronograma]()
 
 # Release 2
