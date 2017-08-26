@@ -21,3 +21,6 @@
 ### 1.3. Identificar partes interessadas: Saídas
 
 	1.3.1. Registro das partes interessadas
+| Interessado                         | Cargo                | Papel no Projeto     |
+|-------------------------------------|----------------------|----------------------|
+|Julliana do Couto Almeida | Gerente              | Gerente do Projeto   |
