@@ -10,7 +10,7 @@
 
 	1.1.4. Ativos de processos organizacionais
 
-1.2. Identificar partes interessadas: Ferramentas e técnicas
+### 1.2. Identificar partes interessadas: Ferramentas e técnicas
 
 	1.2.1. Análise de partes interessadas
 
@@ -18,6 +18,6 @@
 
 	1.2.3. Reuniões
 
-1.3. Identificar partes interessadas: Saídas
+### 1.3. Identificar partes interessadas: Saídas
 
 	1.3.1. Registro das partes interessadas
