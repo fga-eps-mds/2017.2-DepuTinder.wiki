@@ -1,9 +1,12 @@
+## Histórico de versão
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
 |1.1         | 26/08/2017 | Criação do Documento                                           | Julliana|
 |1.2         | 26/08/2017 | Objetivos, Equipe do projeto                                   | Julliana|
-## 1. Identificar partes interessadas
+## Objetivos do documento
+Os projetos em geral tem partes interessadas que podem afetar o projeto de alguma maneira pode ser com positivamente ou negativamente. Esse projeto por exemplo, tem como uma de suas cliente uma design gráfica, o que agrega muito valor na perspectiva de aumentar a usabilidade. O papel do gerente de projetos é identificar e gerenciar essas partes interessadas e esse documento visa auxiliá-los nessa questão.
 
+## 1. Identificar partes interessadas
 ### 1.1. Identificar partes interessadas: entrada
 	1.1.1. Termo de abertura do projeto
 
