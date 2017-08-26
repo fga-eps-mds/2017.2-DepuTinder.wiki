@@ -1,7 +1,7 @@
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
-|0.1         | 01/09/2016 | Criação do Documento                                           | Julliana|
-|0.2         | 03/09/2016 | Objetivos, Equipe do projeto                                   | Julliana|
+|1.1         | 26/08/2017 | Criação do Documento                                           | Julliana|
+|1.2         | 26/08/2017 | Objetivos, Equipe do projeto                                   | Julliana|
 ## 1. Identificar partes interessadas
 
 ### 1.1. Identificar partes interessadas: entrada
