@@ -8,3 +8,4 @@ Bem vindo ao meRepresenta!
 |----|------|
 |Julliana do Couto Almeida|[@Jullianaa](https://github.com/Jullianaa)|
 |Tulio Alves Coelho|[@tulioc](https://github.com/tulioc)|
+|Ricardo Lima Canela|[@ricardocanela](https://github.com/ricardocanela)|
