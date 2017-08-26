@@ -2,7 +2,7 @@
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
 |1.1         | 26/08/2017 | Criação do Documento                                           | Julliana|
-|1.2         | 26/08/2017 | Objetivos, Equipe do projeto                                   | Julliana|
+|1.2         | 26/08/2017 | Objetivos                                                      | Julliana|
 ## Objetivos do documento
 Os projetos em geral tem partes interessadas que podem afetar o projeto de alguma maneira pode ser com positivamente ou negativamente. Esse projeto por exemplo, tem como uma de suas cliente uma design gráfica, o que agrega muito valor na perspectiva de aumentar a usabilidade. O papel do gerente de projetos é identificar e gerenciar essas partes interessadas e esse documento visa auxiliá-los nessa questão.
 
