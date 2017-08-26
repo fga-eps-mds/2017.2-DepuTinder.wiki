@@ -2,7 +2,7 @@
 
 Bem vindo ao meRepresenta!
 
-## Equipe 
+## Equipe de GPP
 
 |Nome|GitHub|
 |----|------|
@@ -10,3 +10,15 @@ Bem vindo ao meRepresenta!
 |Tulio Alves Coelho|[@tulioc](https://github.com/tulioc)|
 |Ricardo Lima Canela|[@ricardocanela](https://github.com/ricardocanela)|
 |Gustavo Vieira Braz Gonçalves|[@gustavo2795](https://github.com/gustavo2795)|
+
+## Equipe de MDS
+
+|Nome|GitHub|
+|----|------|
+|Amanda Emily Muniz de Menezes|[@AmandaMuniz](https://github.com/AmandaMuniz)|
+|Byron Kamal Barreto Correa|[@byronkamal](https://github.com/byronkamal)|
+|Calebe Rios de Sousa Mendes|[@CalebeRios](https://github.com/CalebeRios)|
+|Gustavo Soares Inácio|[@gustavosinacio](https://github.com/gustavosinacio)|
+|Luciana Ribeiro Lins de Albuquerque|[@lucianaribeiro](https://github.com/lucianaribeiro)|
+|Pedro Daniel Carvalho Matias|[@pdaniel37](https://github.com/pdaniel37)|
+|Vítor Cardoso Xoteslem|[@vitorcx](https://github.com/vitorcx)|
