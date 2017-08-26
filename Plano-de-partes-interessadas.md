@@ -23,4 +23,20 @@
 	1.3.1. Registro das partes interessadas
 | Interessado                         | Cargo                | Papel no Projeto     |
 |-------------------------------------|----------------------|----------------------|
-|Julliana do Couto Almeida | Gerente              | Gerente do Projeto   |
+Carla Silva Rocha Aguiar|Orientadora e avaliadora do Projeto e do Produto|Acompanhar e supervisionar o projeto e o produto
+João Paulo Ribeiro|Couch|Acompanha e auxilia a equipe
+Elida|Cliente|Apontar os principais requisitos do projeto e validá-los
+Marcela|Cliente|Apontar os principais requisitos do projeto e validá-los
+Silvia|Cliente|Apontar os principais requisitos do projeto e validá-los
+Julliana do Couto Almeida|Gerente              | Gerente do Projeto   |
+Tulio Coelho|Gerente              | Gerente do Projeto   |
+Gustavo Braz|Gerente              | Gerente do Projeto   |
+Ricardo Canela|Gerente              | Gerente do Projeto   |
+Augusto Moreno Vilarins|Gerente              | Gerente do Projeto   |
+Calebe Rios|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
+Amanda Muniz|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
+Luciana Albuquerque|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
+Gustavo Inácio|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
+Byron Kamal|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
+Vitor Cardoso|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
+Pedro Daniel|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
