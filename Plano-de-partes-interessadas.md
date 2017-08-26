@@ -1,6 +1,6 @@
-### 1.identificar partes interessadas
+## 1. Identificar partes interessadas
 
-1.1. Identificar partes interessadas: entrada 
+### 1.1. Identificar partes interessadas: entrada 
 
 	1.1.1. Termo de abertura do projeto
 
