@@ -24,7 +24,7 @@
 | Interessado                         | Cargo                | Papel no Projeto     |
 |-------------------------------------|----------------------|----------------------|
 Carla Silva Rocha Aguiar|Orientadora e avaliadora do Projeto e do Produto|Acompanhar e supervisionar o projeto e o produto
-João Paulo Ribeiro|Couch|Acompanha e auxilia a equipe
+João Paulo Ribeiro|Coach|Acompanha e auxilia a equipe
 Elida|Cliente|Apontar os principais requisitos do projeto e validá-los
 Marcela|Cliente|Apontar os principais requisitos do projeto e validá-los
 Silvia|Cliente|Apontar os principais requisitos do projeto e validá-los
