@@ -1,12 +1,12 @@
 ## 1. Objetivo
 ## 2. Planejar o gerenciamento dos recursos humanos
-## 2.1. Planejar o gerenciamento dos recursos humanos: entrada
+### 2.1. Planejar o gerenciamento dos recursos humanos: entrada
 * Plano de gerenciamento de projeto
 * Requisitos de recursos das atividades
-## 2.2. Planejar o gerenciamento dos recursos humanos: ferramentas e técnicas
+### 2.2. Planejar o gerenciamento dos recursos humanos: ferramentas e técnicas
 * Matriz de responsabilidades
 * Networking
-## 2.3. Planejar o gerenciamento dos recursos humanos: saídas
+### 2.3. Planejar o gerenciamento dos recursos humanos: saídas
 ### Plano de gerenciamento de recursos humanos
 * Papéis e responsabilidades
 * Organogramas do projeto.
