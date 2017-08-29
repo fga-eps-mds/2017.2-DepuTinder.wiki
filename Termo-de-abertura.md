@@ -26,11 +26,20 @@ Data|Versão|Descrição|Responsável
 
 ----
 
-<p align="justify">&emsp;&emsp;Nesse tópico será abordado as principais características do produto Me Representa.
+<p align="justify">&emsp;&emsp;Nesse tópico será abordado as principais características do produto Me Representa.</p>
 
 #### 3.1 Descrição do problema
 
 <p align="justify">&emsp;&emsp;Esse projeto tem o propósito de resolver a falta de representatividade política, conforme ilustrado na figura 1.
 <br>
-![Figura1](https://github.com/gustavo2795/EDA/Termo_de_abertura.doc.png)
+(adicionar figura aqui)
+<br>
+Os problemas apresentados no fishbone podem ser vistos com mais detalhes abaixo:<br>
+1.Voto inconsciente<br>
+&emsp;&emsp;a. Pessoas elegem deputados que não tem afinidade ideológica.<br>
+&emsp;&emsp;b. Pessoas não sabem de fato o que o deputado apoiado representa.<br>
+&emsp;&emsp;c. Pessoas votam em deputados por vínculos afetivos.<br>
+&emsp;&emsp;d. Pessoas não lembram em quem votaram.<br>
+2.Não entendem as ideologias do partido.<br>
+&emsp;&emsp;a. Voto indireto.<br>
 
