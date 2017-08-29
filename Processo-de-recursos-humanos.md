@@ -7,7 +7,7 @@
 * Matriz de responsabilidades
 * Networking
 ### 2.3. Planejar o gerenciamento dos recursos humanos: saídas
-### Plano de gerenciamento de recursos humanos
+[Plano de gerenciamento de recursos humanos](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 * Papéis e responsabilidades
 * Organogramas do projeto.
 * Plano de gerenciamento de pessoal
