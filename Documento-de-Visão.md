@@ -66,7 +66,8 @@ Data|Versão|Descrição|Autores
 Figura 1. Tabela com resultado da pesquisa com a porcentagem de pessoas que não se sentem representadas pelos atuais políticos brasileiros.
 <br><br>
 <p align="justify">&emsp;&emsp;O software deve ser capaz de sistematizar as votações realizadas na Câmara e no Senado Federal para traçar o perfil dos candidatos, de forma que o usuário possa encontrar o representante governamental que melhor se assemelha ao seu posicionamento político. O aplicativo deve ainda exibir uma lista com informações sobres esses candidatos, visando ser totalmente imparcial. Através da sistematização das informações, o usuário poderá ter um acesso facilitado das informações, e de acordo com o gráfico abaixo, podemos ver um grande interesse nessa área.</p>
-<br><br>
+
+<br><b>
 ![Figura2](https://user-images.githubusercontent.com/1852287/29799229-97e2378c-8c38-11e7-9158-7db4aab3494d.png)
 
 Figura 2. Tabela que mostra a porcentagem de pessoas que se interessam pela aplicação.
