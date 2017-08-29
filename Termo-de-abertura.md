@@ -42,4 +42,54 @@ Os problemas apresentados no fishbone podem ser vistos com mais detalhes abaixo:
 &emsp;&emsp;d. Pessoas não lembram em quem votaram.<br>
 2.Não entendem as ideologias do partido.<br>
 &emsp;&emsp;a. Voto indireto.<br>
+&emsp;&emsp;b. Não se sabe quem são os deputados que entram por tabela.<br>
+&emsp;&emsp;c. Não saber quais as alianças estabelecidas por um deputado.<br>
+3.Não sabe o que o deputado eleito está apoiando. <br>
+4.Não sabe  se ele cumpriu as promessas.<br>
+5.Não há estímulo para a participação da sociedade na política em geral.<br></p>
+
+#### 3.2 Restrições do projeto
+1. O Sistema deve ser implementado utilizando a linguagem Python com o framework para desenvolvimento web Django.<br>
+2. O sistema deve ser um Web-Site, e deve oferecer suporte aos browsers Google Chrome, Mozilla Firefox, Safari, Internet Explorer. Além disso, o Web-Site deverá ser responsivo, podendo assim ser visualizado nas plataformas mobile de maneira visual agradável para o usuário.<br>
+3. O projeto tem um prazo fixo para ser desenvolvido, pois será desenvolvido por alunos de uma disciplina com duração fixa.<br>
+
+### 4. Motivação
+
+<p align="justify">&emsp;&emsp;Ao chegar o período de votações, muitos cidadãos se veem obrigados a eleger alguém que os represente no cenário político e acabam não sabendo em quem votar, algumas vezes por falta de conhecimento sobre a real atuação e pensamento de cada político.
+Existem muitos senadores e deputados, mas em quem votar? A motivação desse projeto surgiu devido a necessidade de existir um suporte para escolher políticos baseado nos votos em leis feitos por eles e o pensamento do eleitor, a fim de identificar quem melhor representa o cidadão.</p>
+
+### 5. Riscos
+
+<p align="justify">&emsp;&emsp;1. Capacitação técnica.<br>
+A tecnologia Python Django é nova para a maioria dos membros da equipe e isso pode trazer alguma dificuldade na produção.<br>
+&emsp;&emsp;2. Recursos.<br>
+Em relação a recursos externos, há o risco de os recursos necessários para a confecção da aplicação (tais como dados sobre os políticos e seus votos nas sessões) não serem disponibilizados, impossibilitando, assim, a utilização da aplicação.<br>
+&emsp;&emsp;3. Desistência de Aluno.<br>
+Como o projeto está no contexto de disciplinas de graduação, caso algum aluno desista, isso pode trazer dificuldades à equipe.<br>
+&emsp;&emsp;4. Prazo de Entrega Fixo.<br>
+Como o prazo de entrega não é negociável, atrasos no cronograma podem trazer dificuldades.<br></p>
+
+### 6. Resumo do Cronograma de Marcos
+
+<p align="justify">&emsp;&emsp;Este projeto possui dois marcos principais de entrega do produto: Release 1 e Release 2.</p>
+
+Data|Entrega
+:---:|:------:
+16/09/2017 - Release 1|Toda documentação e versão inicial do produto.
+14/12/2017 - Release 2|Todas as funcionalidades concluídas e documentação finalizada.
+
+### 7. Resumo do orçamento
+
+#### 7.1 Custos com Recursos Humanos
+
+<p align="justify">&emsp;&emsp;O cálculo hora/aluno foi feito com base no Relatório de Gestão do ano de 2016 da UnB, onde é indicado o custo anual de R$ 11.020,00 para cada aluno. Levando em conta que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos para ser concluído, chegamos ao total de 720 horas anuais.<br><br>
+Custo médio por aluno/hora:<br>
+((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) ** ((R$ 11.020,00) ÷ ((240 ÷ 5 ) × 15)) = aproximadamente R$ 15 /h<br><br>
+Este valor serviu para estimarmos o custo da mão de obra, o cálculo foi feito utilizando a seguinte fórmula: 10hrs/semana × R$ 15/hr × 13 pessoas da equipe. Assim teremos que o custo por semana com mão de obra é de R$ 1.950,00.</p>
+
+
+
+
+
+
 
