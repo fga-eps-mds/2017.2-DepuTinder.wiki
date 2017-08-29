@@ -55,10 +55,14 @@ Os problemas apresentados no fishbone podem ser vistos com mais detalhes abaixo:
 
 ### 4. Motivação
 
+----
+
 <p align="justify">&emsp;&emsp;Ao chegar o período de votações, muitos cidadãos se veem obrigados a eleger alguém que os represente no cenário político e acabam não sabendo em quem votar, algumas vezes por falta de conhecimento sobre a real atuação e pensamento de cada político.
 Existem muitos senadores e deputados, mas em quem votar? A motivação desse projeto surgiu devido a necessidade de existir um suporte para escolher políticos baseado nos votos em leis feitos por eles e o pensamento do eleitor, a fim de identificar quem melhor representa o cidadão.</p>
 
 ### 5. Riscos
+
+----
 
 <p align="justify">&emsp;&emsp;1. Capacitação técnica.<br>
 A tecnologia Python Django é nova para a maioria dos membros da equipe e isso pode trazer alguma dificuldade na produção.<br>
@@ -71,6 +75,8 @@ Como o prazo de entrega não é negociável, atrasos no cronograma podem trazer 
 
 ### 6. Resumo do Cronograma de Marcos
 
+----
+
 <p align="justify">&emsp;&emsp;Este projeto possui dois marcos principais de entrega do produto: Release 1 e Release 2.</p>
 
 Data|Entrega
@@ -79,6 +85,8 @@ Data|Entrega
 14/12/2017 - Release 2|Todas as funcionalidades concluídas e documentação finalizada.
 
 ### 7. Resumo do orçamento
+
+----
 
 #### 7.1 Custos com Recursos Humanos
 
@@ -97,6 +105,8 @@ Este valor serviu para estimarmos o custo da mão de obra, o cálculo foi feito 
 Recursos Humanos + Equipamentos e Serviços = R$ 31.824,00 + R$ 52.728,00 = R$ 84.552,00</p>
 
 ### 8. Interessados
+
+----
 
 <p align="justify">&emsp;&emsp;O aplicativo poderá ser utilizado por qualquer cidadão brasileiro com acesso a um dispositivo com internet.<br><br>
 &emsp;&emsp;Equipe de Gerência de Projetos e Portifólio de Software.<br>
