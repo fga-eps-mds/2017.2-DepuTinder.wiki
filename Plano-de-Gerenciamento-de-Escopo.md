@@ -1,5 +1,7 @@
 # MeRepresenta
 
+#### Histórico de versão
+
 Data|Versão|Descrição|Responsável
 :---:|:------:|:-----:|:------:
 26/08/2017|1.0|Criação da estrutura do documento|Gustavo Braz
