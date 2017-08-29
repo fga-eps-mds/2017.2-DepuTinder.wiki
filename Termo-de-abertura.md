@@ -27,3 +27,7 @@ Data|Versão|Descrição|Responsável
 ----
 
 <p align="justify">&emsp;&emsp;Nesse tópico será abordado as principais características do produto Me Representa.
+
+#### 3.1 Descrição do problema
+
+<p align="justify">&emsp;&emsp;Esse projeto tem o propósito de resolver a falta de representatividade política, conforme ilustrado na figura 1. </p>
