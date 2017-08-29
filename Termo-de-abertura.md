@@ -35,22 +35,22 @@ Data|Versão|Descrição|Responsável
 (adicionar figura aqui)
 <br>
 Os problemas apresentados no fishbone podem ser vistos com mais detalhes abaixo:<br>
-1.Voto inconsciente<br>
+1. Voto inconsciente<br>
 &emsp;&emsp;a. Pessoas elegem deputados que não tem afinidade ideológica.<br>
 &emsp;&emsp;b. Pessoas não sabem de fato o que o deputado apoiado representa.<br>
 &emsp;&emsp;c. Pessoas votam em deputados por vínculos afetivos.<br>
 &emsp;&emsp;d. Pessoas não lembram em quem votaram.<br>
-2.Não entendem as ideologias do partido.<br>
+2. Não entendem as ideologias do partido.<br>
 &emsp;&emsp;a. Voto indireto.<br>
 &emsp;&emsp;b. Não se sabe quem são os deputados que entram por tabela.<br>
 &emsp;&emsp;c. Não saber quais as alianças estabelecidas por um deputado.<br>
-3.Não sabe o que o deputado eleito está apoiando. <br>
-4.Não sabe  se ele cumpriu as promessas.<br>
-5.Não há estímulo para a participação da sociedade na política em geral.<br></p>
+3. Não sabe o que o deputado eleito está apoiando. <br>
+4. Não sabe  se ele cumpriu as promessas.<br>
+5. Não há estímulo para a participação da sociedade na política em geral.<br></p>
 
 #### 3.2 Restrições do projeto
-<p align="justify">1. O Sistema deve ser implementado utilizando a linguagem Python com o framework para desenvolvimento web Django.<br>
-2. O sistema deve ser um Web-Site, e deve oferecer suporte aos browsers Google Chrome, Mozilla Firefox, Safari, Internet Explorer. Além disso, o Web-Site deverá ser responsivo, podendo assim ser visualizado nas plataformas mobile de maneira visual agradável para o usuário.<br>
+<p align="justify">1. O Sistema deve ser implementado utilizando a linguagem Python com o framework para desenvolvimento web Django.<br><br>
+2. O sistema deve ser um Web-Site, e deve oferecer suporte aos browsers Google Chrome, Mozilla Firefox, Safari, Internet Explorer. Além disso, o Web-Site deverá ser responsivo, podendo assim ser visualizado nas plataformas mobile de maneira visual agradável para o usuário.<br><br>
 3. O projeto tem um prazo fixo para ser desenvolvido, pois será desenvolvido por alunos de uma disciplina com duração fixa.<br></p>
 
 ### 4. Motivação
@@ -86,6 +86,31 @@ Data|Entrega
 Custo médio por aluno/hora:<br>
 ((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) ** ((R$ 11.020,00) ÷ ((240 ÷ 5 ) × 15)) = aproximadamente R$ 15 /h<br><br>
 Este valor serviu para estimarmos o custo da mão de obra, o cálculo foi feito utilizando a seguinte fórmula: 10hrs/semana × R$ 15/hr × 13 pessoas da equipe. Assim teremos que o custo por semana com mão de obra é de R$ 1.950,00.</p>
+
+#### 7.2 Custos com equipamentos e Serviços
+
+<p align="justify">&emsp;&emsp;Somando os valores das aquisições cada integrante, transporte e locação de espaço, temos um custo total de R$ 59.747, 65. O cálculo mais detalhado pode ser encontrado no Plano de Gerenciamento de Custos.</p>
+
+#### 7.3 Estimativa
+
+<p align="justify">&emsp;&emsp;O custo total estimado consiste no somatório entre os custos de Recursos Humanos e Equipamentos e serviços, o resultado é expresso pela fórmula abaixo:<br><br>
+Recursos Humanos + Equipamentos e Serviços = R$ 31.824,00 + R$ 52.728,00 = R$ 84.552,00</p>
+
+### 8. Interessados
+
+<p align="justify">&emsp;&emsp;O aplicativo poderá ser utilizado por qualquer cidadão brasileiro com acesso a um dispositivo com internet.<br>
+Equipe de Gerência de Projetos e Portifólio de Software.<br>
+Esta equipe é formada por alunos de graduação de Engenharia de Software da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portifólio de Software.<br>
+
+Nome|Email|Github
+:---:|:------:|:------:
+Ricardo Lima Canela|ricardolimacanela@gmail.com|ricardocanela
+Gustavo Vieira Braz|gustavo.unb27@gmail.com|gustavo2795
+Juliana Almeida|julliana.coutoalmeida@gmail.com|jullianaa
+Tulio|tulioopc@gmail.com|tulioc
+
+
+
 
 
 
