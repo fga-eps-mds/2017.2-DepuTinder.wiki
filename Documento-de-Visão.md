@@ -6,14 +6,14 @@
 
 Data|Versão|Descrição|Autores
 :---:|:------:|:-----:|:------:
-18/08/2017|0.0|Criação do Documento|Vítor Cardoso, Amanda Menezes, Luciana Albuquerque, Byron Kamal, Calebe Rios
-19/08/2017|1.1|Seção 1 feita|Gustavo Inácio
-19/08/2017|1.2|Seções 1.1 e 2.2 feitas|Luciana Ribeiro
-19/08/2017|1.3|Seções 1.3 e 2.1 feitas|Byron Kamal
-19/08/2017|1.4|Seções 1.4, 3.1 e 3.2 feitas|Calebe Rios
-22/08/2017|1.5|Revisão e ajustes do item 1 ao item 3.2|Amanda Muniz
-23/08/2017|1.6|Revisão, ajustes e criação dos itens 1.1, 3.3, 3.5|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Luciana Ribeiro, Vítor Cardoso
-24/08/2017|1.7|Revisão, ajustes e criação dos itens 4 ao 8|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Luciana Ribeiro e Vítor Cardoso
+18/08/2017|1.0|Criação do Documento|Vítor Cardoso, Amanda Menezes, Luciana Albuquerque, Byron Kamal, Calebe Rios
+19/08/2017|1.1|Seções 1.2, 1.3, 1.4, 2.1, 2.2, 3.1 e 3.2 feitas|Gustavo Inácio, Luciana Ribeiro, Byron Kamal, Calebe Rios
+22/08/2017|1.2|Revisão e ajustes do item 1 ao item 3.2|Amanda Muniz
+23/08/2017|1.3|Revisão, ajustes e criação dos itens 1.1, 3.3, 3.5|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Luciana Ribeiro, Vítor Cardoso
+24/08/2017|1.4|Revisão, ajustes e criação dos itens 4 ao 8|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Luciana Ribeiro e Vítor Cardoso
+26/08/2017|1.5|Seção 4.3 feita|Calebe Rios
+27/08/2017|1.6|Revisão e ajustes|Amanda Muniz
+28/08/2017|1.7|Revisão e ajustes dos itens 7 e 8|Amanda Muniz, Byron Kamal, Calebe Rios e Vitor Cardoso
 
 ## Sumário
 
@@ -22,9 +22,9 @@ Data|Versão|Descrição|Autores
   1.2. [Definições, Acrônimos e Abreviações](#12-definições-acrônimos-e-abreviações)  
   1.3. [Visão Geral do Documento](#13-visão-geral-do-documento)  
 2. [Posicionamento](#2-posicionamento)  
-  2.1. [Descrição do Problema](#21-1descrição-do-problema)  
+  2.1. [Descrição do Problema](#21-descrição-do-problema)  
   2.2. [Sentença de Posição do Produto](#22-sentença-de-posição-do-produto)  
-3. [Descrições do Envolvidos e dos Usuários](#3-descrições-do-envolvidos-e-dos-usuários)  
+3. [Descrições dos Envolvidos e dos Usuários](#3-descrições-dos-envolvidos-e-dos-usuários)  
   3.1. [Resumo dos Envolvidos](#31-resumo-dos-envolvidos)  
   3.2. [Resumo dos Usuários](#32-resumo-dos-usuários)  
   3.3. [Ambiente do Usuário](#33-ambiente-do-usuário)  
@@ -35,44 +35,59 @@ Data|Versão|Descrição|Autores
 &nbsp;&nbsp;&nbsp;&nbsp;3.5.3. [Candidaturas](#353-candidaturas)  
 4. [Visão Geral do Produto](#4-visão-geral-do-produto)  
   4.1. [Perspectiva do Produto](#41-perspectiva-do-produto)  
-  4.2. [Resumo dos Recursos](#42-resumo-dos-recursos)  
-  4.3. [Licenciamento e Instalação](#44-licenciamento-e-instalação)  
+  4.2. [Licenciamento](#42-licenciamento)  
 5. [Requisitos](#5-requisitos)  
-  5.1. [Login integrado ao Google e Facebook](#51-login-integrado-ao-google-e-facebook)  
-  5.2. [Questionário para definição de perfil do eleitor](#52-questionário-para-definição-de-perfil-do-eleitor)  
-  5.3. [Lista com ranking de candidatos](#53-lista-com-ranking-de-candidatos)  
-  5.4. [Link para informações sobre as votações](#54-link-para-informações-sobre-as-votações)  
-  5.5. [Segurança e privacidade](#55-segurança-e-privacidade)  
+  5.1. [Facilidade na obtenção das informações reunidas](#51-facilidade-na-obtenção-das-informações-reunidas)  
+  5.2. [Imparcialidade nas informações obtidas](#52-imparcialidade-nas-informações-obtidas)  
+  5.3. [Acompanhamento dos representantes escolhidos](#53-acompanhamento-dos-representantes-escolhidos)  
+  5.4. [Auxílio na decisão de voto dos eleitores brasileiros](#54-auxílio-na-decisão-de-voto-dos-eleitores-brasileiros)  
 6. [Restrições](#6-restrições)  
   6.1. [Restrições de escopo](#61-restrições-de-escopo)  
   6.2. [Restrições do sistema](#62-restrições-do-sistema)  
 7. [Intervalos de Qualidade](#7-intervalos-de-qualidade)  
-  7.1. [Padrões Aplicáveis](#71-padrões-aplicáveis)  
-  7.2. [Requisitos do Sistema](#72-requisitos-do-sistema)  
-  7.3. [Requisitos de Desempenho](#73-requisitos-de-desempenho)  
+  7.1. [Requisitos do Sistema](#71-requisitos-do-sistema)  
+  7.2. [Requisitos de Desempenho](#72-requisitos-de-desempenho)  
+  7.3. [Requisitos de Usabilidade](#73-requisitos-de-usabilidade)  
 8. [Precedência e Prioridade](#8-precedência-e-prioridade)  
 9. [Bibliografia](#9-bibliografia)  
 
 ### 1. Introdução
+
 ----
-<p align="justify">&emsp;&emsp;O seguinte documento especifica de maneira geral as características da aplicação Web Me Representa. De forma a definir o escopo e os aspectos do projeto, tais como, a justificativa, o público alvo, as tecnologias e os problemas que a aplicação deve solucionar.</p>
+
+<p align="justify">&emsp;&emsp;O seguinte documento especifica de maneira geral as características da aplicação Web Me Representa, de forma a definir o escopo e os aspectos do projeto, tais como, a justificativa, o público alvo, as tecnologias e os problemas que a aplicação deve solucionar.</p>
 
 ### 1.1 Escopo
-<p align="justify">&emsp;&emsp;O projeto tem como finalidade suprir a falta de representatividade política com a qual a população brasileira vem sofrendo, auxiliando, de forma reflexiva, os eleitores em futuras votações do poder legislativo. O software deve ser capaz de sistematizar as votações realizadas na Câmara e no Senado Federal para traçar o perfil dos candidatos, de forma que o usuário possa encontrar o representante governamental que melhor se assemelha ao seu posicionamento político. O aplicativo deve ainda exibir uma lista com informações sobres esses candidatos, visando ser totalmente imparcial.
+<p align="justify">&emsp;&emsp;O projeto tem como finalidade suprir a falta de representatividade política com a qual a população brasileira vem sofrendo, auxiliando, de forma reflexiva, os eleitores em futuras votações do poder legislativo.De acordo com o gráfico a seguir, podemos ver que uma significativa maioria sente essa falta.
+<br>
+
+![Figura1](https://user-images.githubusercontent.com/1852287/29799232-9fc25f72-8c38-11e7-9b85-7cdc2f47ee96.png)
+
+Figura 1. Tabela com resultado da pesquisa com a porcentagem de pessoas que não se sentem representadas pelos atuais políticos brasileiros.
+<br><br>
+O software deve ser capaz de sistematizar as votações realizadas na Câmara e no Senado Federal para traçar o perfil dos candidatos, de forma que o usuário possa encontrar o representante governamental que melhor se assemelha ao seu posicionamento político. O aplicativo deve ainda exibir uma lista com informações sobres esses candidatos, visando ser totalmente imparcial. Através da sistematização das informações, o usuário poderá ter um acesso facilitado das informações, e de acordo com o gráfico abaixo, podemos ver um grande interesse nessa área.
+<br><br>
+![Figura2](https://user-images.githubusercontent.com/1852287/29799229-97e2378c-8c38-11e7-9158-7db4aab3494d.png)
+
+Figura 2. Tabela que mostra a porcentagem de pessoas que se interessam pela aplicação.
+<br><br>
+
 </p>
 
 ### 1.2 Definições, Acrônimos e Abreviações
 
 ABREVIAÇÃO|DEFINIÇÃO
 :--------:|:-------
-Web App| Página da web que funciona apenas online. Pode ser acessado de qualquer navegador e funciona nas plataformas mobile e computador.
-RUP| É um framework iterativo e incremental de desenvolvimento de software. Será o modelo de desenvolvimento usado na primeira parte da disciplina.
-GPP| Gestão de Portfólio e Projeto de software. Os alunos de GPP são responsáveis pela gestão do projeto de software baseado nos princípios do PMBOK.
-MDS| Métodos de Desenvolvimento de Software. Os alunos de MDS são responsáveis pelo desenvolvimentos do projeto de software.
-PMBOK| Guia do PMI (Project Management Institute - em português: Instituto do Gerenciamento de Projetos) no qual há um compilado de princípios de gerenciamento de projetos. Este guia é dividido em três partes principais conceitos: o ciclo de vida do projeto, o processo administrativo do projeto e as áreas de conhecimento.
+Web App| Página da web que funciona apenas online. Pode ser acessado de qualquer navegador e funciona nas plataformas mobile e computador
+RUP| É um framework iterativo e incremental de desenvolvimento de software. Será o modelo de desenvolvimento usado na primeira parte da disciplina
+GPP| Gestão de Portfólio e Projeto de software. Os alunos de GPP são responsáveis pela gestão do projeto de software baseado nos princípios do PMBOK
+MDS| Métodos de Desenvolvimento de Software. Os alunos de MDS são responsáveis pelo desenvolvimentos do projeto de software
+PMBOK| Guia do PMI (Project Management Institute - em português: Instituto do Gerenciamento de Projetos) no qual há um compilado de princípios de gerenciamento de projetos. Este guia é dividido em três partes principais conceitos: o ciclo de vida do projeto, o processo administrativo do projeto e as áreas de conhecimento
+GNU GPLv3| Licença Pública Geral GNU. Ela quem dita as regras sobre como poderá ser feito a distribuição e o que pode ser feito no software
+ONGS| Organizações não-governamentais
 
 ### 1.3 Visão Geral do Documento
-<p align="justify">&emsp;&emsp;Este documento explica detalhes da aplicação Me Representa, de forma a esclarecer suas características. Exibe, ainda, uma visão geral do projeto a fim de elucidar sucintamente todos os requisitos e funcionalidades do sistema. Inclusive, serão abordados os problemas a serem resolvidos pela aplicação e a forma de sua solução. Sendo assim um documento de apoio para futuras implementações e dúvidas.</p>
+<p align="justify">&emsp;&emsp;Este documento explica detalhes da aplicação Me Representa, de forma a esclarecer suas características. Exibe, ainda, uma visão geral do projeto a fim de elucidar sucintamente todos os requisitos e funcionalidades do sistema. Inclusive, serão abordados os problemas a serem resolvidos pela aplicação e a forma de sua solução. Sendo assim, um documento de apoio para futuras implementações e dúvidas.</p>
 
 ### 2. Posicionamento
 ---
@@ -119,11 +134,11 @@ PMBOK| Guia do PMI (Project Management Institute - em português: Instituto do G
   <tr>
     <td class="tg-s6z2"><b>Diferente dos</b></td>
     <td class="tg-031e">Meios comuns para adquirir informações a respeito dos candidatos, como televisão, jornais impressos e sites, que não são totalmente imparciais e que facilmente podem influenciar os usuários, principalmente aqueles que não possuem facilidade ao acesso à informação.</td>
-  </tr>    
+  </tr>
   <tr>
     <td class="tg-s6z2"><b>Nosso Produto</b></td>
     <td class="tg-031e">Tem como objetivo principal ser imparcial e fornecer o máximo de informações a respeito dos candidatos, permitindo assim, que o eleitor tenha sua própria visão a respeito da sua votação.</td>
-  </tr>    
+  </tr>
 </table>
 
 ### 3. Descrições dos Envolvidos e dos Usuários
@@ -165,42 +180,47 @@ Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas
 <table class="tg">
   <tr>
     <td class="tg-s6z2"><b>Necessidade</b></td>
-    <td class="tg-031e">Dos eleitores encontrarem representantes políticos que melhor representem seus posicionamentos.</td>
-    <td class="tg-031e">Ter informações sobre o comportamento de seus candidatos durante seus mandatos .</td>
-    <td class="tg-031e">Imparcialidade do aplicativo.</td>
+    <td class="tg-031e">Acompanhamento dos representantes escolhidos</td>
+    <td class="tg-031e">Ter informações sobre o comportamento de seus candidatos durante seus mandatos</td>
+    <td class="tg-031e">Imparcialidade nas informações obtidas</td>
+    <td class="tg-031e">Facilidade na obtenção das informações reunidas</td>
 
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Prioridade</b></td>
-    <td class="tg-031e">Alta.</td>
-    <td class="tg-031e">Alta.</td>
-    <td class="tg-031e">Alta.</td>
+    <td class="tg-031e">Alta</td>
+    <td class="tg-031e">Alta</td>
+    <td class="tg-031e">Alta</td>
+    <td class="tg-031e">Alta</td>
 
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Preocupações</b></td>
-    <td class="tg-031e">A sensação de falta de representatividade provoca um aumento de votos brancos e nulos.</td>
-    <td class="tg-031e">A falta de informação acessível impossibilita o avanço positivo da política.</td>
-    <td class="tg-031e">O aplicativo não pode pender para nenhum lado ideológico, pois o objetivo não é induzir ninguém, e sim conseguir mostrar todos os candidatos de forma imparcial.</td>
+    <td class="tg-031e">Os eleitores precisam ter conhecimento sobre o mandato dos candidatos eleitos</td>
+    <td class="tg-031e">A sensação de falta de representatividade provoca um aumento de votos brancos e nulos</td>
+    <td class="tg-031e">O aplicativo não pode pender para nenhum lado ideológico, pois o objetivo não é induzir ninguém, e sim conseguir mostrar todos os candidatos de forma imparcial</td>
+    <td class="tg-031e">A falta de informação acessível impossibilita o avanço positivo da política</td>
 
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Solução Atual</b></td>
-    <td class="tg-031e">--</td>
+    <td class="tg-031e">Sites jornalísticos que mostram os resultados gerais das principais votações políticas</td>
+    <td class="tg-031e">Algumas ONGS são especializadas em mostrar o comportamento dos candidatos eleitos</td>
     <td class="tg-031e">--</td>
     <td class="tg-031e">--</td>
 
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Soluções Propostas</b></td>
-    <td class="tg-031e">Uma plataforma que permita ao eleitor encontrar um candidato que o represente.</td>
-    <td class="tg-031e">Uma plataforma web que permita que aos eleitores maior acesso à informações de candidatos de forma intuitiva.</td>
-    <td class="tg-031e">O aplicativo contará com dois cientistas políticos para validar quais informações são mais importantes, sendo que cada cientista defenderá um lado ideológico.</td>
+    <td class="tg-031e">Uma plataforma web que permita que aos eleitores maior acesso à informações de candidatos de forma intuitiva</td>
+    <td class="tg-031e">Uma plataforma que permita ao eleitor encontrar um candidato que o represente</td>
+    <td class="tg-031e">O aplicativo contará com dois cientistas políticos para validar quais informações são mais importantes, sendo que cada cientista defenderá um lado ideológico</td>
+    <td class="tg-031e">Uma plataforma web que permita que aos eleitores maior acesso às informações sobre as votações do legislativo</td>
 
-  </tr>   
+  </tr>
 </table>
 
-### 3.5 Alternativas e Concorrência
+### 3.5 Alternativas e Concorrências
 <p align="justify">&emsp;&emsp;Após pesquisas sobre concorrência, não foi encontrado nenhuma aplicação web que se assemelha ao software proposto, por isso é apresentado somente aplicativos mobile como concorrentes.</p>
 
 #### 3.5.1 Voto x Veto
@@ -224,7 +244,7 @@ Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas
 ![capturar2](https://user-images.githubusercontent.com/1852287/29687949-7e5f84aa-88f4-11e7-892f-ef37e8b91152.PNG)
 
 <br>
-<p align="justify">&emsp;&emsp;O software Candidaturas pertence ao Tribunal Superior Eleitoral (TSE) e atualmente possui duas versões disponíveis, Candidaturas 2014 e Candidaturas 2016, para iOS e Android. Tem  cerca de 100.000 mil downloads e 79 avaliações. O aplicativo oferece um lista de candidatos para a eleição do ano correspondente e um ficha com as informações políticas e pessoais de cada concorrente a posição política escolhida. As informações contidas no software também estão contidas no site do Tribunal Superior Eleitoral (TSE).</p>
+<p align="justify">&emsp;&emsp;O software Candidaturas pertence ao Tribunal Superior Eleitoral (TSE) e atualmente possui duas versões disponíveis, Candidaturas 2014 e Candidaturas 2016, para iOS e Android. Tem  cerca de 100.000 mil downloads e 79 avaliações. O aplicativo oferece um lista de candidatos para a eleição do ano correspondente e um ficha com as informações políticas e pessoais de cada concorrente a posição política escolhida. As informações contidas no software também estão presentes no site do Tribunal Superior Eleitoral (TSE).</p>
 
 ### 4. Visão Geral do Produto
 ---
@@ -232,35 +252,34 @@ Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas
 
 <p align="justify">&emsp;&emsp;A aplicação Web irá oferecer uma plataforma para acompanhamento das principais votações que ocorreram na Câmara dos deputados e no Senado Federal. De forma que o usuário possa ter uma visão imparcial desses resultados e consiga identificar os candidatos que melhor se adequem a sua ideologia política. O software é dependente de um Big Data que contém as informações sobre os votos. Essa informação será retirada a partir de dados abertos do Senado Federal e da Câmara dos Deputados e será filtrada para que possa ser utilizada na aplicação.  O ambiente necessário para o funcionamento do sistema é um navegador web e conexão com a internet.</p>
 
-### 4.2 Resumo dos Recursos
+### 4.2 Licenciamento
 
-Benefício para o Cliente|Recursos de Suporte
-:----------------------:|:-----------------:
-|
-### 4.3 Licenciamento e Instalação
+<p align="justify">&emsp;&emsp;A licença escolhida para o software é a GPLv3. Que se baseia em 4 liberdades:
+<p align="justify">&emsp;&emsp;&emsp;1. A liberdade de usar o software para qualquer propósito;
+<p align="justify">&emsp;&emsp;&emsp;2. A liberdade de mudar o software para abordar suas necessidades;
+<p align="justify">&emsp;&emsp;&emsp;3. A liberdade de poder compartilhar o software com qualquer pessoa;
+<p align="justify">&emsp;&emsp;&emsp;4. A liberdade de compartilhar as suas mudanças.
+<p align="justify">&emsp;&emsp;A escolha foi feita, principalmente, por se tratar de um projeto de software livre e de código aberto. E ainda, por ter a necessidade de que as distribuições feitas a partir desse projeto sejam obrigatoriamente de código aberto.
 
 ### 5. Requisitos
 ---
 
-#### 5.1. Login integrado ao Google e Facebook
+#### 5.1. Facilidade na obtenção das informações reunidas
 
-<p align="justify">&emsp;&emsp;O software deverá ser integrado com o Google e Facebook, de forma que o login dos usuários possa ser feito rapidamente através destas plataformas.</p>
+<p align="justify">&emsp;&emsp;	O software deverá ser integrado com o Google e Facebook, de forma que o login dos usuários possa ser feito rapidamente através destas plataformas. Deve, ainda, ser de fácil acesso e uso para todos os tipos de usuários.</p>
 
-#### 5.2. Questionário para definição de perfil do eleitor
+#### 5.2. Imparcialidade nas informações obtidas
 
-<p align="justify">&emsp;&emsp;Deverão ser apresentadas ao usuário entre 20 e 25 questões relativas às votações nominais mais relevantes ocorridas atualmente. O usuário terá opções simples e curtas de resposta, como: “A favor”, “Contra”, “Abstenção”, para o sistema possa colher dados sobre seu perfil político.</p>
+<p align="justify">&emsp;&emsp;O questionário deverá ser construído com base em dois especialistas da área, com o intuito de que o sistema seja totalmente imparcial.</p>
 
-#### 5.3. Lista com ranking de candidatos
+#### 5.3. Acompanhamento dos representantes escolhidos
 
-<p align="justify">&emsp;&emsp;Será apresentada, aos usuários que já tenham o questionário respondido, uma lista com cerca de 5 à 10 candidatos que se posicionaram nas votações nominais de forma mais semelhante as opiniões do usuário. Esta lista de candidatos compatíveis deverá ser apresentada como um ranking, e deverá conter informações básicas sobre os candidatos como: partido e situação eleitoral.</p>
+<p align="justify">&emsp;&emsp;O sistema deverá manter dados sobre os políticos e suas posições nas votações do legislativo, para que o acesso a essas informações seja acessível.</p>
 
-#### 5.4. Link para informações sobre as votações
+#### 5.4. Auxílio na decisão de voto dos eleitores brasileiros
 
-<p align="justify">&emsp;&emsp;O sistema deverá disponibilizar links para o conteúdo oficial das votações, a fim de permitir que usuários se informem de maneira imparcial.</p>
+<p align="justify">&emsp;&emsp;O sistema deverá manter os dados dos usuários e, com o auxílio do questionário, montar um perfil político para o mesmo.</p>
 
-#### 5.5. Segurança e privacidade
-
-<p align="justify">&emsp;&emsp;O aplicativo deve contar com um sistema de segurança de dados rígido e eficiente para que não haja distorção nos dados apresentados sobre candidatos e para que informações sobre o posicionamento político dos eleitores sejam protegidas.</p>
 
 ### 6. Restrições
 ---
@@ -275,27 +294,53 @@ Benefício para o Cliente|Recursos de Suporte
 
 ### 7. Intervalos de Qualidade
 ---
-### 7.1 Padrões Aplicáveis
 
-<p align="justify">&emsp;&emsp;</p>
+### 7.1 Requisitos do Sistema
 
-### 7.2 Requisitos do Sistema
+<p align="justify">&emsp;&emsp;1. Apenas os usuários com permissões de administradores do sistema poderão ter acesso aos dados referentes ao perfil político dos usuários comuns.
+<p align="justify">&emsp;&emsp;2. O sistema pode ser acessado completamente via navegadores HTTP/HTML.
+<p align="justify">&emsp;&emsp;3. O sistema poderá ser acessado de qualquer computador com acesso à internet e que possua um browser(ex: Google Chrome, Mozilla Firefox, Safari, etc) e também através de um dispositivo móvel.
+</p>
 
-<p align="justify">&emsp;&emsp;</p>
+### 7.2 Requisitos de Desempenho
 
-### 7.3 Requisitos de Desempenho
+<p align="justify">&emsp;&emsp;O sistema deverá responder de forma estável e previsível à qualquer evento ocorrido.
+</p>
 
-<p align="justify">&emsp;&emsp;</p>
+### 7.3 Requisitos de Usabilidade
+
+<p align="justify">&emsp;&emsp;1. Os questionários referentes às votações das proposições devem ser respondidos de forma simples, prática e rápida, de modo que os usuários se deparem apenas com três opções de resposta como: “Sou a favor”, “Sou contra” e “Me abstenho”.
+<p align="justify">&emsp;&emsp;2. A usabilidade do software deve ser fácil para eleitores que não possuem familiaridade com tecnologia.</p>
+
 
 ### 8. Precedência e Prioridade
 ---
 |Requisitos|Prioridade|
 |:---------|:--------:|
-|Login integrado ao Google e Facebook|Alto|
-|Questionário para a definição do perfil do eleitor|Alto|
-|Lista com ranking dos candidatos|Alto|
-|Link para informações sobre a votação|Alto|
-|Segurança e privacidade|Alto|
+|O sistema deve ser capaz de manter dados dos deputados|Alto|
+|O sistema deve ser capaz de manter dados dos partidos|Alto|
+|O sistema deve ser capaz de manter dados das proposições da câmara dos deputados|Alto|
+|O sistema deve disponibilizar link para mais informações sobre as proposições|Alto|
+|O sistema deve ser capaz de manter dados sobre as votações das proposições|Alto|
+|O sistema deve ser capaz de manter dados sobre o eleitor|Alto|
+|O sistema deve ser capaz de traçar perfis ideológicos para deputados com base nas votações|Alto|
+|O sistema deve ser capaz de traçar perfis ideológicos para partidos com base nas votações|Alto|
+|O sistema deve ser capaz de traçar perfis ideológicos para usuários do sistema, por meio de um questionário|Alto|
+|O sistema deve ser capaz de relacionar perfis ideológicos entre usuários e deputados|Alto|
+|O sistema deve ser capaz de relacionar perfis ideológicos entre usuários e partidos|Alto|
+|O sistema deve ser capaz de criar um sistema de ranking de deputados, com base na relação dos perfis ideológicos entre o usuário e o deputado|Alto|
+|O sistema deve ser capaz de criar um sistema de ranking de partidos, com base na relação dos perfis ideológicos entre o usuário e o partido|Alto|
+|O sistema deve ser capaz de realizar busca por deputado|Alto|
+|O sistema deve ser capaz de realizar busca por partido|Alto|
+|O questionário do sistema deve ser construído com base em especialistas da área|Alto|
+|A disposição das informações obtidas no sistema deve ser imparcial|Alto|
+|Os perfis ideológicos criados pelo sistema devem ser construídos com base em especialistas da área|Alto|
+|O sistema deve ter integração com o facebook para registro e login de usuários|Alto|
+|O sistema deve ter integração com o google para registro e login de usuários|Alto|
+|O sistema deve ser capaz de compartilhar resultado em redes sociais|Baixo|
+|O sistema deve ser de fácil uso e acesso para a maioria dos eleitores brasileiros|Alto|
+|O sistema deve apontar, de forma clara e simples, quais deputados e partidos possuem maior semelhança ideológica com o eleitor|Alto|
+
 
 ### 9. Bibliografia
 ---
@@ -311,5 +356,7 @@ Benefício para o Cliente|Recursos de Suporte
 
 >**Candidaturas**; Disponível em: https://itunes.apple.com/br/app/candidaturas/id898364507; Acesso em 23 de agosto de 2017;
 
+>Smith, Brett; **A quick guide to GPLv3**; Disponível em: <https://www.gnu.org/licenses/quick-guide-gplv3.html>; Acesso em 26 de agosto de 2017.
 
-
+>**Artigo Engenharia de Software 3 - Requisitos Não Funcionais**; Disponível em:
+<http://www.devmedia.com.br/artigo-engenharia-de-software-3-requisitos-nao-funcionais/9525>;Acesso em 28 de agosto de 2016.
