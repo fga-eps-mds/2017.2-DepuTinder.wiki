@@ -14,6 +14,7 @@ Data|Versão|Descrição|Autores
 26/08/2017|1.5|Seção 4.3 feita|Calebe Rios
 27/08/2017|1.6|Revisão e ajustes|Amanda Muniz
 28/08/2017|1.7|Revisão e ajustes dos itens 7 e 8|Amanda Muniz, Byron Kamal, Calebe Rios e Vitor Cardoso
+28/08/2017|2.0|Liberação de Baseline|Amanda Muniz, Calebe Rios e Gustavo Inácio
 
 ## Sumário
 
