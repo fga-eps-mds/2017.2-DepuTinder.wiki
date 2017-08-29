@@ -1,5 +1,7 @@
 ## 1. Objetivo
-## 2. Planejar o gerenciamento dos recursos humanos
+Esse documento auxilia a equipe de gestão a acompanhar e monitorar a equipe como um todo através da atribuição de papéis no projeto, tais como desenvolvedor, gestor, delegando quais as responsabilidades, habilidades necessárias e relações de hierarquias. Esse processo é mostrado na figura abaixo:
+
+## 2. Planejar o gerenciamento dos recursos humanos a
 ### 2.1. Planejar o gerenciamento dos recursos humanos: entrada
 * Plano de gerenciamento de projeto
 * Requisitos de recursos das atividades
