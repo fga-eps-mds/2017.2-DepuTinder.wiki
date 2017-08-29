@@ -32,7 +32,7 @@ Data|Versão|Descrição|Responsável
 
 <p align="justify">&emsp;&emsp;Esse projeto tem o propósito de resolver a falta de representatividade política, conforme ilustrado na figura 1.
 <br>
-![Fishbone](http://imgur.com/a/bpNX1)
+[Fishbone](http://i.imgur.com/lX3x03E.png)
 <br>
 Os problemas apresentados no fishbone podem ser vistos com mais detalhes abaixo:<br>
 1. Voto inconsciente<br>
