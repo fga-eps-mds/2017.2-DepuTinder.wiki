@@ -32,5 +32,5 @@ Data|Versão|Descrição|Responsável
 
 <p align="justify">&emsp;&emsp;Esse projeto tem o propósito de resolver a falta de representatividade política, conforme ilustrado na figura 1.
 <br>
-![Figura1](EDA/Termo_de_abertura.doc.png)
+![Figura1](https://github.com/gustavo2795/EDA/Termo_de_abertura.doc.png)
 
