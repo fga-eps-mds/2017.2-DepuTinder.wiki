@@ -1,6 +1,6 @@
 2017.2-Grupo5
 
-Bem vindo ao meRepresenta!
+Bem vindo ao MeRepresenta!
 
 ## Equipe de GPP
 
