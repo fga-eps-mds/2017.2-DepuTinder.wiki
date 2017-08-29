@@ -1,4 +1,4 @@
-## Planejar o gerenciamento dos recursos humanos: entrada
+````## Planejar o gerenciamento dos recursos humanos: entrada
 * Plano de gerenciamento de projeto
 * Requisitos de recursos das atividades
 ## Planejar o gerenciamento dos recursos humanos: ferramentas e técnicas
