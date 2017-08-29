@@ -98,8 +98,8 @@ Recursos Humanos + Equipamentos e Serviços = R$ 31.824,00 + R$ 52.728,00 = R$ 8
 
 ### 8. Interessados
 
-<p align="justify">&emsp;&emsp;O aplicativo poderá ser utilizado por qualquer cidadão brasileiro com acesso a um dispositivo com internet.<br>
-Equipe de Gerência de Projetos e Portifólio de Software.<br>
+<p align="justify">&emsp;&emsp;O aplicativo poderá ser utilizado por qualquer cidadão brasileiro com acesso a um dispositivo com internet.<br><br>
+&emsp;&emsp;Equipe de Gerência de Projetos e Portifólio de Software.<br>
 Esta equipe é formada por alunos de graduação de Engenharia de Software da Universidade de Brasília campus Gama que cursam a disciplina Gerência de Projetos e Portifólio de Software.<br>
 
 Nome|Email|Github
@@ -108,6 +108,19 @@ Ricardo Lima Canela|ricardolimacanela@gmail.com|ricardocanela
 Gustavo Vieira Braz|gustavo.unb27@gmail.com|gustavo2795
 Juliana Almeida|julliana.coutoalmeida@gmail.com|jullianaa
 Tulio|tulioopc@gmail.com|tulioc
+
+&emsp;&emsp;Equipe de  Métodos de Desenvolvimento de Software.<br>
+Esta equipe é formada por alunos de graduação de Engenharia de Software da Universidade de Brasília campus Gama que cursam a disciplina Métodos de Desenvolvimento de Software.<br>
+
+Nome|Email|Github
+:---:|:------:|:------:
+Vítor Cardoso Xoteslem|vitorcx010@gmail.com|vitorcx
+Calebe Rios de Sousa Mendes|jojo.rios.13@gmail.com|CalebeRios
+Amanda Emilly Muniz de Menezes|amymuniiz@gmail.com|AmandaMuniz
+Luciana Ribeiro Lins de Albuquerque|albuquerqueluciana54@gmail.com|lucianaribeiro
+Pedro Daniel Carvalho Matias|pedrodaniel.unb@gmail.com|pdaniel37
+Byron Kamal Barreto Correa|byronkamal14@gmail.com|byronkamal
+Gustavo Soares Inácio|gsinacio94@gmail.com|gustavosinacio
 
 
 
