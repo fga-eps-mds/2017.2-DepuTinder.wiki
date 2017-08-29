@@ -30,10 +30,10 @@ Data|Versão|Descrição|Responsável
 
 #### 3.1 Descrição do problema
 
-<p align="justify">&emsp;&emsp;Esse projeto tem o propósito de resolver a falta de representatividade política, conforme ilustrado na figura 1.
-<br>
+<p align="justify">&emsp;&emsp;Esse projeto tem o propósito de resolver a falta de representatividade política, conforme ilustrado na figura 1.<br>
+
 ![Imgur](http://i.imgur.com/lX3x03E.png)
-<br>
+
 Os problemas apresentados no fishbone podem ser vistos com mais detalhes abaixo:<br>
 1. Voto inconsciente<br>
 &emsp;&emsp;a. Pessoas elegem deputados que não tem afinidade ideológica.<br>
