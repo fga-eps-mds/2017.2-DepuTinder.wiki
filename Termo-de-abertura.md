@@ -49,9 +49,9 @@ Os problemas apresentados no fishbone podem ser vistos com mais detalhes abaixo:
 5.Não há estímulo para a participação da sociedade na política em geral.<br></p>
 
 #### 3.2 Restrições do projeto
-1. O Sistema deve ser implementado utilizando a linguagem Python com o framework para desenvolvimento web Django.<br>
+<p align="justify">1. O Sistema deve ser implementado utilizando a linguagem Python com o framework para desenvolvimento web Django.<br>
 2. O sistema deve ser um Web-Site, e deve oferecer suporte aos browsers Google Chrome, Mozilla Firefox, Safari, Internet Explorer. Além disso, o Web-Site deverá ser responsivo, podendo assim ser visualizado nas plataformas mobile de maneira visual agradável para o usuário.<br>
-3. O projeto tem um prazo fixo para ser desenvolvido, pois será desenvolvido por alunos de uma disciplina com duração fixa.<br>
+3. O projeto tem um prazo fixo para ser desenvolvido, pois será desenvolvido por alunos de uma disciplina com duração fixa.<br></p>
 
 ### 4. Motivação
 
