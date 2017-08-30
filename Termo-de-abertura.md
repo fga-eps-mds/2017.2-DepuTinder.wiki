@@ -7,8 +7,8 @@ Data|Versão|Descrição|Responsável
 22/08|1.0|Criação da estrutura do documento|Gustavo Braz, Ricardo
 22/08|1.1|Adição dos tópicos de 1 à 4|Ricardo
 22/08|1.2|Adição dos tópicos de 5 e 6|Gustavo
-22/08|1.3|Descrição do problema|Juliana
-22/08|1.4|Revisar tópicos 1 a 4|Juliana
+22/08|1.3|Descrição do problema|Julliana
+22/08|1.4|Revisar tópicos 1 a 4|Julliana
 
 ### 1.Introdução
 
