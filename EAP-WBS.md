@@ -7,7 +7,7 @@ Esse documento tem como objetivo esclarecer possíveis dúvidas sobre a definiç
 3. [Entregáveis](#3-entregáveis)
 4. [Regra dos 100%](#4-regra-dos-100%)
 5. [Exemplo Básico de EAP](#5-exemplo-básico-de-eap)
-6.
+6. [Definindo a Qualidade de uma EAP](#6-definindo-a-qualidade-de-uma-eap)
 ___
 
 ### 1. Visão Geral sobre EAP
@@ -114,12 +114,68 @@ O livro detalha cada um dos elementos contidos na EAP, demonstrado na imagem aba
 
 Entregáveis iterativos, ou seja, entregáveis que são realizados em cada fase do projeto, também podem ser representados em uma EAP, **mesmo que a EAP não esteja sendo dividida em fases do projeto**, como podemos ver no exemplo dado pelo livro [1](#bibliografia)
 
-![Entregáveis Iterativos?](http://i.imgur.com/ccdmX0B.png)
+![Entregáveis Iterativos?](http://i.imgur.com/uWemzBU.png)
 
 
 
+### 6. Definindo a qualidade de uma EAP
 
+De acordo com a bibliografia, uma EAP tem características core que ajudam a definir sua qualidade [1](#bibliografia): 
 
+> With respect to core characteristics, a WBS either has them or it does not, and, as
+such, these characteristics represent the minimum set of specific attributes a WBS
+must contain. When evaluating or developing a WBS, the absence or presence of these
+core characteristics will dictate whether or not it is a quality WBS. A WBS with the
+following core quality characteristics can be said to have core quality:
+> * Is a deliverable-oriented grouping of project elements
+> * Defines the scope of the project
+> * Clarifies the work and communicates project scope to all stakeholders
+> * Contains 100% of the work defined by the scope
+> * Captures internal, external, and interim deliverables in terms of work to be completed, including project management
+> * Is constructed so that each level of decomposition contains 100% of the work in
+the parent level
+> * Contains work packages that clearly support the identification of the tasks that
+must be performed in order to deliver the work package
+> * Provides a graphical, textual, or tabular breakdown of the project scope
+> * Contains elements that are defined using nouns and adjectives—not verbs
+> * Arranges all major and minor deliverables in a hierarchical structure
+> * Employs a coding scheme for each element that clearly identifies its hierarchical
+nature when viewed in any format such as a chart or outline
+> * Has at least two levels with at least one level of decomposition
+> * Is created by those who will be performing the work
+> * Is constructed with technical input from knowledgeable subject matter experts (SMEs) and other project stakeholders, such as financial and business managers
+> * Iteratively evolves along with the progressive elaboration of project scope, up to the point the scope has been baselined
+> * Is updated in accordance with project change control, thereby allowing for continual
+improvement, after the project scope has been baselined.
+
+___
+
+**Realizando uma tradução livre dos itens, temos que:**
+
+* A EAP é um agrupamento de elementos do projeto **orientada a entregáveis**; 
+   * OBS: Com essa afirmação, fica claro que independente da forma como sua EAP está estruturada, ela precisa ser orientada a entregáveis.
+
+* A EAP define o escopo do projeto.
+* Esclarece o trabalho e comunica o escopo do projeto para todos os stakeholders.
+* Contém 100% do trabalho definido pelo escopo do projeto.
+* Contempla entregáveis internos, externos, **incluindo o gerenciamento do projeto**.
+   * OBS: Os entregáveis referentes ao gerenciamento do projeto, não são colocados como opcionais, mas sim como obrigação de qualidade.
+
+* É construída de forma que cada nível da EAP contenha 100% do trabalho necessário para completar o nível acima.
+
+* Contém pacotes de trabalho que claramente facilitam a identificação das tarefas que precisam ser realizadas, a fim de entregar o pacote de trabalho.
+
+* Fornece a quebra gráfica, textual, ou em tabela do escopo do projeto.
+
+* Possui elementos que são definidos usando substantivos e adjetivos, nunca verbos.
+
+* Contempla todos os principais entregáveis, assim como os secundários em uma estrutura hierárquica.
+
+* Possui uma identificação em código para facilitar a compreensão da hierarquia.
+
+* Possui pelo menos dois níveis, com pelo menos um nível de decomposição.
+
+___ 
 
 
 
