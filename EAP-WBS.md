@@ -89,7 +89,7 @@ ___
 
 **Realizando uma tradução livre resumida, temos:**
 
-A regra define que uma EAP deve conter 100% do trabalho definido pelo escopo do projeto, e capturar **todos** os entregáveis, sejam eles internos e externos. É importante lembrar que a regra dos 100% também se aplica ao nível de atividades, ou seja, o trabalho representado pelas atividades em cada pacote de trabalho, deve somar 100% do trabalho necessário para finalizar o pacote de trabalho.
+A regra define que uma EAP deve conter 100% do trabalho definido pelo escopo do projeto, e capturar **todos** os entregáveis, sejam eles internos ou externos. É importante lembrar que a regra dos 100% também se aplica ao nível de atividades, ou seja, o trabalho representado pelas atividades em cada pacote de trabalho, deve somar 100% do trabalho necessário para finalizar o pacote de trabalho.
 ___
 
 ### 5. Exemplo Básico de EAP
