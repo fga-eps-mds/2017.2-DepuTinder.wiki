@@ -1,6 +1,6 @@
 # Conhecimentos Gerais 
 
-- [EAP/WBS]()
+- [EAP/WBS](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/EAP-WBS)
 
 
 # Release 1
