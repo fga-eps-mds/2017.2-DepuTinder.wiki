@@ -8,6 +8,7 @@ Esse documento tem como objetivo esclarecer possíveis dúvidas sobre a definiç
 4. [Regra dos 100%](#4-regra-dos-100)
 5. [Exemplo Básico de EAP](#5-exemplo-básico-de-eap)
 6. [Definindo a Qualidade de uma EAP](#6-definindo-a-qualidade-de-uma-eap)
+7. [Guia de Construção de uma EAP](#7-guia-de-construção-de-uma-eap)
 ___
 
 ### 1. Visão Geral sobre EAP
@@ -120,7 +121,7 @@ Entregáveis iterativos, ou seja, entregáveis que são realizados em cada fase 
 
 ### 6. Definindo a qualidade de uma EAP
 
-De acordo com a bibliografia, uma EAP tem características core que ajudam a definir sua qualidade [1](#bibliografia): 
+De acordo com a bibliografia, uma EAP tem características **core** que ajudam a definir sua qualidade [1](#bibliografia): 
 
 > With respect to core characteristics, a WBS either has them or it does not, and, as
 such, these characteristics represent the minimum set of specific attributes a WBS
@@ -175,7 +176,86 @@ ___
 
 * Possui pelo menos dois níveis, com pelo menos um nível de decomposição.
 
+* É criada por quem irá executar o trabalho.
+
+* Evolui iterativamente juntamente com a elaboração do escopo do projeto, até o ponto em que o escopo seja completamente definido. 
+
+* É atualizado de acordo com o controle de mudanças do projeto, desse modo a melhora é permitida, mesmo após a definição completa do escopo
+
+Além das características core, a bibliografia ainda define outros tópicos de qualidade que **variam** de projeto a projeto, são elas: 
+
+> There is an additional set of use-related characteristics that may vary from one WBS
+to another. These characteristics enable the WBS to be used for purposes that are
+unique to a specific project, industry or environment, or are applied in a particular
+way to individual projects. 
+
+> With respect to use-related characteristics, the quality of a WBS depends on how
+well the specific content and type of WBS elements meet all the needs for which the
+WBS has been developed. This statement implies that the more project needs are met
+by the WBS, the higher its quality. A high-quality WBS is constructed so that it can
+be used to meet all project requirements, even if a given project does not take advantage of all of the characteristics present.
+
+> Use-related characteristics support the application of WBS practice in situational
+contexts. These can include, and are not limited to the following:
+
+> * Achieves a sufficient level of decomposition. A WBS is broken down to a level of
+detail sufficient for managing the work. The appropriate level of detail to enable
+effective management can differ from organization to organization or project to
+project. 
+
+> * The depth of the WBS correlates with the size and complexity of the project and
+      the level of detail needed to plan and manage it.
+
+> * All deliverables are limited in size and definition for effective control. However,
+      they should neither be so small that the cost of control is excessive, nor should 
+      they be so large that the item is unmanageable or the associated risks cannot be identified.
+
+> * Provides sufficient detail for communicating all work. A WBS facilitates conceptualization and definition of the product, service, or result (deliverable) details. But the degree of WBS detail necessary for conceptualization of project detail can vary. For example, existing modules can be satisfactorily described by a product number, 
+while to-be-designed components might need to be described in greater detail. To ensure clarity of communication regarding the intent of any WBS element, an entry detailing specific information about the WBS element should be placed in the WBS Dictionary. This will minimize misunderstanding of the WBS and, in turn, the project scope.
+
+> * Is appropriate for tracking, as required by the specific project or organization. Some projects or organizations can require highly detailed performance reporting at the work package level, while others might require only summary level reporting at a WBS rollup level.
+
+> * Is appropriate for control activities. A WBS balances the control needs of management with an effective level of project detail. It provides a good balance between complexity, risk, and the project manager’s need for control.
+
+> * Can contain specific kinds of WBS elements, as needed for each project. Some projects might need to include a majority of the following types of WBS elements, while other projects need only one or two:
+
+> * Some project WBSs can include elements for integration, procurement, supply chain management, information/communication, administration, documentation, training, and software development.
+
+> * WBS elements representing subcontracted or externally committed deliverables should directly correspond to matching elements in the subcontractor’s WBS.
+
+> * A WBS might include level-of-effort WBS elements.
+
+> * Deliverables from the development life cycle stages, such as planning, analysis, design, assembly, testing, and implementation, can be reflected in the WBS, where appropriate.
+
+> * WBS elements can reflect the deliverables within the product development life cycle, where appropriate, such as in the IT industry.
+
+**Realizando uma tradução livre resumida, temos que:** 
+
+* A EAP precisa atingir um nível suficiente de decomposição. Uma EAP será decomposta até um nível de detalhe suficiente para gerenciar o trabalho. **O nível apropriado de detalhamento para o gerenciamento efetivo **varia de organização para organização, ou de projeto para projeto.**
+ 
+* Todos os entregáveis da EAP devem ser limitados em tamanho e definição para atingir o controle efetivo. Entretanto, os entregáveis não podem ser tão pequenos que o custo de controle seja excessivo, nem muito grandes, onde o custo e os riscos não podem ser identificados com facilidade.
+
+
+* A EAP pode conter tipos específicos de elementos, **dependendo da necessidade de cada projeto**. Alguns desses elementos são: 
+    * Algumas EAPs podem incluir elementos de integração, aquisição, cadeia de suprimentos, informação/comunicação, administração, **documentação, treinamento e desenvolvimento de software.**
+    * Algumas EAPs podem incluir **entregáveis de fases do ciclo de vida do desenvolvimento, como planejamento, análise, desenho, montagem, testes e implementação**
+
+
+* A EAP fornece detalhes suficientes para comunicar todo o trabalho.
+
+* A EAP é apropriada para rastreabilidade, de acordo com as necessidades do projeto e/ou da organização.
+
+* A EAP é apropriada para o controle das atividades.
+
 ___ 
+
+### 7. Guia de construção de uma EAP.
+
+ 
+
+
+
+
 
 
 
