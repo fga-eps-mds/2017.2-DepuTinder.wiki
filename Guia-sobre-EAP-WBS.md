@@ -70,7 +70,7 @@ ___
 
 **Realizando uma tradução livre, temos que:** 
 
-Um entregável é qualquer produto, resultado, ou capacidade de realizar um serviço que deve ser produzido para completar um processo, fase ou projeto, que por sua vez deve ser único e verificável. Muitas vezes usado de forma mais restrita em relação a um produto externo, ou seja, um produto que está sujeito à aprovação do patrocinador ou cliente do projeto.
+Um entregável é qualquer produto, resultado, ou capacidade de realizar um serviço que deve ser produzido para completar um processo, fase ou projeto, que por sua vez deve ser único e verificável. Muitas vezes usado de forma mais restrita em relação a um produto externo, ou seja, um produto que está sujeito à aprovação do patrocinador ou do cliente do projeto.
 ___
 
 ## 4. Regra dos 100%
