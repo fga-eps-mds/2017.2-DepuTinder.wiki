@@ -264,6 +264,8 @@ ___
 
 > 5.7 WBS for Program and Portfolio Management
 
+___
+
 Realizando uma tradução livre, temos: 
 
 1. Preparando a EAP  
@@ -273,11 +275,77 @@ Realizando uma tradução livre, temos:
 5. Uso contínuo da EAP
 6. EAP para gerenciamento de programa e portifólio
 
-Por questões de contexto da disciplina, apenas os 6 primeiros itens serão abordados. A dinâmica do documento será diferente, contendo apenas um resumo de cada um desses tópicos, todos os resumos são majoritariamente construídos por tradução livre, caso tenha interesse no documento original, pode acessar por esse [link](#acesso-ao-arquivo)
+Por questões de contexto da disciplina, apenas os 6 primeiros itens serão abordados. A dinâmica do documento será diferente, contendo apenas um resumo de cada um desses tópicos, todos os resumos são majoritariamente construídos por tradução livre, caso tenha interesse no documento original, pode acessar por esse [link](#acesso-ao-arquivo). O capítulo que trata desse assunto é o 5º.
 
+#### 7.1 Preparando a EAP
 
+A EAP evolui por meio da consideração iterativa dos objetivos do projeto, podendo ser objetivos técnicos, objetivos de negócio, objetivos funcionais, objetivos de performance, etc. Uma versão alto-nível de uma EAP pode ser construída nos primeiros estágios do projeto. Uma vez que o projeto está definido e as especificações estão prontas, uma EAP mais detalhada poderá então ser desenvolvida. A EAP deve ser customizável de acordo com as necessidades e os requisitos específicos do projeto. Algumas perguntas interessantes devem ser respondidas ao iniciar o processo de construção de uma EAP, são elas: 
 
+* O escopo do projeto já foi definido e emitido de alguma forma?
 
+* Os gerentes do projeto já estabeleceram uma visão do produto final, de seus serviços e/ou resultados?
+
+* Quais são os componentes que constituem o projeto?
+
+* Como esses componentes interagem entre si? 
+
+* Quais necessidades precisamos atender?
+
+* Os objetivos de negócio previstos para o projeto foram definidos? O que é necessário para alcançar o valor comercial?
+
+* Os entregáveis de alto nível já foram definidos e progressivamente decompostos?
+
+* Os entregáveis internos e externos já foram identificados?
+
+* O relacionamento entre os componentes do produto final foram estabelecidos? Como cada componente irá contruibuir para a finalização dos entregáveis?
+
+* O processo de produção dos entregáveis foram definidos? Que métodos serão utilizados? Algum processo especial será necessário? Qual é a atual qualidade dos requisitos? Que tipo de fiscalizações serão necessárias?
+
+* O projeto necessita de algum recurso externo para sua conclusão?
+
+* Todos os pacotes de trabalho foram mapeados com o gerenciamento de riscos?
+
+Todas essas questões **não precisam ser respondidas de imediato**. Mas é de extrema importância que se faça isso iterativamente com a evolução da EAP. Até que todas as respostas possam ser respondidas.
+
+#### 7.1.2 Métodos de Preparação
+
+Existem alguns métodos que podem ser considerados para a construção de uma EAP, entretanto, apenas um método será abordado nesse documento, por motivos de contexto da disciplina. O método escolhido é o top-down, recomendado para ser utilizado quando os gerentes do projeto não possuem muita experiência na construção de EAPs.
+
+##### Top-Down
+
+Os métodos foram descritos por meio de passos a serem seguidos, portanto aqui estão os passos para implementação do top-down: 
+
+1. Identificar os produtos finais do projeto, o que deve ser entregado para atingir os objetivos do projeto.
+ 
+2. Defina os principais entregáveis, que são muitas vezes provisórios, necessários para o projeto, mas que em si não satisfazem uma necessidade de negócios (como uma especificação de design).
+
+3. Decomponha os principais entregáveis **a um nível de detalhe apropriado para o gerenciamento e controle que se deseja**. A soma dos elementos em cada nível deve representar 100% do trabalho do elemento acima, conforme observado na [regra dos 100%](#4-regra-dos-100). **Cada pacote de trabalho da EAP deve conter apenas uma entrega.**
+
+4. Refatore e refine a EAP até que todos os stakeholders do projeto aceitem que o planejamento do projeto pode ser completado com sucesso, e que a execução e o controle irão produzir os entregáveis desejados e seus respectivos resultados.
+
+#### 7.2 Fatores genéricos para serem considerados
+
+* Cada elemento da EAP representa um único, tangível ou intangível, entregável.
+* Entregáveis incluem entregas finais e parciais que são necessárias para criar os resultados finais.
+* **Entregáveis incluem itens intangíveis como informações/comunicação, integração, administração, treinamento, gerenciamento de processos e compras.**
+
+* Todos os entregáveis devem estar incluídos de forma explícita na EAP.
+
+* Entregáveis são únicos e distintos.
+
+* Todos os mecanismos de comunicação, como reuniões de revisão, relatórios mensais, relatórios de testes, etc... **Devem estar inclusos e identificados na EAP.**
+
+* **A EAP DEVE SER ITERATIVA**
+
+* Será revisada acompanhando o processo de planejamento
+
+* **Permitir mecanismos para flexibilidade, principalmente quando o escopo do projeto pode mudar**. 
+
+#### 7.3 Julgamentos Essenciais
+
+##### 7.3.1 Determinando nível de detalhamento de uma EAP.
+
+___
 
 
 
