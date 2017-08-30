@@ -1,3 +1,8 @@
+# Conhecimentos Gerais 
+
+- [EAP/WBS]
+
+
 # Release 1
 ### Artefatos de Desenvolvimento
 - [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Documento-de-Vis%C3%A3o)
