@@ -110,7 +110,7 @@ concepts that will be discussed throughout the remaining chapters of this standa
 
 O livro detalha cada um dos elementos contidos na EAP, demonstrado na imagem abaixo: 
 
-[Exemplo Detalhado de EAP](http://i.imgur.com/ccdmX0B.png)
+![Exemplo Detalhado de EAP](http://i.imgur.com/ccdmX0B.png)
 
 
 
