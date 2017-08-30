@@ -251,7 +251,29 @@ ___
 
 ### 7. Guia de construção de uma EAP.
 
- 
+ A bibliografia, define alguns tópicos essenciais para a elaboração de uma EAP. Esses tópicos podem ser interpretados como o processo básico de construção de uma EAP. São eles [1](#bibliografia):
+> 5.2 Preparing a WBS
+
+> 5.3 General Factors to be Considered
+
+> 5.4 Essential Judgments
+
+> 5.5 Evaluating WBS Quality
+
+> 5.6 WBS Usage Continuum
+
+> 5.7 WBS for Program and Portfolio Management
+
+Realizando uma tradução livre, temos: 
+
+1. Preparando a EAP  
+2. Fatores genéricos para serem considerados
+3. Julgamentos Essenciais
+4. Avaliando a Qualidade da EAP 
+5. Uso contínuo da EAP
+6. EAP para gerenciamento de programa e portifólio
+
+Por questões de contexto da disciplina, apenas os 6 primeiros itens serão abordados. A dinâmica do documento será diferente, contendo apenas um resumo de cada um desses tópicos, todos os resumos são majoritariamente construídos por tradução livre, caso tenha interesse no documento original, pode acessar por esse [link](#acesso-ao-arquivo)
 
 
 
@@ -264,3 +286,6 @@ ___
 ### Bibliografia 
 
 1. Practice Standard for Work Breakdown Structures - Second Edition - (Project Management Institute)  
+
+### Acesso ao Arquivo
+[Practice Standard for Work Breakdown Structures - Second Edition - (Project Management Institute)](https://drive.google.com/file/d/0B32BGDFYg58XUFFyTG1vWjRsRTA/view?usp=sharing)
