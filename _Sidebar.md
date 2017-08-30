@@ -1,7 +1,7 @@
 # Release 1
 ### Artefatos de Desenvolvimento
 - [Documento de Visão](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Documento-de-Vis%C3%A3o)
-- [Documento de Arquitetura]()
+- [Documento de Arquitetura](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Documento-de-Arquitetura)
 - [Especificação de Casos de Uso]()  
   - [Diagrama de Casos de Uso]()
 - [Especificação Suplementar]()
