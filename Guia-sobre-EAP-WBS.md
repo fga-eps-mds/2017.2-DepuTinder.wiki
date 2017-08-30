@@ -268,14 +268,14 @@ ___
 
 Realizando uma tradução livre, temos: 
 
-1. Preparando a EAP  
-2. Fatores genéricos para serem considerados
-3. Julgamentos Essenciais
-4. Avaliando a Qualidade da EAP 
-5. Uso contínuo da EAP
+1. [Preparando a EAP](#71-preparando-a-eap)  
+2. [Fatores genéricos para serem considerados](#72-fatores-genéricos-para-serem-considerados)
+3. [Julgamentos Essenciais](#73-julgamentos-essenciais)
+4. [Avaliando a Qualidade da EAP](#6-definindo-a-qualidade-da-eap) 
+5. [Uso contínuo da EAP](#75-uso-contínuo-da-eap)
 6. EAP para gerenciamento de programa e portifólio
 
-Por questões de contexto da disciplina, apenas os 6 primeiros itens serão abordados. A dinâmica do documento será diferente, contendo apenas um resumo de cada um desses tópicos, todos os resumos são majoritariamente construídos por tradução livre, caso tenha interesse no documento original, pode acessar por esse [link](#acesso-ao-arquivo). O capítulo que trata desse assunto é o 5º.
+Por questões de contexto da disciplina, apenas os 5 primeiros itens serão abordados. A dinâmica do documento será diferente, contendo apenas um resumo de cada um desses tópicos, todos os resumos são majoritariamente construídos por tradução livre, caso tenha interesse no documento original, pode acessar por esse [link](#acesso-ao-arquivo). O capítulo que trata desse assunto é o 5º.
 
 ### 7.1 Preparando a EAP
 
@@ -343,8 +343,41 @@ Os métodos foram descritos por meio de passos a serem seguidos, portanto aqui e
 
 ### 7.3 Julgamentos Essenciais
 
-#### 7.3.1 Determinando nível de detalhamento de uma EAP.
+#### 7.3.1 Determinando nível de detalhamento de uma EAP
 
+O processo de desenvolvimento de uma EAP, é descrita como o processo de decomposição em níveis sucessívos, acrescentando em detalhes, culminando em um nível de detalhe que capture todos os elementos de escopo do projeto. **O nível de detalhamento de uma EAP depende do tamanho do projeto e reflete o equilíbrio entre complexidade, risco e a necessidade de controle dos gestores do projeto.**
+
+Para determinar até quando detalhar sua EAP, algumas considerações devem ser feitas sobre: 
+
+* **Escopo e detalhamento do pacote de trabalho**: 
+  - Algum elemento da EAP possui mais de um entregável? 
+  - Uma porção do trabalho a ser realizado dentro de um elemento da EAP pode ser agendado como uma unidade?
+  - O elemento da EAP está claro para todos os stakeholders?
+  - Existe interesse de algum stakeholder de acompanhar o status de um pacote de trabalho contida dentro de um elemento da EAP?
+
+* **Recursos e Riscos**: 
+  - O pacote de trabalho pode ser responsabilidade de apenas uma pessoa? (Por mais que um pacote de trabalho possua diversos recursos linkados, você deve ser capaz de responsabilizar apenas um indivíduo pelo sucesso de entrega do pacote.) 
+  - Existem riscos específicos associados a cada elemento da EAP?
+  - Os riscos contidos no elemento da EAP conseguem ser identificados?
+
+* **Custos e Tempo**: 
+  - Existe algum intervalo de tempo significativo na execução do pacote de trabalho contido em um elemento da EAP? 
+  - Existe alguma necessidade de definir, separadamente, o custo dos entregáveis contidos em um elemento da EAP?
+
+
+#### 7.3.2 Seleção de quais tipos de elementos devem ser incluídos na EAP
+
+* **Alguns projetos precisam de determinados tipos de elementos que não são necessários em outros projetos.** Por exemplo, em um projeto que envolve a produção de diversos tipos de produtos, seria necessário incluir um tipo de elemento chamado "integração", ou "montagem", para que os pacotes de trabalho contidos nesses elementos pudessem ser acompanhados, rastreados, etc. Ao passo que um projeto cujo o produto é a definição de um processo de negócios, talvez não precise desse tipo de elemento.
+
+A bibliografia deixa bem claro que dependendo do tipo de projeto, elementos de documentação, administração ou até gerenciamento não seriam necessários, e que cada projeto deve se adequar ao que é necessário para o sucesso do projeto.
+
+
+
+### 7.4 [Avaliando a Qualidade da EAP](#6-definindo-a-qualidade-de-uma-eap)
+
+### 7.5 Uso contínuo da EAP
+
+A bibliografia diferencia o uso da EAP por equipes inexperientes e equipes experientes. De acordo com a bibliografia, times mais experientes irão utilizar a EAP durante todo o ciclo do projeto, criando relacionamentos com outros artefatos de gestão. (Infelizmente não especifica como seria esse uso. Para nossa tristeza)
 ___
 
 
