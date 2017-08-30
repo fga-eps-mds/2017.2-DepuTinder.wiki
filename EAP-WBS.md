@@ -5,7 +5,7 @@ Esse documento tem como objetivo esclarecer possíveis dúvidas sobre a definiç
 1. [Visão Geral sobre EAP/WBS](#1-visão-geral-sobre-eap)
 2. [Objetivos da EAP](#2-objetivos-da-eap)
 3. [Entregáveis](#3-entregáveis)
-4. [Regra dos 100%](#4-regra-dos-100%)
+4. [Regra dos 100%](#4-regra-dos-100)
 5. [Exemplo Básico de EAP](#5-exemplo-básico-de-eap)
 6. [Definindo a Qualidade de uma EAP](#6-definindo-a-qualidade-de-uma-eap)
 ___
