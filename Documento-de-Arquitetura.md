@@ -47,26 +47,26 @@
 
 ### 2. Representação da Arquitetura
 
-<p align="justify">&emsp;&emsp;O padrão de arquitetura será uma adaptação do Model-View-Controller, que separa as formas de interação entre software e usuário. Essa adaptação será o padrão *Model-Controller-Controller-View*. Para que isso ocorra existirá uma uma integração entre as tecnologias Django Rest framework versão 3 com uma combinação entre o React 15.4.0 e o Redux 3.7.2.</p>
+<p align="justify">&emsp;&emsp;O padrão de arquitetura será uma adaptação do Model-View-Controller, que separa as formas de interação entre software e usuário. Essa adaptação será o padrão <i>Model-Controller-Controller-View</i>. Para que isso ocorra existirá uma uma integração entre as tecnologias Django Rest framework versão 3 com uma combinação entre o React 15.4.0 e o Redux 3.7.2.</p>
 
 ### 2.1 Django Rest framework (versão 3)
 
-<p align="justify">&emsp;&emsp;Django API Rest é um framework que facilita a construção de Web APIs. O Django fará o papel de um *Model-Controller*, capturando as informações do banco de dados original do governo, chamado de Dados Abertos. Uma vez que essas informações forem retiradas o Controller irá separá-las, guardando no banco de dados da aplicação somente aquelas que forem ser utilizadas. Ele também será usado para construir um API que passará as informações deste banco de dados local para o Redux.</p>
+<p align="justify">&emsp;&emsp;Django API Rest é um framework que facilita a construção de Web APIs. O Django fará o papel de um <i>Model-Controller</i>, capturando as informações do banco de dados original do governo, chamado de Dados Abertos. Uma vez que essas informações forem retiradas o Controller irá separá-las, guardando no banco de dados da aplicação somente aquelas que forem ser utilizadas. Ele também será usado para construir um API que passará as informações deste banco de dados local para o Redux.</p>
 
 ![untitled diagram](https://user-images.githubusercontent.com/1852287/29849208-a8dcfd92-8cfb-11e7-841a-b3e0dcd9b7c8.png)<br>
 Figura 1. Modelo do Django Rest Framework.
 
 ### 2.2 React/Redux
 
-<p align="justify">&emsp;&emsp;A combinação entre o  React e o Redux irá realizar a função de um *View-Controller*.  O React.js é uma biblioteca JavaScript e será utilizada para  representar a camada *View*, já que facilita a construção de componentes reutilizáveis e bem modularizados. O Redux funcionará como a camada *Controller*, para definir e controlar os estados da aplicação e os dados que serão passados para os componentes através das ações ocorridas.</p>
+<p align="justify">&emsp;&emsp;A combinação entre o  React e o Redux irá realizar a função de um <i>View-Controller</i>.  O React.js é uma biblioteca JavaScript e será utilizada para  representar a camada <i>View</i>, já que facilita a construção de componentes reutilizáveis e bem modularizados. O Redux funcionará como a camada <i>Controller</i>, para definir e controlar os estados da aplicação e os dados que serão passados para os componentes através das ações ocorridas.</p>
 
 <img src=https://camo.githubusercontent.com/9de527b9432cc9244dc600875b46b43311918b59/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6d656469612d702e736c69642e65732f75706c6f6164732f3336343831322f696d616765732f323438343739302f415243482d5265647578322d657874656e6465642d7265616c2d6465636c657261746976652e676966 width="300"><br>
 Figura 2. Representação do funcionamentos do React+Redux.
 
-<p align="justify">&emsp;&emsp;Na camada *View*, ao ocorrer algum evento em algum componente React, é enviada uma *Action* para a *Store* que passará dois argumentos para a *Reducer*, o estado atual do componente e a ação realizada. A *Reducer* irá computar o próximo estado do componente. Desse modo é possível obter componentes conexos e independentes, gerando maior confiabilidade no sistema.</p>
+<p align="justify">&emsp;&emsp;Na camada <i>View</i>, ao ocorrer algum evento em algum componente React, é enviada uma <i>Action</i> para a <i>Store</i> que passará dois argumentos para a <i>Reducer</i>, o estado atual do componente e a ação realizada. A <i>Reducer</i> irá computar o próximo estado do componente. Desse modo é possível obter componentes conexos e independentes, gerando maior confiabilidade no sistema.</p>
 
 
-![react-redux 2](https://user-images.githubusercontent.com/1852287/29849228-bdcc60da-8cfb-11e7-9079-d0d0e445e8b2.png)<br>
+![react-redux 3](https://user-images.githubusercontent.com/1852287/29850804-95a8e992-8d06-11e7-952a-62044b0209dd.png)<br>
 Figura 3. Modelo do React+Redux.
 
 ### 3. Metas e Restrições de Arquitetura
