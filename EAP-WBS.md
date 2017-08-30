@@ -112,6 +112,10 @@ O livro detalha cada um dos elementos contidos na EAP, demonstrado na imagem aba
 
 ![Exemplo Detalhado de EAP](http://i.imgur.com/ccdmX0B.png)
 
+Entregáveis iterativos, ou seja, entregáveis que são realizados em cada fase do projeto, também podem ser representados em uma EAP. **Mesmo que a EAP não esteja sendo dividida em fases do projeto**. Como podemos ver no exemplo dado pelo livro [1](#bibliografia)
+
+![Entregáveis Iterativos?](http://i.imgur.com/ccdmX0B.png)
+
 
 
 
