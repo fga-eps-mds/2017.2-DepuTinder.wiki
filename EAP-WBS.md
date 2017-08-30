@@ -6,7 +6,7 @@ Esse documento tem como objetivo esclarecer possíveis dúvidas sobre a definiç
 2. [Objetivos da EAP](#2-objetivos-da-eap)
 3. [Entregáveis](#3-entregáveis)
 4. [Regra dos 100%](#4-regra-dos-100%)
-5. Exemplo Básico de EAP
+5. [Exemplo Básico de EAP](#5-exemplo-básico-de-eap)
 6.
 ___
 
@@ -91,6 +91,19 @@ ___
 
 A regra define que uma EAP deve conter 100% do trabalho definido pelo escopo do projeto, e capturar **todos** os entregáveis, sejam eles internos e externos. É importante lembrar que a regra dos 100% também se aplica ao nível de atividades, ou seja, o trabalho representado pelas atividades em cada pacote de trabalho, deve somar 100% do trabalho necessário para finalizar o pacote de trabalho.
 ___
+
+### 5. Exemplo Básico de EAP
+
+A bibliografia toma como exemplo básico de EAP, uma suposta EAP para construção de uma bicicleta. Antes de mostrar a imagem, o livro explica que [1](#bibliografia) : 
+
+> The scope of a project can be decomposed in multiple ways. Regardless of the manner
+of decomposition, the sum of the work packages for each different decomposition
+should add up to the same scope of work. The following sample WBS illustrates key
+concepts that will be discussed throughout the remaining chapters of this standard.
+
+**Realizando uma tradução livre, temos que:**
+
+* O escopo de um projeto pode ser decomposto de **diversas formas**. **Independentemente do tipo de decomposição, a soma dos pacotes de trabalho para cada tipo de decomposição deve resultar no mesmo escopo de trabalho**.
 
 
 
