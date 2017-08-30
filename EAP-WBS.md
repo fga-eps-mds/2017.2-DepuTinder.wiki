@@ -4,15 +4,15 @@ Esse documento tem como objetivo esclarecer possíveis dúvidas sobre a definiç
 
 1. [Visão Geral sobre EAP/WBS](#1-visão-geral-sobre-eap)
 2. [Objetivos da EAP](#2-objetivos-da-eap)
-3. O que são entregáveis?
-4. Regra dos 100%
+3. [Entregáveis](#3-entregáveis)
+4. [Regra dos 100%](#4-regra-dos-100%)
 5. Exemplo Básico de EAP
 6.
 ___
 
 ### 1. Visão Geral sobre EAP
 
-De acordo com [1](#bibliografia)
+**De acordo com [1](#bibliografia)**
 
 > Successful project management relies on thorough planning. This begins by defining
 the project objectives with sufficiently detailed information. The Work Breakdown
@@ -20,13 +20,13 @@ Structure (WBS) provides the foundation for defining work as it relates to proje
 objectives. The WBS also establishes the framework for managing the work to its
 completion.
 
-Realizando uma tradução livre, temos que: 
+** Realizando uma tradução livre, temos que: **
 
 * A EAP fornece a base para definição do trabalho em relação aos objetivos do projeto.
 * A EAP serve como ferramenta para a gestão do trabalho até sua conclusão.
 ___
 ### 2. Objetivos da EAP
-De acordo com [1](#bibliografia)
+** De acordo com [1](#bibliografia) **
 
 > The WBS is used in projects as follows:
 > * To define the project’s scope of work in terms of deliverables and to further decompose these deliverables into components. Depending upon the decomposition
@@ -43,7 +43,7 @@ schedule, risk, performance, dependencies, and budget.
 
 > * As a key input to other project management processes and deliverables.
 ___
-Realizando uma tradução livre, temos que: 
+** Realizando uma tradução livre, temos que: **
 
 * A EAP é utilizada para definição do escopo do trabalho em termos de **entregáveis** e para futura decomposição desses entregáveis em componentes. Dependendo do método utilizado para decomposição, a EAP pode também definir o **ciclo de vida do projeto**, bem como os **entregáveis adequados ao projeto, ao programa ou ao portifólio**. Essa decomposição do escopo do projeto equilibra a necessidade de controle do gerenciamento, com a representação de um nível de detalhe apropriado da EAP. 
 
@@ -55,9 +55,8 @@ Realizando uma tradução livre, temos que:
 
 * A EAP é utilizada como entrada/input de outros processos de gerenciamento de projetos. 
 ___
-### Conceitos Básicos e Dicionário
 
-#### Entregáveis 
+#### 3. Entregáveis 
 
 De acordo com [1](#bibliografia) um entregável é: 
 > Any unique and verifiable product, result, or capability to perform a service that
@@ -66,14 +65,14 @@ narrowly in reference to an external deliverable, which is a deliverable that is
 subject to approval by the project sponsor or customer.
 ___
 
-Realizando uma tradução livre, temos que: 
+**Realizando uma tradução livre, temos que:** 
 
 Um entregável é qualquer produto, resultado, ou capacidade de realizar um serviço que deve ser produzido para completar um processo, fase ou projeto, que por sua vez deve ser único e verificável. Muitas vezes usado de forma mais restrita em relação a um produto externo, ou seja, um produto que está sujeito à aprovação do patrocinador ou cliente do projeto.
 ___
 
-### Regra dos 100%
+### 4. Regra dos 100%
 
-De acordo com [1](#bibliografia)
+** De acordo com [1](#bibliografia) **
 > The 100% rule (Haugan, 2002, p 17) is a core characteristic of the WBS. This rule states
 that the WBS includes 100% of the work defined by the project scope and captures
 ALL deliverables—internal, external, and interim—in terms of work to be completed,
@@ -88,7 +87,7 @@ The work represented by the activities in each work package must add up to 100% 
 the work necessary to complete the work package.
 ___
 
-Realizando uma tradução livre **resumida**, temos:
+**Realizando uma tradução livre resumida, temos:**
 
 A regra define que uma EAP deve conter 100% do trabalho definido pelo escopo do projeto, e capturar **todos** os entregáveis, sejam eles internos e externos. É importante lembrar que a regra dos 100% também se aplica ao nível de atividades, ou seja, o trabalho representado pelas atividades em cada pacote de trabalho, deve somar 100% do trabalho necessário para finalizar o pacote de trabalho.
 ___
