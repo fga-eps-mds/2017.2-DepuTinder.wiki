@@ -1,0 +1,111 @@
+### Considerações Iniciais
+
+Esse documento tem como objetivo esclarecer possíveis dúvidas sobre a definição, estruturação e a construção de uma EAP. Tendo como suporte forte embasamento bibliográfico, o documento passa por esses tópicos abaixo: 
+
+1. [Visão Geral sobre EAP/WBS](#1-visão-geral-sobre-eap)
+2. [Objetivos da EAP](#2-objetivos-da-eap)
+3. O que são entregáveis?
+4. Regra dos 100%
+5. Exemplo Básico de EAP
+6.
+___
+
+### 1. Visão Geral sobre EAP
+
+De acordo com [1](#bibliografia)
+
+> Successful project management relies on thorough planning. This begins by defining
+the project objectives with sufficiently detailed information. The Work Breakdown
+Structure (WBS) provides the foundation for defining work as it relates to project
+objectives. The WBS also establishes the framework for managing the work to its
+completion.
+
+Realizando uma tradução livre, temos que: 
+
+* A EAP fornece a base para definição do trabalho em relação aos objetivos do projeto.
+* A EAP serve como ferramenta para a gestão do trabalho até sua conclusão.
+___
+### 2. Objetivos da EAP
+De acordo com [1](#bibliografia)
+
+> The WBS is used in projects as follows:
+> * To define the project’s scope of work in terms of deliverables and to further decompose these deliverables into components. Depending upon the decomposition
+method used, the WBS can also define the project’s life cycle as well as the deliverables appropriate to the project, program, or portfolio. This project scope decomposition balances management’s need for control with representation of an appropriate level of detail in the WBS.
+
+> * To provide the project management team with a framework on which to base
+project status and progress reports.
+
+> * To facilitate communication between the project manager and stakeholders
+throughout the life of the project. The WBS can be used to communicate information
+regarding the project scope. In combination with additional data, the WBS is the
+framework for communicating information that includes, but is not limited to,
+schedule, risk, performance, dependencies, and budget.
+
+> * As a key input to other project management processes and deliverables.
+___
+Realizando uma tradução livre, temos que: 
+
+* A EAP é utilizada para definição do escopo do trabalho em termos de **entregáveis** e para futura decomposição desses entregáveis em componentes. Dependendo do método utilizado para decomposição, a EAP pode também definir o **ciclo de vida do projeto**, bem como os **entregáveis adequados ao projeto, ao programa ou ao portifólio**. Essa decomposição do escopo do projeto equilibra a necessidade de controle do gerenciamento, com a representação de um nível de detalhe apropriado da EAP. 
+
+   - OBS: A granularização da EAP irá depender da necessidade de controle do gerenciamento do trabalho do projeto. Quanto mais granularizado, mais controle, entretanto, mais esforço. Portanto, a granularização **varia de projeto a projeto** dependendo da necessidade de controle de gerenciamento.
+
+* A EAP é utilizada para fornecer, ao time de gerenciamento do projeto, uma ferramenta para acompanhar o status do projeto e seu progresso.
+
+* A EAP é utilizada para facilitar a comunicação entre os stakeholders e os gerentes do projeto, **durante todo o ciclo de vida do projeto**. A EAP pode ser utilizada para comunicar informações em relação ao escopo do projeto. Combinando a EAP com outras informações, a EAP se torna uma ferramenta para comunicar informações sobre o **cronograma**, os **riscos**, a **performance**, as **dependências** e os **custos** do projeto, não se limitando apenas aos citados.
+
+* A EAP é utilizada como entrada/input de outros processos de gerenciamento de projetos. 
+___
+### Conceitos Básicos e Dicionário
+
+#### Entregáveis 
+
+De acordo com [1](#bibliografia) um entregável é: 
+> Any unique and verifiable product, result, or capability to perform a service that
+must be produced to complete a process, phase, or project. Often used more
+narrowly in reference to an external deliverable, which is a deliverable that is
+subject to approval by the project sponsor or customer.
+___
+
+Realizando uma tradução livre, temos que: 
+
+Um entregável é qualquer produto, resultado, ou capacidade de realizar um serviço que deve ser produzido para completar um processo, fase ou projeto, que por sua vez deve ser único e verificável. Muitas vezes usado de forma mais restrita em relação a um produto externo, ou seja, um produto que está sujeito à aprovação do patrocinador ou cliente do projeto.
+___
+
+### Regra dos 100%
+
+De acordo com [1](#bibliografia)
+> The 100% rule (Haugan, 2002, p 17) is a core characteristic of the WBS. This rule states
+that the WBS includes 100% of the work defined by the project scope and captures
+ALL deliverables—internal, external, and interim—in terms of work to be completed,
+including project management. The 100% rule is one of the most important principles
+guiding the development, decomposition and evaluation of the WBS. The rule applies
+at all levels within the hierarchy: the sum of the work at the ‘‘child’’ level must equal
+100% of the work represented by the ‘‘parent’’ and the WBS should not include any
+work that falls outside the actual scope of the project, that is, it cannot include more
+than 100% of the work.
+It is important to remember that the 100% rule also applies at the activity level.
+The work represented by the activities in each work package must add up to 100% of
+the work necessary to complete the work package.
+___
+
+Realizando uma tradução livre **resumida**, temos:
+
+A regra define que uma EAP deve conter 100% do trabalho definido pelo escopo do projeto, e capturar **todos** os entregáveis, sejam eles internos e externos. É importante lembrar que a regra dos 100% também se aplica ao nível de atividades, ou seja, o trabalho representado pelas atividades em cada pacote de trabalho, deve somar 100% do trabalho necessário para finalizar o pacote de trabalho.
+___
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Bibliografia 
+
+1. Practice Standard for Work Breakdown Structures - Second Edition - (Project Management Institute)  
