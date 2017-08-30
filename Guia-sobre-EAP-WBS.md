@@ -11,7 +11,7 @@ Esse documento tem como objetivo esclarecer possíveis dúvidas sobre a definiç
 7. [Guia de Construção de uma EAP](#7-guia-de-construção-de-uma-eap)
 ___
 
-### 1. Visão Geral sobre EAP
+## 1. Visão Geral sobre EAP
 
 **De acordo com [1](#bibliografia)**
 
@@ -26,7 +26,7 @@ completion.
 * A EAP fornece a base para definição do trabalho em relação aos objetivos do projeto.
 * A EAP serve como ferramenta para a gestão do trabalho até sua conclusão.
 ___
-### 2. Objetivos da EAP
+## 2. Objetivos da EAP
 **De acordo com [1](#bibliografia)**
 
 > The WBS is used in projects as follows:
@@ -57,7 +57,7 @@ ___
 * A EAP é utilizada como entrada/input de outros processos de gerenciamento de projetos. 
 ___
 
-#### 3. Entregáveis 
+## 3. Entregáveis 
 
 **De acordo com [1](#bibliografia) um entregável é:** 
 > Any unique and verifiable product, result, or capability to perform a service that
@@ -71,7 +71,7 @@ ___
 Um entregável é qualquer produto, resultado, ou capacidade de realizar um serviço que deve ser produzido para completar um processo, fase ou projeto, que por sua vez deve ser único e verificável. Muitas vezes usado de forma mais restrita em relação a um produto externo, ou seja, um produto que está sujeito à aprovação do patrocinador ou cliente do projeto.
 ___
 
-### 4. Regra dos 100%
+## 4. Regra dos 100%
 
 **De acordo com [1](#bibliografia)**
 > The 100% rule (Haugan, 2002, p 17) is a core characteristic of the WBS. This rule states
@@ -93,7 +93,7 @@ ___
 A regra define que uma EAP deve conter 100% do trabalho definido pelo escopo do projeto, e capturar **todos** os entregáveis, sejam eles internos ou externos. É importante lembrar que a regra dos 100% também se aplica ao nível de atividades, ou seja, o trabalho representado pelas atividades em cada pacote de trabalho, deve somar 100% do trabalho necessário para finalizar o pacote de trabalho.
 ___
 
-### 5. Exemplo Básico de EAP
+## 5. Exemplo Básico de EAP
 
 A bibliografia toma como exemplo básico de EAP, uma suposta EAP para construção de uma bicicleta. Antes de mostrar a imagem, o livro explica que [1](#bibliografia) : 
 
@@ -119,7 +119,7 @@ Entregáveis iterativos, ou seja, entregáveis que são realizados em cada fase 
 
 
 
-### 6. Definindo a qualidade de uma EAP
+## 6. Definindo a qualidade de uma EAP
 
 De acordo com a bibliografia, uma EAP tem características **core** que ajudam a definir sua qualidade [1](#bibliografia): 
 
@@ -249,7 +249,7 @@ while to-be-designed components might need to be described in greater detail. To
 
 ___ 
 
-### 7. Guia de construção de uma EAP.
+## 7. Guia de construção de uma EAP.
 
  A bibliografia, define alguns tópicos essenciais para a elaboração de uma EAP. Esses tópicos podem ser interpretados como o processo básico de construção de uma EAP. São eles [1](#bibliografia):
 > 5.2 Preparing a WBS
@@ -277,7 +277,7 @@ Realizando uma tradução livre, temos:
 
 Por questões de contexto da disciplina, apenas os 6 primeiros itens serão abordados. A dinâmica do documento será diferente, contendo apenas um resumo de cada um desses tópicos, todos os resumos são majoritariamente construídos por tradução livre, caso tenha interesse no documento original, pode acessar por esse [link](#acesso-ao-arquivo). O capítulo que trata desse assunto é o 5º.
 
-#### 7.1 Preparando a EAP
+### 7.1 Preparando a EAP
 
 A EAP evolui por meio da consideração iterativa dos objetivos do projeto, podendo ser objetivos técnicos, objetivos de negócio, objetivos funcionais, objetivos de performance, etc. Uma versão alto-nível de uma EAP pode ser construída nos primeiros estágios do projeto. Uma vez que o projeto está definido e as especificações estão prontas, uma EAP mais detalhada poderá então ser desenvolvida. A EAP deve ser customizável de acordo com as necessidades e os requisitos específicos do projeto. Algumas perguntas interessantes devem ser respondidas ao iniciar o processo de construção de uma EAP, são elas: 
 
@@ -311,7 +311,7 @@ Todas essas questões **não precisam ser respondidas de imediato**. Mas é de e
 
 Existem alguns métodos que podem ser considerados para a construção de uma EAP, entretanto, apenas um método será abordado nesse documento, por motivos de contexto da disciplina. O método escolhido é o top-down, recomendado para ser utilizado quando os gerentes do projeto não possuem muita experiência na construção de EAPs.
 
-##### Top-Down
+#### Top-Down
 
 Os métodos foram descritos por meio de passos a serem seguidos, portanto aqui estão os passos para implementação do top-down: 
 
@@ -323,7 +323,7 @@ Os métodos foram descritos por meio de passos a serem seguidos, portanto aqui e
 
 4. Refatore e refine a EAP até que todos os stakeholders do projeto aceitem que o planejamento do projeto pode ser completado com sucesso, e que a execução e o controle irão produzir os entregáveis desejados e seus respectivos resultados.
 
-#### 7.2 Fatores genéricos para serem considerados
+### 7.2 Fatores genéricos para serem considerados
 
 * Cada elemento da EAP representa um único, tangível ou intangível, entregável.
 * Entregáveis incluem entregas finais e parciais que são necessárias para criar os resultados finais.
@@ -341,9 +341,9 @@ Os métodos foram descritos por meio de passos a serem seguidos, portanto aqui e
 
 * **Permitir mecanismos para flexibilidade, principalmente quando o escopo do projeto pode mudar**. 
 
-#### 7.3 Julgamentos Essenciais
+### 7.3 Julgamentos Essenciais
 
-##### 7.3.1 Determinando nível de detalhamento de uma EAP.
+#### 7.3.1 Determinando nível de detalhamento de uma EAP.
 
 ___
 
