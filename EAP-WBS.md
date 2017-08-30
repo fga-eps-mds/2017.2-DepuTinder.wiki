@@ -20,13 +20,13 @@ Structure (WBS) provides the foundation for defining work as it relates to proje
 objectives. The WBS also establishes the framework for managing the work to its
 completion.
 
-** Realizando uma tradução livre, temos que: **
+**Realizando uma tradução livre, temos que:**
 
 * A EAP fornece a base para definição do trabalho em relação aos objetivos do projeto.
 * A EAP serve como ferramenta para a gestão do trabalho até sua conclusão.
 ___
 ### 2. Objetivos da EAP
-** De acordo com [1](#bibliografia) **
+**De acordo com [1](#bibliografia)**
 
 > The WBS is used in projects as follows:
 > * To define the project’s scope of work in terms of deliverables and to further decompose these deliverables into components. Depending upon the decomposition
@@ -43,7 +43,7 @@ schedule, risk, performance, dependencies, and budget.
 
 > * As a key input to other project management processes and deliverables.
 ___
-** Realizando uma tradução livre, temos que: **
+**Realizando uma tradução livre, temos que:**
 
 * A EAP é utilizada para definição do escopo do trabalho em termos de **entregáveis** e para futura decomposição desses entregáveis em componentes. Dependendo do método utilizado para decomposição, a EAP pode também definir o **ciclo de vida do projeto**, bem como os **entregáveis adequados ao projeto, ao programa ou ao portifólio**. Essa decomposição do escopo do projeto equilibra a necessidade de controle do gerenciamento, com a representação de um nível de detalhe apropriado da EAP. 
 
@@ -58,7 +58,7 @@ ___
 
 #### 3. Entregáveis 
 
-De acordo com [1](#bibliografia) um entregável é: 
+**De acordo com [1](#bibliografia) um entregável é:** 
 > Any unique and verifiable product, result, or capability to perform a service that
 must be produced to complete a process, phase, or project. Often used more
 narrowly in reference to an external deliverable, which is a deliverable that is
@@ -72,7 +72,7 @@ ___
 
 ### 4. Regra dos 100%
 
-** De acordo com [1](#bibliografia) **
+**De acordo com [1](#bibliografia)**
 > The 100% rule (Haugan, 2002, p 17) is a core characteristic of the WBS. This rule states
 that the WBS includes 100% of the work defined by the project scope and captures
 ALL deliverables—internal, external, and interim—in terms of work to be completed,
