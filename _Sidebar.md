@@ -1,6 +1,6 @@
 # Conhecimentos Gerais 
 
-- [EAP/WBS](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Guia-sobre-EAP-WBS)
+- [Guia sobre EAP/WBS](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Guia-sobre-EAP-WBS)
 - [Como lidar com o Planejamento de Processos Iterativos]()
 - [Como construímos nossa EAP]()
 - [Como construímos nosso Cronograma]()
