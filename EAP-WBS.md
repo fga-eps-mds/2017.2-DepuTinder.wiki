@@ -105,9 +105,12 @@ concepts that will be discussed throughout the remaining chapters of this standa
 
 * O escopo de um projeto pode ser decomposto de **diversas formas**. **Independentemente do tipo de decomposição, a soma dos pacotes de trabalho para cada tipo de decomposição deve resultar no mesmo escopo de trabalho**.
 
+![Exemplo Básico de EAP](http://i.imgur.com/k8rhYCi.png)
 
 
+O livro detalha cada um dos elementos contidos na EAP, demonstrado na imagem abaixo: 
 
+[Exemplo Detalhado de EAP](http://i.imgur.com/ccdmX0B.png)
 
 
 
