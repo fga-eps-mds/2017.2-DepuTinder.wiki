@@ -8,10 +8,9 @@ Os projetos em geral tem partes interessadas que podem afetar o projeto de algum
 
 ## 1. Identificar partes interessadas
 ### 1.1. Identificar partes interessadas: entrada
-	1.1.1. Termo de abertura do projeto [Termo de abertura](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Termo-de-abertura)
-	1.1.2. Documento de aquisição 
-
-	1.1.4. Ativos de processos organizacionais
+* [Termo de abertura](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Termo-de-abertura)
+* Documento de aquisição 
+* Ativos de processos organizacionais
 
 ### 1.2. Identificar partes interessadas: Ferramentas e técnicas
 
