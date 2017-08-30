@@ -9,6 +9,8 @@ Esse documento tem como objetivo esclarecer possíveis dúvidas sobre a definiç
 5. [Exemplo Básico de EAP](#5-exemplo-básico-de-eap)
 6. [Definindo a Qualidade de uma EAP](#6-definindo-a-qualidade-de-uma-eap)
 7. [Guia de Construção de uma EAP](#7-guia-de-construção-de-uma-eap)
+[Bibliografia](#bibliografia)
+[Acesso ao Arquivo](#acesso-ao-arquivo)
 ___
 
 ## 1. Visão Geral sobre EAP
