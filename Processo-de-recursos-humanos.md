@@ -8,9 +8,16 @@ Esse documento auxilia a equipe de gestão a acompanhar e monitorar a equipe com
 ### 2.2. Planejar o gerenciamento dos recursos humanos: ferramentas e técnicas
 * Matriz de responsabilidades
 A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as responsabilidades de atividades a cada membro da equipe. Uma MR também é conhecida como gráfico matricial RACI, ele auxilia na visibilidade de tarefas e papéis.
+
+
 **MR para gestão do projeto:**
-|Tabela RACI|Atividade|
-|Individuo|Augusto|Gustavo|Julliana|Ricardo|Tulio|
+
+
+|Tabela RACI|                                      Atividade|
+|:----------:|:--------------------------------------------:|
+|Individuo  |Augusto | Gustavo | Julliana | Ricardo | Tulio |
+|:----------:|:-----:|:-----:|:-----:|:-----:|:-----:|
+Plano de Abertura | A | R | R | R | A |
 
 * Networking
 ### 2.3. Planejar o gerenciamento dos recursos humanos: saídas
