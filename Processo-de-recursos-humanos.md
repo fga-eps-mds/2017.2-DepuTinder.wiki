@@ -25,7 +25,7 @@ I(informed) – Quem precisa de ser mantido informado sobre a tarefa.
 |Escopo              | -      | R       | -        | R       | -     |
 |Recursos humanos    | R      | -       | R        | -       | -     |
 |Comunicações        | -      | -       | -        | -       | R     |
-|Tempo               | A      | R       | A        | R       | -     |
+|Tempo               | -      | R       | -        | R       | -     |
 |Custo               | -      | -       | R        | R       | -     | 
 |Aquisições          | R      | R       | -        | -       | -     |
 |Riscos              | -      | R       | R        | R       | -     |
