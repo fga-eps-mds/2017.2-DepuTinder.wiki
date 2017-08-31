@@ -7,6 +7,8 @@ Esse documento auxilia a equipe de gestão a acompanhar e monitorar a equipe com
 * Requisitos de recursos das atividades
 ### 2.2. Planejar o gerenciamento dos recursos humanos: ferramentas e técnicas
 * Matriz de responsabilidades
+A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as responsabilidades de atividades a cada membro da equipe. Uma MR também é conhecida como gráfico matricial RACI, ele auxilia na visibilidade de tarefas e papéis.
+
 * Networking
 ### 2.3. Planejar o gerenciamento dos recursos humanos: saídas
 [Plano de gerenciamento de recursos humanos](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
