@@ -35,7 +35,7 @@ A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as respon
              
              R: responsável     A:Responsável pela aprovação
 
-* Networking
+* **Networking**
 É uma interação entre a equipe afim de entender mais sobre temas que terão impacto no projeto. Essas interações podem ser atitudes proativas, reuniões de almoço,ou qualquer forma que os membros revelem informações que possam afetar o projeto de alguma maneira.
 
 ### 2.3. Planejar o gerenciamento dos recursos humanos: saídas
