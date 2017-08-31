@@ -1,3 +1,9 @@
+Data|Versão|Descrição|Responsável
+:---:|:------:|:-----:|:------:
+28/08|1.0|Criação da estrutura do documento|Julliana
+29/08|1.1|Objetivo, networking|Julliana
+31/08|1.2|Matriz de responsabilidades, tabela RACI|Julliana
+
 ## 1. Objetivo
 Esse documento auxilia a equipe de gestão a acompanhar e monitorar a equipe como um todo através da atribuição de papéis no projeto, tais como desenvolvedor, gestor, delegando quais as responsabilidades, habilidades necessárias e relações de hierarquias. Esse processo é mostrado na figura abaixo:
  
