@@ -9,10 +9,10 @@ Esse documento auxilia a equipe de gestão a acompanhar e monitorar a equipe com
 * Matriz de responsabilidades
 A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as responsabilidades de atividades a cada membro da equipe. Uma MR também é conhecida como gráfico matricial RACI, ele auxilia na visibilidade de tarefas e papéis, ajuda a rastrear informações, evita que pessoas sejam esquecidas.Dessa o acronomo RACI significa:
 
-R(responsible) – É o responsável por realizar a tarefa. 
-A(accountable) – Quem tem autoridade para aprovar o u desaprovar a mesma. (Presta contas)
-C(consulted) – Quem pode ser consultado durante a realização da tarefa.
-I(informed) – Quem precisa de ser mantido informado sobre a tarefa.
+* **R(responsible)** – É o responsável por realizar a tarefa. 
+* **A(accountable)** – Quem tem autoridade para aprovar o u desaprovar a mesma. (Presta contas)
+* **C(consulted)** – Quem pode ser consultado durante a realização da tarefa.
+* **I(informed)** – Quem precisa de ser mantido informado sobre a tarefa.
 
 
 **MR para gestão do projeto:**
