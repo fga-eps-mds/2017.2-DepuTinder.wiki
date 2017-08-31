@@ -14,11 +14,18 @@ A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as respon
 
 
 
-|Atividade        |Augusto | Gustavo | Julliana | Ricardo | Tulio |
-|:---------------:|:------:|:-------:|:--------:|:-------:|:-----:|
-Plano de Abertura | A      | R       | R        | R       | A     |
-
-
+|Atividade           |Augusto | Gustavo | Julliana | Ricardo | Tulio |
+|:------------------:|:------:|:-------:|:--------:|:-------:|:-----:|
+|Plano de Abertura   | A      | R       | R        | R       | A     |
+|Escopo              | A      | R       | R        | R       | A     |
+|Recursos humanos    | A      | R       | R        | R       | A     |
+|Comunicações        | A      | R       | R        | R       | A     |
+|Tempo               | A      | R       | R        | R       | A     |
+|Custo               | A      | R       | R        | R       | A     | 
+|Aquisições          | A      | R       | R        | R       | A     |
+|Riscos              | A      | R       | R        | R       | A     |
+|Partes interessadas | A      | R       | R        | R       | A     |
+|Gerenc. de Projetos | A      | R       | R        | R       | A     |
 
 * Networking
 ### 2.3. Planejar o gerenciamento dos recursos humanos: saídas
