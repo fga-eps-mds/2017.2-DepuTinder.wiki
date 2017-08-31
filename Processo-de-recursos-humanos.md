@@ -7,7 +7,12 @@ Esse documento auxilia a equipe de gestão a acompanhar e monitorar a equipe com
 * Requisitos de recursos das atividades
 ### 2.2. Planejar o gerenciamento dos recursos humanos: ferramentas e técnicas
 * Matriz de responsabilidades
-A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as responsabilidades de atividades a cada membro da equipe. Uma MR também é conhecida como gráfico matricial RACI, ele auxilia na visibilidade de tarefas e papéis.
+A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as responsabilidades de atividades a cada membro da equipe. Uma MR também é conhecida como gráfico matricial RACI, ele auxilia na visibilidade de tarefas e papéis, ajuda a rastrear informações, evita que pessoas sejam esquecidas.Dessa o acronomo RACI significa:
+
+R(responsible) – É o responsável por realizar a tarefa. 
+A(accountable) – Quem tem autoridade para aprovar o u desaprovar a mesma. (Presta contas)
+C(consulted) – Quem pode ser consultado durante a realização da tarefa.
+I(informed) – Quem precisa de ser mantido informado sobre a tarefa.
 
 
 **MR para gestão do projeto:**
@@ -16,16 +21,19 @@ A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as respon
 
 |Atividade           |Augusto | Gustavo | Julliana | Ricardo | Tulio |
 |:------------------:|:------:|:-------:|:--------:|:-------:|:-----:|
-|Plano de Abertura   | A      | R       | R        | R       | A     |
-|Escopo              | A      | R       | R        | R       | A     |
-|Recursos humanos    | A      | R       | R        | R       | A     |
-|Comunicações        | A      | R       | R        | R       | A     |
-|Tempo               | A      | R       | R        | R       | A     |
-|Custo               | A      | R       | R        | R       | A     | 
-|Aquisições          | A      | R       | R        | R       | A     |
-|Riscos              | A      | R       | R        | R       | A     |
-|Partes interessadas | A      | R       | R        | R       | A     |
-|Gerenc. de Projetos | A      | R       | R        | R       | A     |
+|Plano de Abertura   | -      | R       | R        | R       | -     |
+|Escopo              | -      | R       | A        | R       | -     |
+|Recursos humanos    | R      | -       | R        | -       | -     |
+|Comunicações        | -      | -       | -        | -       | R     |
+|Tempo               | A      | R       | A        | R       | -     |
+|Custo               | -      | -       | R        | R       | -     | 
+|Aquisições          | R      | R       | -        | -       | -     |
+|Riscos              | -      | R       | R        | R       | -     |
+|Partes interessadas | -      | -       | R        | -       | R     |
+|Gerenc. de Projetos | R      | R       | R        | -       | -     |
+
+             
+             R: responsável     A:Responsável pela aprovação
 
 * Networking
 É uma interação entre a equipe afim de entender mais sobre temas que terão impacto no projeto. Essas interações podem ser atitudes proativas, reuniões de almoço,ou qualquer forma que os membros revelem informações que possam afetar o projeto de alguma maneira.
