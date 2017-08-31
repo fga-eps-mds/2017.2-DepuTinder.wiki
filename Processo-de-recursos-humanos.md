@@ -22,7 +22,7 @@ I(informed) – Quem precisa de ser mantido informado sobre a tarefa.
 |Atividade           |Augusto | Gustavo | Julliana | Ricardo | Tulio |
 |:------------------:|:------:|:-------:|:--------:|:-------:|:-----:|
 |Plano de Abertura   | -      | R       | R        | R       | -     |
-|Escopo              | -      | R       | A        | R       | -     |
+|Escopo              | -      | R       | -        | R       | -     |
 |Recursos humanos    | R      | -       | R        | -       | -     |
 |Comunicações        | -      | -       | -        | -       | R     |
 |Tempo               | A      | R       | A        | R       | -     |
