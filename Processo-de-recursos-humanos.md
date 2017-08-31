@@ -21,16 +21,16 @@ A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as respon
 
 |Atividade           |Augusto | Gustavo | Julliana | Ricardo | Tulio |
 |:------------------:|:------:|:-------:|:--------:|:-------:|:-----:|
-|Plano de Abertura   | -      | R       | R        | R       | -     |
-|Escopo              | -      | R       | -        | R       | -     |
-|Recursos humanos    | R      | -       | R        | -       | -     |
-|Comunicações        | -      | -       | -        | -       | R     |
-|Tempo               | -      | R       | -        | R       | -     |
-|Custo               | -      | -       | R        | R       | -     | 
-|Aquisições          | R      | R       | -        | -       | -     |
-|Riscos              | -      | R       | R        | R       | -     |
-|Partes interessadas | -      | -       | R        | -       | R     |
-|Gerenc. de Projetos | R      | R       | R        | -       | -     |
+|Plano de Abertura   | A      | R       | R        | R       | -     |
+|Escopo              | -      | R       | A        | R       | -     |
+|Recursos humanos    | R      | A       | R        | -       | -     |
+|Comunicações        | -      | -       | -        | A       | R     |
+|Tempo               | -      | R       | -        | R       | A     |
+|Custo               | A      | -       | R        | R       | -     | 
+|Aquisições          | R      | R       | A        | -       | -     |
+|Riscos              | -      | R       | R        | R       | A     |
+|Partes interessadas | -      | A       | R        | -       | R     |
+|Gerenc. de Projetos | R      | R       | R        | A       | -     |
 
              
              R: responsável     A:Responsável pela aprovação
