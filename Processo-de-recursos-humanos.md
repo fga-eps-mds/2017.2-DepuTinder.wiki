@@ -13,11 +13,12 @@ A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as respon
 **MR para gestão do projeto:**
 
 
-|Tabela RACI|                                      Atividade|
-|:----------:|:--------------------------------------------:|
-|Individuo  |Augusto | Gustavo | Julliana | Ricardo | Tulio |
-|:----------:|:-----:|:-----:|:-----:|:-----:|:-----:|
-Plano de Abertura | A | R | R | R | A |
+
+|Atividade        |Augusto | Gustavo | Julliana | Ricardo | Tulio |
+|:---------------:|:------:|:-------:|:--------:|:-------:|:-----:|
+Plano de Abertura | A      | R       | R        | R       | A     |
+
+
 
 * Networking
 ### 2.3. Planejar o gerenciamento dos recursos humanos: saídas
