@@ -28,6 +28,8 @@ A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as respon
 |Gerenc. de Projetos | A      | R       | R        | R       | A     |
 
 * Networking
+É uma interação entre a equipe afim de entender mais sobre temas que terão impacto no projeto. Essas interações podem ser atitudes proativas, reuniões de almoço,ou qualquer forma que os membros revelem informações que possam afetar o projeto de alguma maneira.
+
 ### 2.3. Planejar o gerenciamento dos recursos humanos: saídas
 [Plano de gerenciamento de recursos humanos](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Recursos-Humanos)
 * Papéis e responsabilidades
