@@ -1,6 +1,6 @@
 ## 1. Objetivo
 Esse documento auxilia a equipe de gestão a acompanhar e monitorar a equipe como um todo através da atribuição de papéis no projeto, tais como desenvolvedor, gestor, delegando quais as responsabilidades, habilidades necessárias e relações de hierarquias. Esse processo é mostrado na figura abaixo:
-
+ 
 ## 2. Planejar o gerenciamento dos recursos humanos a
 ### 2.1. Planejar o gerenciamento dos recursos humanos: entrada
 * Plano de gerenciamento de projeto
@@ -8,6 +8,9 @@ Esse documento auxilia a equipe de gestão a acompanhar e monitorar a equipe com
 ### 2.2. Planejar o gerenciamento dos recursos humanos: ferramentas e técnicas
 * Matriz de responsabilidades
 A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as responsabilidades de atividades a cada membro da equipe. Uma MR também é conhecida como gráfico matricial RACI, ele auxilia na visibilidade de tarefas e papéis.
+**MR para gestão do projeto:**
+|Tabela RACI|Atividade|
+|Individuo|Augusto|Gustavo|Julliana|Ricardo|Tulio|
 
 * Networking
 ### 2.3. Planejar o gerenciamento dos recursos humanos: saídas
