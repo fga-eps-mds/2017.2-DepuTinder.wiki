@@ -66,7 +66,8 @@ Figura 2. Representação do funcionamentos do React+Redux.
 <p align="justify">&emsp;&emsp;Na camada <i>View</i>, ao ocorrer algum evento em algum componente React, é enviada uma <i>Action</i> para a <i>Store</i> que passará dois argumentos para a <i>Reducer</i>, o estado atual do componente e a ação realizada. A <i>Reducer</i> irá computar o próximo estado do componente. Desse modo é possível obter componentes conexos e independentes, gerando maior confiabilidade no sistema.</p>
 
 
-![react-redux 3](https://user-images.githubusercontent.com/1852287/29850804-95a8e992-8d06-11e7-952a-62044b0209dd.png)<br>
+![react-redux](https://user-images.githubusercontent.com/1852287/29901616-5f96eda8-8dcf-11e7-9fda-dd0fc0d814e4.png)
+<br>
 Figura 3. Modelo do React+Redux.
 
 ### 3. Metas e Restrições de Arquitetura
@@ -129,6 +130,4 @@ Figura 4. Representação dos atores do sistema.
 <https://nodejs.org/en/about/>; Acesso em 28 de agosto de 2017.
 
 >Data Flow; Disponível em: <http://redux.js.org/docs/basics/DataFlow.html>; Acesso em 28 de agosto de 2017.
-
-
 
