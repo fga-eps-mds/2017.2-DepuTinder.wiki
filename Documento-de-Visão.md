@@ -15,7 +15,7 @@ Data|Versão|Descrição|Autores
 27/08/2017|1.6|Revisão e ajustes|Amanda Muniz
 28/08/2017|1.7|Revisão e ajustes dos itens 7 e 8|Amanda Muniz, Byron Kamal, Calebe Rios e Vitor Cardoso
 28/08/2017|2.0|Liberação de Baseline|Amanda Muniz, Calebe Rios e Gustavo Inácio
-
+01/09/2017|2.1|Revisão e Ajuste do item 8|Amanda Muniz, Byron Kamal, Calebe Rios e Vitor Cardoso
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -66,9 +66,8 @@ Data|Versão|Descrição|Autores
 
 Figura 1. Tabela com resultado da pesquisa com a porcentagem de pessoas que não se sentem representadas pelos atuais políticos brasileiros.
 <br><br>
-<p align="justify">&emsp;&emsp;O software deve ser capaz de sistematizar as votações realizadas na Câmara e no Senado Federal para traçar o perfil dos candidatos, de forma que o usuário possa encontrar o representante governamental que melhor se assemelha ao seu posicionamento político. O aplicativo deve ainda exibir uma lista com informações sobres esses candidatos, visando ser totalmente imparcial. Através da sistematização das informações, o usuário poderá ter um acesso facilitado das informações, e de acordo com o gráfico abaixo, podemos ver um grande interesse nessa área.</p>
-
-<br><b>
+O software deve ser capaz de sistematizar as votações realizadas na Câmara e no Senado Federal para traçar o perfil dos candidatos, de forma que o usuário possa encontrar o representante governamental que melhor se assemelha ao seu posicionamento político. O aplicativo deve ainda exibir uma lista com informações sobres esses candidatos, visando ser totalmente imparcial. Através da sistematização das informações, o usuário poderá ter um acesso facilitado das informações, e de acordo com o gráfico abaixo, podemos ver um grande interesse nessa área.
+<br><br>
 ![Figura2](https://user-images.githubusercontent.com/1852287/29799229-97e2378c-8c38-11e7-9158-7db4aab3494d.png)
 
 Figura 2. Tabela que mostra a porcentagem de pessoas que se interessam pela aplicação.
@@ -227,8 +226,8 @@ Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas
 
 #### 3.5.1 Voto x Veto
 
-![3](https://user-images.githubusercontent.com/1852287/29688009-a832ed08-88f4-11e7-9b05-4bfc57f3a2a8.PNG)
-
+![3](https://user-images.githubusercontent.com/1852287/29688009-a832ed08-88f4-11e7-9b05-4bfc57f3a2a8.PNG)<br>
+Figura 3. Print da tela principal do app Voto x Veto.
 <br>
 <p align="justify">&emsp;&emsp;O Voto x Veto possui mais de 50 mil downloads e é popularmente conhecido como o “Tinder das eleições”. Ele ganhou esse nome pois sua inspiração veio através dos aplicativos Tinder e Lulu, onde você pode dar match com outras pessoas de seu interesse.</p>
 <p align="justify">&emsp;&emsp;No aplicativo, o usuário responde um questionário com Voto ou com Veto e com essas respostas o aplicativo traça um ranking com o candidato a presidente que tem um pensamento parecido com o seu.</p>
@@ -236,15 +235,15 @@ Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas
 
 #### 3.5.2 Govern App
 
-![capturar7](https://user-images.githubusercontent.com/1852287/29688036-ba013b8e-88f4-11e7-8375-ba66ce469e51.PNG)
-
+![capturar7](https://user-images.githubusercontent.com/1852287/29688036-ba013b8e-88f4-11e7-8375-ba66ce469e51.PNG)<br>
+Figura 4. Print da página do Govern App na Play Store.
 <br>
 <p align="justify">&emsp;&emsp;O Govern possui mais de 1000 downloads na Google Play. Feito para dar suporte aos eleitores nas eleições 2016, o app foi reformado para ser uma rede social de acompanhamento político. A função mais importante do aplicativo é o mural, onde os usuários podem fazer postagens e comentários sobre os políticos da sua região. O usuário também pode acessar um banco de dados dos políticos da região com suas informações como partido, bens declarados, a nota atingida em pesquisas de opinião, entre outras. O software está disponível para Android e iOS.</p>
 
 #### 3.5.3 Candidaturas
 
-![capturar2](https://user-images.githubusercontent.com/1852287/29687949-7e5f84aa-88f4-11e7-892f-ef37e8b91152.PNG)
-
+![capturar2](https://user-images.githubusercontent.com/1852287/29687949-7e5f84aa-88f4-11e7-892f-ef37e8b91152.PNG)<br>
+Figura 5. Print da tela principal do app Candidaturas.
 <br>
 <p align="justify">&emsp;&emsp;O software Candidaturas pertence ao Tribunal Superior Eleitoral (TSE) e atualmente possui duas versões disponíveis, Candidaturas 2014 e Candidaturas 2016, para iOS e Android. Tem  cerca de 100.000 mil downloads e 79 avaliações. O aplicativo oferece um lista de candidatos para a eleição do ano correspondente e um ficha com as informações políticas e pessoais de cada concorrente a posição política escolhida. As informações contidas no software também estão presentes no site do Tribunal Superior Eleitoral (TSE).</p>
 
@@ -322,23 +321,23 @@ Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas
 |O sistema deve ser capaz de manter dados dos deputados|Alto|
 |O sistema deve ser capaz de manter dados dos partidos|Alto|
 |O sistema deve ser capaz de manter dados das proposições da câmara dos deputados|Alto|
-|O sistema deve disponibilizar link para mais informações sobre as proposições|Alto|
+|O sistema deve disponibilizar link para mais informações sobre as proposições|Baixo|
 |O sistema deve ser capaz de manter dados sobre as votações das proposições|Alto|
 |O sistema deve ser capaz de manter dados sobre o eleitor|Alto|
 |O sistema deve ser capaz de traçar perfis ideológicos para deputados com base nas votações|Alto|
-|O sistema deve ser capaz de traçar perfis ideológicos para partidos com base nas votações|Alto|
+|O sistema deve ser capaz de traçar perfis ideológicos para partidos com base nas votações|Baixo|
 |O sistema deve ser capaz de traçar perfis ideológicos para usuários do sistema, por meio de um questionário|Alto|
 |O sistema deve ser capaz de relacionar perfis ideológicos entre usuários e deputados|Alto|
-|O sistema deve ser capaz de relacionar perfis ideológicos entre usuários e partidos|Alto|
+|O sistema deve ser capaz de relacionar perfis ideológicos entre usuários e partidos|Baixo|
 |O sistema deve ser capaz de criar um sistema de ranking de deputados, com base na relação dos perfis ideológicos entre o usuário e o deputado|Alto|
-|O sistema deve ser capaz de criar um sistema de ranking de partidos, com base na relação dos perfis ideológicos entre o usuário e o partido|Alto|
-|O sistema deve ser capaz de realizar busca por deputado|Alto|
-|O sistema deve ser capaz de realizar busca por partido|Alto|
+|O sistema deve ser capaz de criar um sistema de ranking de partidos, com base na relação dos perfis ideológicos entre o usuário e o partido|Baixo|
+|O sistema deve ser capaz de realizar busca por deputado|Médio|
+|O sistema deve ser capaz de realizar busca por partido|Médio|
 |O questionário do sistema deve ser construído com base em especialistas da área|Alto|
 |A disposição das informações obtidas no sistema deve ser imparcial|Alto|
 |Os perfis ideológicos criados pelo sistema devem ser construídos com base em especialistas da área|Alto|
-|O sistema deve ter integração com o facebook para registro e login de usuários|Alto|
-|O sistema deve ter integração com o google para registro e login de usuários|Alto|
+|O sistema deve ter integração com o facebook para registro e login de usuários|Baixo|
+|O sistema deve ter integração com o google para registro e login de usuários|Baixo|
 |O sistema deve ser capaz de compartilhar resultado em redes sociais|Baixo|
 |O sistema deve ser de fácil uso e acesso para a maioria dos eleitores brasileiros|Alto|
 |O sistema deve apontar, de forma clara e simples, quais deputados e partidos possuem maior semelhança ideológica com o eleitor|Alto|
@@ -361,4 +360,7 @@ Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas
 >Smith, Brett; **A quick guide to GPLv3**; Disponível em: <https://www.gnu.org/licenses/quick-guide-gplv3.html>; Acesso em 26 de agosto de 2017.
 
 >**Artigo Engenharia de Software 3 - Requisitos Não Funcionais**; Disponível em:
-<http://www.devmedia.com.br/artigo-engenharia-de-software-3-requisitos-nao-funcionais/9525>;Acesso em 28 de agosto de 2016.
+<http://www.devmedia.com.br/artigo-engenharia-de-software-3-requisitos-nao-funcionais/9525>;Acesso em 28 de agosto de 2017.
+
+
+
