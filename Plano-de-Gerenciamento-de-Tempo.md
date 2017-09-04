@@ -14,12 +14,12 @@ Data|Versão|Descrição|Responsável
 
 Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 :---:|:---------:|:---:|:-------:|:----:
- |Planejar o gerenciamento do cronograma| |Controlar o Cronograma| 
- |Definir as atividades| | | 
- |Sequenciar as atividades| | | 
- |Estimar os recursos das atividades| | | 
- |Estimar a duração das atividades| | | 
- |Desenvolver o cronograma| | | 
+-|Planejar o gerenciamento do cronograma|-|Controlar o Cronograma| 
+-|Definir as atividades|-|-| 
+-|Sequenciar as atividades|-|-| 
+-|Estimar os recursos das atividades|-|-| 
+-|Estimar a duração das atividades|-|-| 
+-|Desenvolver o cronograma|-|-| 
 
 
 
