@@ -4,7 +4,7 @@
 |1.1         | 04/09/2017 | Criação do Documento                                           | Julliana|
 
 ## Objetivos do documento
-Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o gerencimento do projeto, além disso auxiliar o controle e monitoramento do mesmo.
+Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o gerenciamento do projeto, além disso auxiliar o controle e monitoramento do mesmo. Dessa forma, serão apresentados conceitos aplicado ao projeto, quais são nossos entregáveis que está descrito na EAP (você pode conferir como fizemos nossa EAP [clicando aqui]() ), cronograma e nosso controle e monitoramento.
  
 ## 1. Ciclo de Vida do Projeto
 ### 1.1. Metodologia Tradicional
@@ -25,7 +25,8 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
 
 ## Monitoramento e controle
 * Ações corretivas
-* Ações preventivas
+* Ações preventivas: tabela de presença, pareamento..
+  
 * Reparo de defeito
 
 
