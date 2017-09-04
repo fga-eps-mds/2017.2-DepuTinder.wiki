@@ -15,7 +15,7 @@
 ![caminho crítico GPP](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/CPM-GPP%20(1).png)
 ![caminho crítico MDS](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/Captura%20de%20tela%20de%202017-09-03%2009-22-39.png)
 ## Cronograma
-
+![Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/Captura%20de%20tela%20de%202017-09-04%2019-55-57.png)
 ## Ferramentas utilizadas
 
 ## Gestão de Riscos
