@@ -9,6 +9,7 @@
 ### 1.1. Metodologia Tradicional
 
 ## Estrutura Analítica do Projeto (EAP)
+![EAP Versão Inicial](http://i.imgur.com/rrYwEMw.png)
 
 ## Cronograma
 
