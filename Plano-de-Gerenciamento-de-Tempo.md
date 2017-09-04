@@ -41,6 +41,30 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 #### 2.3 Sequenciar as atividades
 
 <p align="justify">&emsp;&emsp;É o processo que identifica e documenta os relacionamentos entre as atividades do projeto. A principal vantagem de executar esse processo é definir a sequência lógica do trabalho para obter o mais alto nível de eficiência em todas as restrições do projeto.<br>
+&emsp;&emsp;As principais entradas necessárias para esse processo são a lista de atividades e os atributos das atividades (para entender a relação de predecessores e sucessores).<br>
+&emsp;&emsp;A principal saída do processo de sequenciar as atividades é o diagrama de rede do cronograma do projeto.<br></p>
+
+#### 2.4 Estimar os recursos das atividades
+
+<p align="justify">&emsp;&emsp;É o processo que estimativa os tipos e quantidades de material, recursos humanos, equipamentos ou suprimentos que serão necessários para realizar cada atividade do projeto. Este processo é importante pois estima de forma mais precisa o custo e a duração.<br>
+&emsp;&emsp;As entradas mas relevantes para este processo são o plano de gerenciamento do cronograma,a lista de atividades, os atributos das atividades, o calendário do recurso, o registro dos riscos e as estimativas de custos das atividades.<br>
+&emsp;&emsp;As principais saídas são os requisitos de recursos das atividades e a estrutura analítica dos recursos.<br></p>
+
+#### 2.5 Estimar a duração das atividades
+
+<p align="justify">&emsp;&emsp;É o processo que estima o número de períodos de trabalho que serão necessários para terminar atividades específicas com os recursos estimados. O benefício desse processo é fornecer a principal entrada para a elaboração do cronograma, que é a quantidade de tempo de cada atividade.<br>
+&emsp;&emsp;As entradas desse processo são o plano de gerenciamento do cronograma, lista de atividades, os atributos das atividades, os requisitos de recursos das atividades, o calendário dos recursos, a declaração do escopo do projeto, o registro dos riscos e a estrutura analítica dos recursos.<br>
+&emsp;&emsp;As saídas do processo são as estimativas das durações das atividades e as atualizações nos documentos do projeto.<br></p>
+
+#### 2.6 Desenvolver o cronograma
+
+<p align="justify">&emsp;&emsp;
+
+
+
+
+
+
 
 
 
