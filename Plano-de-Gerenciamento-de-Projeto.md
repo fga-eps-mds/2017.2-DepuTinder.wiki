@@ -11,6 +11,8 @@
 ## Estrutura Analítica do Projeto (EAP)
 ![EAP Versão Inicial](http://i.imgur.com/rrYwEMw.png)
 
+## Definindo caminho crítico
+![caminho crítico GPP](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/CPM-GPP%20(1).png)
 ## Cronograma
 
 ## Ferramentas utilizadas
