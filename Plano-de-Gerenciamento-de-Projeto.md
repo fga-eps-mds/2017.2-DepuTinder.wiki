@@ -19,10 +19,6 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
 ![Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/Captura%20de%20tela%20de%202017-09-04%2019-55-57.png)
 ## Ferramentas utilizadas
 
-## Gestão de Riscos
-
-## Gestão de mudança de escopo
-
 ## Monitoramento e controle
 * Ações corretivas
 * Ações preventivas: tabela de presença, pareamento..
