@@ -4,6 +4,7 @@
 |1.1         | 04/09/2017 | Criação do Documento                                           | Julliana|
 
 ## Objetivos do documento
+Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o gerencimento do projeto, além disso auxiliar o controle e monitoramento do mesmo.
  
 ## 1. Ciclo de Vida do Projeto
 ### 1.1. Metodologia Tradicional
