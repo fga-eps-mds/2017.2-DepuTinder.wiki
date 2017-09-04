@@ -23,6 +23,7 @@
 - [Orçamento]()
 - [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 - [Cronograma]()
+- [Plano de Gerenciamento de projeto](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Projeto)
 - [Plano partes interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-partes-interessadas)
 - [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Escopo)
 # Release 2
