@@ -6,7 +6,7 @@ Data|Versão|Descrição|Responsável
 :---:|:------:|:-----:|:------:
 26/08/2017|1.0|Criação da estrutura do documento|Gustavo Braz
 28/08/2017|1.1|Elaboração do campo Objetivo e definição do processo|Ricardo
-28/08/2017|1.2|Modelagem do processo|Gustavo
+28/08/2017|1.2|Modelagem do processo|Gustavo Braz
 
 ### 1. Objetivo
 
