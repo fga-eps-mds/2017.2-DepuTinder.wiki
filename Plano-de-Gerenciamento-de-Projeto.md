@@ -2,7 +2,6 @@
 | **Versão** | **Data**   | **Descrição da Mudança**                                       | **Responsável** |
 | -----      | -----      | -----                                                          | -----           |
 |1.1         | 04/09/2017 | Criação do Documento                                           | Julliana|
-|1.2         | 04/09/2017 | Objetivos                                                      | Julliana|
 
 ## Objetivos do documento
  
