@@ -58,7 +58,17 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 
 #### 2.6 Desenvolver o cronograma
 
-<p align="justify">&emsp;&emsp;
+<p align="justify">&emsp;&emsp;É o processo que analisa as sequências das atividades, suas durações, recursos necessários e restrições do cronograma visando criar o modelo do cronograma do projeto. O principal benefício é a geração de um primeiro modelo de cronograma.<br>
+&emsp;&emsp;As entradas para desenvolver o cronograma são  o plano de gerenciamento do cronograma, a lista de atividades, os atributos das atividades, os diagramas de rede do cronograma do projeto, os requisitos de recursos das atividades, o calendários dos recursos, as estimativas de duração das atividades, a declaração do escopo do projeto, o registro dos riscos, as designações do pessoal do projeto e a estrutura analítica dos recursos<br>
+&emsp;&emsp;Como saída o processo gera a linha de base do cronograma e o cronograma do projeto<br></p>
+
+#### 2.7 Controlar o cronograma
+
+<p align="justify">&emsp;&emsp;É o processo que monitora o andamento das atividades do projeto para a atualização no seu progresso e gerenciamento de mudanças. Esse processo possibilita reconhecer os desvios do planejado e tomar medidas corretivas e preventivas, minimizando os riscos.<br>
+&emsp;&emsp;As principais entradas do processo é o próprio cronograma e o calendário do projeto.<br>
+&emsp;&emsp;As saídas obtidas são as informações sobre o desempenho do trabalho, as previsões de cronograma, que são estimativas de condições e eventos futuros, as solicitações de mudanças, atualizações no plano de gerenciamento do projeto e atualizações nos documentos do projeto.<br>
+
+
 
 
 
