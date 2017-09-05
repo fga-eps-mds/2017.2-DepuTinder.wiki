@@ -19,6 +19,17 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
 ![Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/Captura%20de%20tela%20de%202017-09-04%2019-55-57.png)
 ## Ferramentas utilizadas
 
+<p align="justify">A seguir é apresentada uma tabela com as ferramentas que foram utilizadas para a confecção do artefato. </p>
+
+| Logo | Ferramenta | Descrição |
+| :---: | :---: | --- |
+| ![telegram](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/telegram.png) | Telegram | Utilizado para mensagens rápidas, tirar dúvidas e marcar reuniões. |
+| ![Google-drive](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/Google-Drive.png) | Google drive | Utilizado como ferramenta de comunicação estática, onde os artefatos são mantidos, caso necessário. |
+| ![hangouts](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/hangouts.png) | Hangouts | Ferramenta utilizada para reuniões online. |
+| ![github](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-Time01-WikiLegis/imagens/github.png) | Github | Utilizado para disponibilizar e alterar documentos para todos através da wiki |
+| ![Gantter]() | Gantter | Utilizado para gerar o cronograma  etc. |
+| ![Draw.io]() | Draw.io| Utilizado para gerar os caminhos críticos |
+
 ## Monitoramento e controle
 * Ações corretivas
 * Ações preventivas: tabela de presença, pareamento..
