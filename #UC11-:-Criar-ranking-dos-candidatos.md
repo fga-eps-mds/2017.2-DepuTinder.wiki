@@ -1,5 +1,3 @@
-## #UC11 : Criar ranking dos candidatos.
-
 **Descrição:** O sistema irá criar um ranking de candidatos para cada usuário com base nos perfis ideológicos deles.
 
 **Ator principal:** Sistema.
