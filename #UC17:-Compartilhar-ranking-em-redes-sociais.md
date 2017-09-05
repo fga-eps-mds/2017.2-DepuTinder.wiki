@@ -1,5 +1,3 @@
-## #UC17: Compartilhar ranking em redes sociais
-
 **Descrição:** O usuário poderá compartilhar seu ranking pessoal em redes sociais como Facebook e Google+.
 
 **Ator principal:** Usuário.
