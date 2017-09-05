@@ -1,5 +1,3 @@
-## #UC04 : Remover cadastro
-
 **Descrição:** O usuário poderá remover seu cadastro do sistema.
 
 **Ator principal:**  Usuário. 
