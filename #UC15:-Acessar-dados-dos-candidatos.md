@@ -1,5 +1,3 @@
-## ## #UC15: Acessar dados dos candidatos 
-
 **Descrição:** Os atores poderão acessar os dados principais dos candidatos.
 
 **Ator principal:** Sistema e usuário.
