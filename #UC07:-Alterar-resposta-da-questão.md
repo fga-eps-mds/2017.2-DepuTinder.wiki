@@ -1,5 +1,3 @@
-## #UC07 : Alterar resposta da questão
-
 **Descrição:** O usuário poderá alterar as respostas da questão.
 
 **Ator principal:** Usuário.
