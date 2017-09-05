@@ -1,5 +1,3 @@
-## #UC14: Acessar dados das votações
-
 **Descrição:** Os atores irão acessar dados referentes às votações nos Dados Abertos do governo.
 
 **Ator principal:** Sistema e usuário.
