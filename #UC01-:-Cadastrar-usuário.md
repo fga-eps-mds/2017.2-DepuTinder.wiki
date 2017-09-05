@@ -1,5 +1,3 @@
-## #UC01 : Cadastrar usuário
-
 **Descrição:** Este caso de uso permite ao usuário se cadastrar na aplicação. Esse cadastro poderá ser feito na própria aplicação utilizando contas do Facebook ou Google.
 
 **Ator principal:** Usuário que ainda não possui cadastro.
