@@ -1,5 +1,3 @@
-## #UC13 : Acessar dados das proposições
-
 **Descrição:** Os atores irão acessar dados referentes às proposições dos Dados abertos do governo.
 
 **Ator principal:** Sistema e usuário.
