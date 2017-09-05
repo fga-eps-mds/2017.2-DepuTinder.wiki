@@ -1,5 +1,3 @@
-## #UC12: Acessar ranking
-
 **Descrição:** Os atores irão acessar o ranking
 
 **Ator principal:** Usuário.
