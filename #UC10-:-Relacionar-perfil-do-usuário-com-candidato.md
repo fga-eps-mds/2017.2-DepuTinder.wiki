@@ -1,5 +1,3 @@
-## #UC10 : Relacionar perfil do usuário com candidato
-
 **Descrição:** O sistema irá relacionar os usuários com os candidatos que melhor se adequem ao seu perfil ideológico.
 
 **Ator Principal:** Sistema.
