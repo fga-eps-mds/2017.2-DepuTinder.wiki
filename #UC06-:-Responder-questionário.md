@@ -1,5 +1,3 @@
-## #UC06 : Responder questionário
-
 **Descrição:** O usuário poderá responder questionários referentes às proposições adquiridas nos dados abertos do governo.
 
 **Ator principal:** Usuário que já possua cadastro.
