@@ -1,5 +1,3 @@
-## #UC02: Acessar cadastro
-
 **Descrição:** O usuário poderá acessar seu cadastro na aplicação.
 
 **Ator principal:** Usuário.
