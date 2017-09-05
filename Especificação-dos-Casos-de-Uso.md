@@ -13,9 +13,9 @@ Data|Versão|Descrição|Autores
 ## Casos de Uso
 
 [#UC01 : Cadastrar usuário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC01-:-Cadastrar-usu%C3%A1rio)  
-[#UC02 : Acessar usuário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC02:-Acessar-cadastro)  
-[#UC03 : Alterar usuário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC03:-Alterar-Cadastro)  
-[#UC04 : Remover usuário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC04-:-Remover-cadastro)  
+[#UC02 : Acessar cadastro](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC02:-Acessar-cadastro)  
+[#UC03 : Alterar cadastro](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC03:-Alterar-Cadastro)  
+[#UC04 : Remover cadastro](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC04-:-Remover-cadastro)  
 [#UC05 : Elaborar questionário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC05-:-Elaborar-question%C3%A1rio)  
 [#UC06 : Responder questionário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC06-:-Responder-question%C3%A1rio)  
 [#UC07 : Alterar resposta da questão](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC07:-Alterar-resposta-da-quest%C3%A3o)  
