@@ -1,5 +1,3 @@
-## #UC09 : Traçar perfil ideológico do candidato
-
 **Descrição:** O sistema irá traçar o perfil ideológico dos candidatos com base nas votações deles nas proposições. Já os candidatos que nunca participaram de votações deverão responder um questionário para formarem dados referentes aos seus posicionamentos políticos.
 
 **Ator principal:** Sistema.
