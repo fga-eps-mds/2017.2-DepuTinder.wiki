@@ -1,5 +1,3 @@
-## #UC16: Realizar busca por parlamentares
-
 **Descrição:** Os atores poderão realizar busca pelos deputados.
 
 **Ator principal:** Sistema e usuário.
