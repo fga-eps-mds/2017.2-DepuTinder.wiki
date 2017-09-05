@@ -1,5 +1,3 @@
-## #UC03 : Alterar cadastro
-
 **Descrição:** O usuário poderá alterar alguma informação fornecida no cadastro anteriormente.
 
 **Ator principal:** Usuário.
