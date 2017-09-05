@@ -1,5 +1,3 @@
-## #UC05 : Elaborar questionário
-
 **Descrição:** O administrador poderá criar o questionário que deverá ser respondido pelo usuário comum.
 
 **Ator principal:** Administrador.
