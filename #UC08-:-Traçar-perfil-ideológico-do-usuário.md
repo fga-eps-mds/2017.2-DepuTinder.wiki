@@ -1,5 +1,3 @@
-## #UC08 : Traçar perfil ideológico do usuário
-
 **Descrição:** O sistema irá traçar o perfil ideológico dos usuários com base nos resultados dos questionários respondidos por eles.
 
 **Ator principal:** Sistema.
