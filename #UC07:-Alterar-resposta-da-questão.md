@@ -1,4 +1,4 @@
-**Descrição:** O usuário poderá alterar as respostas da questão.
+**Descrição:** O usuário poderá alterar as respostas de um questionário já respondido por ele.
 
 **Ator principal:** Usuário.
 
