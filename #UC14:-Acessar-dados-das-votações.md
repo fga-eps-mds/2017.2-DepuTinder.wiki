@@ -19,4 +19,4 @@ O sistema guarda em um banco de dados local as informações filtradas.
 6. O sistema abre uma nova janela com o site do Dados Abertos.
 7. O caso de uso é encerrado.
 
-**Pós-condição:** Os dados das votações terão sido acessadas pelos diferentes atores.
+**Pós-condição:** Os dados das votações serão acessados por diferentes atores.
