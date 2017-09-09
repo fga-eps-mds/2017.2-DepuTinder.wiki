@@ -1,6 +1,7 @@
 # Modelo de Domínio
 
-![modelo de dominio](https://user-images.githubusercontent.com/1852287/30091151-6d4d241c-928e-11e7-8235-b4edab27085f.png)
+![modelo de dominio](https://user-images.githubusercontent.com/22080321/30243626-63bae63e-9584-11e7-90af-0353a3734795.png)
+
 
 ## Características
 
