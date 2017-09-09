@@ -18,7 +18,7 @@
 
 **Fluxo de exceção 01 - Dados não encontrados:**
 1. O sistema tenta acessar dados das votações do candidato.
-2. O sistema preenche esses da	dos com valores padrão que não pertencem ao conjunto de valores reais.
+2. O sistema preenche esses dados com valores padrão que não pertencem ao conjunto de valores reais.
 3. O sistema atribui um perfil padrão ao candidato.
 4. O caso de uso é encerrado.
 
