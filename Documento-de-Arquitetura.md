@@ -73,10 +73,10 @@ Figura 3. Modelo do React+Redux.
 
 ### 3. Metas e Restrições de Arquitetura
 ---
-<p align="justify">&emsp;&emsp;O sistema Me Representa será desenvolvido para ser funcional apenas quando o usuário estiver online para acessar o banco de dados da disciplina. Por rodar diretamente de um navegador, ela não está restrita a um sistema operacional ou plataforma.
-Será feita uma API com Django Rest Framework que tratará as informações presentes no banco de dados. Esses dados serão acessados pela Reducer, que é responsável por criar as rotas entre a Action e Store. O front-end será feito utilizando o React.O padrão que será utilizado Model-Controller-Controller-View, Dessa maneira, tudo que for desenvolvido pode ser refatorado com facilidade, caso seja necessário.
-Será utilizado o ambiente Ubuntu 16.04, com Django Rest framework versão 3 e uma combinação entre o React 15.4.0 e o Redux 3.7.2.
-As equipes serão dividida, em primeiro momento, entre equipe de desenvolvimento e de gestão, obedecendo a metodologia RUP. No segundo momento, não haverá divisão de função, seguindo alguns princípios da metodologia ágil.</p>
+<p align="justify">&emsp;&emsp;O sistema Me Representa será desenvolvido para ser funcional apenas quando o usuário estiver online para acessar o banco de dados da disciplina. Por rodar diretamente de um navegador, ela não está restrita a um sistema operacional ou plataforma.</p>
+<p align="justify">&emsp;&emsp;Será feita uma API com Django Rest Framework que tratará as informações presentes no banco de dados. Esses dados serão acessados pela Reducer, que é responsável por criar as rotas entre a Action e Store. O front-end será feito utilizando o React. O padrão que será utilizado Model-Controller-Controller-View, Dessa maneira, tudo que for desenvolvido pode ser refatorado com facilidade, caso seja necessário.</p>
+<p align="justify">&emsp;&emsp;Será utilizado o ambiente Ubuntu 16.04, com Django Rest framework versão 3 e uma combinação entre o React 15.4.0 e o Redux 3.7.2.</p>
+<p align="justify">&emsp;&emsp;As equipes serão dividida, em primeiro momento, entre equipe de desenvolvimento e de gestão, obedecendo a metodologia RUP. No segundo momento, não haverá divisão de função, seguindo alguns princípios da metodologia ágil.</p>
 
 ### 4. Visão dos Casos de Uso
 ---
