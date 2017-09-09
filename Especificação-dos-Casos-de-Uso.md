@@ -18,7 +18,7 @@ Data|Versão|Descrição|Autores
 [#UC04 : Remover cadastro](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC04-:-Remover-cadastro)  
 [#UC05 : Elaborar questionário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC05-:-Elaborar-question%C3%A1rio)  
 [#UC06 : Responder questionário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC06-:-Responder-question%C3%A1rio)  
-[#UC07 : Alterar resposta da questão](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC07:-Alterar-resposta-da-quest%C3%A3o)  
+[#UC07 : Alterar resposta da questão](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC07:-Alterar-resposta-de-question%C3%A1rios)  
 [#UC08 : Traçar perfil ideológico do usuário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC08-:-Tra%C3%A7ar-perfil-ideol%C3%B3gico-do-usu%C3%A1rio)  
 [#UC09 : Traçar perfil ideológico do candidato](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC09-:-Tra%C3%A7ar-perfil-ideol%C3%B3gico-do-candidato)  
 [#UC10 : Relacionar perfil do usuário com candidato](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC10-:-Relacionar-perfil-do-usu%C3%A1rio-com-candidato)  
