@@ -17,7 +17,7 @@ Os projetos em geral tem partes interessadas que podem afetar o projeto de algum
 	1.2.1. Análise de partes interessadas
 
 	1.2.2. Reuniões
-               As reunião presenciais são sempre aos sábados a tarde e algumas só de mds via hangouts que podem ser vista clicando [ aqui](https://docs.google.com/spreadsheets/d/10qTP4x_MLFnl1HYOtlyM-z5CY4q1adzw_n2Irj3-uR4/edit#gid=0)
+        As reunião presenciais são sempre aos sábados a tarde e algumas só de mds via hangouts que podem ser vista clicando [aqui](https://docs.google.com/spreadsheets/d/10qTP4x_MLFnl1HYOtlyM-z5CY4q1adzw_n2Irj3-uR4/edit#gid=0)
 ### 1.3. Identificar partes interessadas: Saídas
 
 	1.3.1. Registro das partes interessadas
