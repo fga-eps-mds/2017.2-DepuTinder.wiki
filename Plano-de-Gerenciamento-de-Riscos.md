@@ -21,7 +21,8 @@ Levando em conta o PMBOK, este planejamento busca decidir como proceder em situa
 
 A Estrutura Analítica de Riscos (EAR) permite a organização dos riscos em categorias que representam suas causas, resultando em uma estrutura hierárquica de categorias e sub-categorias.
  
-IMAGEM
+![ear](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/EAR.png)
+
 
 #### 2.2. Descrição dos itens da EAR
 Técnico:
