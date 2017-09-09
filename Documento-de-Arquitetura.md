@@ -9,7 +9,7 @@
 |26/08/2017|1.1|Seções 1.1, 1.5, 2, 2.1 e 2.2 feitas|Amanda Muniz, Gustavo Inácio, Luciana Ribeiro e Vítor Cardoso|
 |28/08/2017|1.2| Seções 1.1, 1.2, 1.3, 2, 2.1, 2.2 e 4.1 feitas ou alteradas|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Pedro Daniel, Vítor Cardoso|
 |29/08/2017|1.3|Revisão e ajustes|Amanda Muniz, Calebe Rios, Gustavo Inácio, Vítor Cardoso|
-|08/09/2017|1.4| Seções 4, 5, 6 e 7 feitas|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Vítor Cardoso|
+|08/09/2017|1.4| Seções 4, 5, 6 e 7 feitas|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio e Luciana Ribeiro|
 
 ## Sumário
 
@@ -20,16 +20,18 @@
 2. [Representação da Arquitetura](#2-representação-da-arquitetura)  
 3. [Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)  
 4. [Visão dos Casos de Uso](#4-visão-dos-casos-de-uso)  
-  4.1. [Realizações dos Casos de Uso](#41-realizações-dos-casos-de-uso)  
+   4.1. [Atores](#41-atores)  
+   4.2. [Diagrama dos Casos de Uso](#42-diagrama-dos-casos-de-uso)  
+   4.2.1. [Descrição dos Casos de Uso](#421-descrição-dos-casos-de-uso)
 5. [Visão Lógica](#5-visão-lógica)  
    5.1. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#51-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)  
-   5.1.1. [Diagrama de classes](#511-diagrama-de-classes)
-   5.1.2. [Diagrama de pacote](#512-diagrama-de-pacote)
-   5.1.3 [Banco de Dados](#513-banco-de-dados)
-   5.1.3.1 [Conceitual](#5131-conceitual)
-   5.1.3.2 [Lógico](#5132-lógico)
-6. [Visão Lógica](#6-visão-lógica)
-7. [Referências Bibliográficas](#7-referências-bibliográficas)
+   5.1.1. [Diagrama de classes](#511-diagrama-de-classes)  
+   5.1.2. [Diagrama de pacote](#512-diagrama-de-pacote)  
+   5.1.3. [Banco de Dados](#513-banco-de-dados)  
+   5.1.3.1. [Conceitual](#5131-conceitual)  
+   5.1.3.2. [Lógico](#5132-lógico)  
+6. [Visão Lógica](#6-visão-lógica)  
+7. [Referências Bibliográficas](#7-referências-bibliográficas)  
 
 
 ### 1. Introdução
@@ -80,15 +82,17 @@ As equipes serão dividida, em primeiro momento, entre equipe de desenvolvimento
 ---
 
 ### 4.1 Atores
-<p align="justify">&emsp;&emsp;1.Usuário Cadastrado: Usuário capaz de responder questionário, visualizar ranking e acessar dados de votações e parlamentares.</p>
-<p align="justify">&emsp;&emsp;2.Usuário não cadastrado: Usuário capaz de criar uma conta.</p>
-<p align="justify">&emsp;&emsp;3.Usuário Administrador: Usuário capaz de elaborar questionário e acessar dados de votações e parlamentares.</p>
+1. Usuário Cadastrado: Usuário capaz de responder questionário, visualizar ranking e acessar dados de votações e parlamentares.
+2. Usuário não cadastrado: Usuário capaz de criar uma conta.
+3. Usuário Administrador: Usuário capaz de elaborar questionário e acessar dados de votações e parlamentares.
 
 
 ### 4.2 Diagrama dos Casos de Uso
 
 ![diagrama de caso de uso](https://user-images.githubusercontent.com/22080321/30236837-aa7fdf56-94f9-11e7-962a-fc46a94d2e24.png)
 Figura 4. Diagrama dos Casos de Uso
+
+### 4.2.1 Descrição dos Casos de Uso
 
 <p align="justify">&emsp;&emsp;A seguir são descritos os casos de uso presentes no diagrama:</p>
 
@@ -147,7 +151,7 @@ O usuário poderá compartilhar seu ranking pessoal em redes sociais como Facebo
 ---
 ### 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-### 5.1.1 Diagrama de Classe
+### 5.1.1 Diagrama de Classes
 
 ![copy of diagrama de classe antigo](https://user-images.githubusercontent.com/22080321/30236839-d6107e00-94f9-11e7-86df-86b5d6a6db57.png)
 Figura 5. Diagrama de Classe.
@@ -155,29 +159,30 @@ Figura 5. Diagrama de Classe.
 ### 5.1.2 Diagrama de Pacote
 
 ![diagrama de pacote](https://user-images.githubusercontent.com/22080321/30236841-f1bd400c-94f9-11e7-8942-73568e1155a2.png)
+
 Figura 6. Diagrama de Pacote.
 
-### 5.2.2 Banco de Dados
+### 5.1.3 Banco de Dados
 
-### 5.2.2.1 Conceitual
+### 5.1.3.1 Conceitual
 
 ![conceitual](https://user-images.githubusercontent.com/22080321/30236842-0be254c2-94fa-11e7-8f97-fa42330a0787.jpg)
 Figura 7. ME-R Conceitual
 
-### 5.2.2.2 Lógico
+### 5.1.3.2 Lógico
 
 ![logico](https://user-images.githubusercontent.com/22080321/30236848-491f0100-94fa-11e7-9316-89d6ee38825c.jpg)
 Figura 8. ME-R Lógico
 
 ### 6. Visão Lógica
 ---
-<p align="justify">&emsp;&emsp;A visão lógica da aplicação é composta por quatro pacotes principais: API, Controller, Redux e React.
-	A API é responsável por fazer as requisições, a comunicação e os pedidos de acesso ao banco de dados, de forma geral ela é responsável por automatizar as modificações e acessos necessários aos dados.
-	Controller faz o controle da entrada de dados e dependendo do tipo de entrada são gerados comandos para a View ou para a Model.
-	O Redux é quem faz as requisições para a API, através das actions, e filtra os dados que vem dela, com as Reducers. Ele também deixa os dados disponíveis para o React através de sua Store.
-	O React é uma biblioteca do JavaScript que utiliza dados, os quais podem ser atualizados sem a necessidade de atualizar a página. No software, ele é responsável por criar interfaces para usuários, isto é, é a parte responsável por interagir com o usuário. Estas interfaces são responsivas, isso quer dizer, elas se adequam ao dispositivo usado, seja mobile e/ou desktop.</p>
+<p align="justify">&emsp;&emsp;A visão lógica da aplicação é composta por quatro pacotes principais: API, Controller, Redux e React.</p>
+<p align="justify">&emsp;&emsp;A API é responsável por fazer as requisições, a comunicação e os pedidos de acesso ao banco de dados, de forma geral ela é responsável por automatizar as modificações e acessos necessários aos dados.</p>
+<p align="justify">&emsp;&emsp;Controller faz o controle da entrada de dados e dependendo do tipo de entrada são gerados comandos para a View ou para a Model.</p>
+<p align="justify">&emsp;&emsp;O Redux é quem faz as requisições para a API, através das actions, e filtra os dados que vem dela, com as Reducers. Ele também deixa os dados disponíveis para o React através de sua Store.</p>
+<p align="justify">&emsp;&emsp;O React é uma biblioteca do JavaScript que utiliza dados, os quais podem ser atualizados sem a necessidade de atualizar a página. No software, ele é responsável por criar interfaces para usuários, isto é, é a parte responsável por interagir com o usuário. Estas interfaces são responsivas, isso quer dizer, elas se adequam ao dispositivo usado, seja mobile e/ou desktop.</p>
 
-### 7. Bibliografia
+### 7. Referências Bibliográficas
 
 > Django Rest Framework; Disponível em: <http://www.django-rest-framework.org/>; Acesso em 28 de agosto de 2017.
 
