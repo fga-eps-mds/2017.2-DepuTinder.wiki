@@ -58,3 +58,52 @@ Controle: Diz respeito aos riscos relacionados ao erro no controle do projeto, p
 Comunicação: Diz respeito aos riscos decorrentes de falhas de comunicação das equipes.
 
 Planejamento: Diz respeito aos riscos decorrente de erros no planejamento, como prazos muito curtos para atividades longas.
+
+### 3. Identificação dos Riscos
+
+Código|Categoria|Subcategoria|Decrição do risco
+:---:|:------:|:-----:|:------:
+1|Técnico|Tecnologia|Dificuldade na implementação da Linguagem
+2|Técnico|Requisitos|Alteração dos requisitos por parte do cliente
+3|Técnico|Qualidade|Falta de cobertura de testes unitários
+4|Técnico|Requisitos|Coleta errônea de requisitos
+5|Organizacional|Recursos|Abandono de membro da equipe
+6|Organizacional|Priorização|Priorização errônea dos requisitos
+7|Organizacional|Dependência|Impossibilidade de acesso ao banco de dados da aplicação
+8|Gerenciamento do projeto|Estimativas|Estimativas equivocadas de tempo de atividades
+9|Gerenciamento do projeto|Comunicação|Risco não comunicado
+10|Gerenciamento do projeto|Controle|Atraso no cumprimento das atividades do cronograma
+
+### 4. Análise Qualitativa e Quantitativa dos Riscos
+
+A análise qualitativa e quantitativa dos riscos do projeto é feita a partir da probabilidade de ocorrência, do impacto gerado e a partir desses dois valores a análise do grau de risco. As tabelas a seguir mostram como esses valores são definidos.
+
+ 
+Probabilidade|% de certeza
+:---:|:------:|
+1-Muito baixa|0 a 20%
+2-Baixa|20 a 40%
+3-Média|40 a 60%
+4-Alta|60 a 80%
+5-Muito Alta|> 80%
+
+O impacto varia levando em consideração a área impactada. Caso o risco gere impacto em mais de uma área, a com maior gravidade deve ser considerada.
+
+ 
+Impacto|Muito baixo (1)|Baixo (2)|Médio (3)|Alto (4)|Muito alto (5)
+Custo|Até 2% no orçamento|De 2 a 5% no orçamento|De 5 a 8% no orçamento|De 8 a 10% no orçamento|Acima de 10% no orçamento
+Tempo
+Até 2% no prazo total
+De 2 a 5% no prazo
+De 5 a 8% no prazo
+De 8 a 10% no prazo
+Acima de 10% no prazo
+Escopo
+
+
+Mudança impactará no custo
+Mudança impactará no custo e no tempo
+Mudança impactará no custo, tempo e qualidade
+
+
+
