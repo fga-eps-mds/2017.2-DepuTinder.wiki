@@ -12,7 +12,7 @@
 
 **Fluxo Alternativo:** Essa caso de uso não possui fluxo alternativo.
 
-**Fluxo de exceção 01 - Cadastro do usuário não conectado com cadastro da rede social:**
+**Fluxo de exceção 01 - Cadastro do usuário não conectado com rede social:**
 1. O usuário acessa seu ranking de candidatos.
 2. O usuário seleciona a opção de compartilhar ranking.
 3. O usuário visualiza uma tela informando que ele não está conectado à rede social.
