@@ -18,4 +18,4 @@
 5. O sistema abre uma nova janela com o site do Dados Abertos.  
 6. O caso de uso é encerrado.  
 
-**Pós-condição:** Os dados das proposições terão sido acessadas pelos diferentes atores.
+**Pós-condição:** Os dados das proposições serão acessados pelos diferentes atores.
