@@ -34,10 +34,14 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
 * Ações corretivas
 * Ações preventivas:
  Quando um dos membros de gpp monitorou a execução do documento de visão observou-se que alguns membros apesar de muito técnicos, e entender o que deve ser documentado tem grande dificuldade de documentar. Alem disso,  A partir daí foi acordado que os trabalhos de mds façam paramento conforme demanda.Os pareamentos ocorridos foram:
+
+
 | **Data** | **Tempo**|**membro 1**    | **Membro 2**    | **Atividade**        |
 | -----    | -----    | -----          | -----           | -----                | 
 |05/09     |1h        |Calebe          |Pedro            | Modelo de domínio    |
 |06/09     |1h        |Amanda          |Gustavo Inácio   | Ident. caso de teste |
+
+
 Além disso uma ação preventiva é a  tabela de presença, a qual pode ser vista a seguir:
 
   
