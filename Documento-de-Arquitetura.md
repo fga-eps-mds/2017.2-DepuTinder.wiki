@@ -9,6 +9,7 @@
 |26/08/2017|1.1|Seções 1.1, 1.5, 2, 2.1 e 2.2 feitas|Amanda Muniz, Gustavo Inácio, Luciana Ribeiro e Vítor Cardoso|
 |28/08/2017|1.2| Seções 1.1, 1.2, 1.3, 2, 2.1, 2.2 e 4.1 feitas ou alteradas|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Pedro Daniel, Vítor Cardoso|
 |29/08/2017|1.3|Revisão e ajustes|Amanda Muniz, Calebe Rios, Gustavo Inácio, Vítor Cardoso|
+|08/09/2017|1.4| Seções 4, 5, 6 e 7 feitas|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Vítor Cardoso|
 
 ## Sumário
 
@@ -18,20 +19,18 @@
   1.3. [Visão Geral](#13-visão-geral)  
 2. [Representação da Arquitetura](#2-representação-da-arquitetura)  
 3. [Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)  
-4. [Visão de Casos de Uso](#4-visão-de-casos-de-uso)  
-  4.1. [Realizações de Casos de Uso](#41-realizações-de-casos-de-uso)  
+4. [Visão dos Casos de Uso](#4-visão-dos-casos-de-uso)  
+  4.1. [Realizações dos Casos de Uso](#41-realizações-dos-casos-de-uso)  
 5. [Visão Lógica](#5-visão-lógica)  
-  5.1. [Visão Geral](#51-visão-geral)  
-  5.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)  
-6. [Visão de Processos](#6-visão-de-processos)  
-7. [Visão de Implantação](#7-visão-de-implantação)  
-8. [Visão de Implementação](#8-visão-de-implementação)  
-  8.1. [Visão Geral](#81-visão-geral)  
-  8.2. [Camadas](#82-camadas)  
-9. [Visão de Dados](#9-visão-de-dados)  
-10. [Tamanho e Desempenho](#10-tamanho-e-desempenho)  
-11. [Qualidade](#11-qualidade)  
-12. [Bibliografia](#12-bibliografia)  
+   5.1. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#51-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)  
+   5.1.1. [Diagrama de classes](#511-diagrama-de-classes)
+   5.1.2. [Diagrama de pacote](#512-diagrama-de-pacote)
+   5.1.3 [Banco de Dados](#513-banco-de-dados)
+   5.1.3.1 [Conceitual](#5131-conceitual)
+   5.1.3.2 [Lógico](#5132-lógico)
+6. [Visão Lógica](#6-visão-lógica)
+7. [Referências Bibliográficas](#7-referências-bibliográficas)
+
 
 ### 1. Introdução
 ---
@@ -72,51 +71,113 @@ Figura 3. Modelo do React+Redux.
 
 ### 3. Metas e Restrições de Arquitetura
 ---
+<p align="justify">&emsp;&emsp;O sistema Me Representa será desenvolvido para ser funcional apenas quando o usuário estiver online para acessar o banco de dados da disciplina. Por rodar diretamente de um navegador, ela não está restrita a um sistema operacional ou plataforma.
+Será feita uma API com Django Rest Framework que tratará as informações presentes no banco de dados. Esses dados serão acessados pela Reducer, que é responsável por criar as rotas entre a Action e Store. O front-end será feito utilizando o React.O padrão que será utilizado Model-Controller-Controller-View, Dessa maneira, tudo que for desenvolvido pode ser refatorado com facilidade, caso seja necessário.
+Será utilizado o ambiente Ubuntu 16.04, com Django Rest framework versão 3 e uma combinação entre o React 15.4.0 e o Redux 3.7.2.
+As equipes serão dividida, em primeiro momento, entre equipe de desenvolvimento e de gestão, obedecendo a metodologia RUP. No segundo momento, não haverá divisão de função, seguindo alguns princípios da metodologia ágil.</p>
 
-### 4. Visão de Casos de Uso
+### 4. Visão dos Casos de Uso
 ---
 
-### 4.1 Realizações de Casos de Uso
+### 4.1 Atores
+<p align="justify">&emsp;&emsp;1.Usuário Cadastrado: Usuário capaz de responder questionário, visualizar ranking e acessar dados de votações e parlamentares.</p>
+<p align="justify">&emsp;&emsp;2.Usuário não cadastrado: Usuário capaz de criar uma conta.</p>
+<p align="justify">&emsp;&emsp;3.Usuário Administrador: Usuário capaz de elaborar questionário e acessar dados de votações e parlamentares.</p>
 
-![media-20170829 1](https://user-images.githubusercontent.com/1852287/29849279-12af4536-8cfc-11e7-9c93-40eae7df8448.png)<br>
-Figura 4. Representação dos atores do sistema.
 
-|Usuário|Descrição|
-|-------|---------|
-|Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas pelos eleitores para que possam encontrar e interagir com dados dessas votações.|
-|Eleitor brasileiro|Usuário principal capaz de ver informações dos políticos e interagir com o aplicativo de forma a traçar um perfil de candidato que o represente.|
+### 4.2 Diagrama dos Casos de Uso
 
-### 4.2 Realizações de Casos de Uso
+![diagrama de caso de uso](https://user-images.githubusercontent.com/22080321/30236837-aa7fdf56-94f9-11e7-962a-fc46a94d2e24.png)
+Figura 4. Diagrama dos Casos de Uso
+
+<p align="justify">&emsp;&emsp;A seguir são descritos os casos de uso presentes no diagrama:</p>
+
+<p align="justify">&emsp;&emsp;<b>UC01 - Cadastrar usuário</b>
+Este caso de uso permite ao usuário se cadastrar na aplicação. Esse cadastro poderá ser feito na própria aplicação utilizando contas do Facebook ou Google.</b>
+
+<p align="justify">&emsp;&emsp;<b>UC02 - Acessar cadastro</b>
+O  usuário poderá acessar seu cadastro na aplicação.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC03 - Alterar cadastro</b>
+O usuário poderá alterar alguma informação fornecida no cadastro anteriormente.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC04 - Remover cadastro</b>
+O usuário poderá remover seu cadastro do sistema.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC05 - Elaborar questionário</b>
+O administrador poderá criar o questionário que deverá ser respondido pelo usuário comum.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC06 - Responder questionário</b>
+O usuário poderá responder questionários referentes às proposições adquiridas nos dados abertos do governo.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC07 - Alterar resposta da questão</b>
+O usuário poderá alterar as respostas da questão.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC08 - Traçar perfil ideológico do usuário</b>
+O sistema irá traçar o perfil ideológico dos usuários com base nos resultados dos questionários respondidos por eles.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC09 - Traçar perfil ideológico do candidato</b>
+O sistema irá traçar o perfil ideológico dos candidatos com base nas votações deles nas proposições. Já os candidatos que nunca participaram de votações deverão responder um questionário para formarem dados referentes aos seus posicionamentos políticos.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC10 - Relacionar perfil do usuário com candidato</b>
+O sistema irá relacionar os usuários com os candidatos que melhor se adequem ao seu perfil ideológico.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC11 - Criar ranking dos candidatos</b>
+O sistema irá criar um ranking de candidatos para cada usuário com base nos perfis ideológicos deles.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC12 - Acessar ranking</b>
+Os atores irão acessar o ranking</p>
+
+<p align="justify">&emsp;&emsp;<b>UC13 - Acessar dados das proposições</b>
+Os atores irão acessar dados referentes às proposições dos Dados abertos do governo.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC14 - Acessar dados das votações</b>
+Os atores irão acessar dados referentes às votações nos Dados Abertos do governo.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC15 - Acessar dados dos candidatos</b>
+	Os atores poderão acessar os dados principais dos candidatos.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC16 - Realizar busca por parlamentares</b>
+	Os atores poderão realizar busca pelos deputados.</p>
+
+<p align="justify">&emsp;&emsp;<b>UC17 - Compartilhar ranking em redes sociais</b>
+O usuário poderá compartilhar seu ranking pessoal em redes sociais como Facebook e Google+.</p>
 
 ### 5. Visão Lógica
 ---
-### 5.1 Visão Geral
+### 5.1 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+### 5.1.1 Diagrama de Classe
 
-### 6. Visão de Processos
+![copy of diagrama de classe antigo](https://user-images.githubusercontent.com/22080321/30236839-d6107e00-94f9-11e7-86df-86b5d6a6db57.png)
+Figura 5. Diagrama de Classe.
+
+### 5.1.2 Diagrama de Pacote
+
+![diagrama de pacote](https://user-images.githubusercontent.com/22080321/30236841-f1bd400c-94f9-11e7-8942-73568e1155a2.png)
+Figura 6. Diagrama de Pacote.
+
+### 5.2.2 Banco de Dados
+
+### 5.2.2.1 Conceitual
+
+![conceitual](https://user-images.githubusercontent.com/22080321/30236842-0be254c2-94fa-11e7-8f97-fa42330a0787.jpg)
+Figura 7. ME-R Conceitual
+
+### 5.2.2.2 Lógico
+
+![logico](https://user-images.githubusercontent.com/22080321/30236848-491f0100-94fa-11e7-9316-89d6ee38825c.jpg)
+Figura 8. ME-R Lógico
+
+### 6. Visão Lógica
 ---
+<p align="justify">&emsp;&emsp;A visão lógica da aplicação é composta por quatro pacotes principais: API, Controller, Redux e React.
+	A API é responsável por fazer as requisições, a comunicação e os pedidos de acesso ao banco de dados, de forma geral ela é responsável por automatizar as modificações e acessos necessários aos dados.
+	Controller faz o controle da entrada de dados e dependendo do tipo de entrada são gerados comandos para a View ou para a Model.
+	O Redux é quem faz as requisições para a API, através das actions, e filtra os dados que vem dela, com as Reducers. Ele também deixa os dados disponíveis para o React através de sua Store.
+	O React é uma biblioteca do JavaScript que utiliza dados, os quais podem ser atualizados sem a necessidade de atualizar a página. No software, ele é responsável por criar interfaces para usuários, isto é, é a parte responsável por interagir com o usuário. Estas interfaces são responsivas, isso quer dizer, elas se adequam ao dispositivo usado, seja mobile e/ou desktop.</p>
 
-### 7. Visão de Implantação
----
-
-### 8. Visão de Implementação
----
-
-### 8.1 Visão Geral
-
-### 8.2 Camadas
-
-### 9. Visão de Dados
----
-
-### 10. Tamanho e Desempenho
----
-
-### 11. Qualidade
----
-
-### 12. Bibliografia
+### 7. Bibliografia
 
 > Django Rest Framework; Disponível em: <http://www.django-rest-framework.org/>; Acesso em 28 de agosto de 2017.
 
@@ -130,4 +191,5 @@ Figura 4. Representação dos atores do sistema.
 <https://nodejs.org/en/about/>; Acesso em 28 de agosto de 2017.
 
 >Data Flow; Disponível em: <http://redux.js.org/docs/basics/DataFlow.html>; Acesso em 28 de agosto de 2017.
+
 
