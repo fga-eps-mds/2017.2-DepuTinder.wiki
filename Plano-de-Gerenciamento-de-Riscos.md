@@ -25,7 +25,7 @@ A Estrutura Analítica de Riscos (EAR) permite a organização dos riscos em cat
 
 
 #### 2.2. Descrição dos itens da EAR
-Técnico:
+##### Técnico:
 
 Requisitos: Diz respeito aos riscos derivados ou que afetem os requisitos do projeto, como por exemplo, mudança de escopo, que pode ser advinda de uma má especificação dos requisitos.
 
@@ -35,13 +35,13 @@ Complexidade: Diz respeito aos riscos relacionados à complexidade de desenvolvi
 
 Qualidade: Diz respeito à qualidade do produto, por exemplo, usabilidade, disponibilidade, entre outros.
 
-Externo
+##### Externo:
 
 Cliente: Diz respeito aos riscos que envolvem cliente do projeto, como aprovação do produto.
 
 Greve da UnB: Diz respeito ao risco de atraso do projeto devido a greve da UnB.
 
-Organizacional
+##### Organizacional:
 
 Dependências: Diz respeito às dependências do projeto, por exemplo, a API do Laboratório Hacker que provê os dados para o aplicativo.
 
@@ -49,7 +49,7 @@ Recursos Humanos: Diz respeito aos riscos relacionados aos recursos humanos do p
 
 Priorização: Diz respeito aos riscos decorrente de erros na priorização do projeto, como planejar atividades para datas anteriores às suas dependências.
 
-Gerenciamento do projeto
+##### Gerenciamento do projeto:
 
 Estimativa: Diz respeito aos riscos decorrente de erros de estimativa do projeto, como estimativas de esforço, tempo, custos, dentre outros.
 
@@ -91,19 +91,48 @@ O impacto varia levando em consideração a área impactada. Caso o risco gere i
 
  
 Impacto|Muito baixo (1)|Baixo (2)|Médio (3)|Alto (4)|Muito alto (5)
+:-----:|:------:|:-----:|:------:|:-----:|:------:|
 Custo|Até 2% no orçamento|De 2 a 5% no orçamento|De 5 a 8% no orçamento|De 8 a 10% no orçamento|Acima de 10% no orçamento
-Tempo
-Até 2% no prazo total
-De 2 a 5% no prazo
-De 5 a 8% no prazo
-De 8 a 10% no prazo
-Acima de 10% no prazo
-Escopo
+Tempo|Até 2% no prazo total|De 2 a 5% no prazo|De 5 a 8% no prazo|De 8 a 10% no prazo|Acima de 10% no prazo
+Escopo| |Mudança impactará no custo|Mudança impactará no custo e no tempo|Mudança impactará no custo, tempo e qualidade
+
+O grau de risco é definido pela multiplicação da probabilidade pelo impacto. Conforme tabela abaixo.
+
+![ear](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/probabilidade.png)
+
+Os graus de riscos serão priorizados da seguinte forma:
+##### (>14): risco elevado;
+##### (>5 e <15): risco médio;
+##### (<6): risco baixo.
 
 
-Mudança impactará no custo
-Mudança impactará no custo e no tempo
-Mudança impactará no custo, tempo e qualidade
+Cód.|Risco|Categoria|Subcategoria|Descrição do risco|Prob.|Imp.
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:----:|
+10|16|Gerencial|Controle|Atraso no cumprimento das atividades do cronograma|4|4
+1|15|Técnica|Tecnologia|Dificuldade na implementação da Linguagem|3|5
+9|12|Gerencial|Comunicação|Risco não comunicado|3|4
+3|10|Técnica|Qualidade|Falta de cobertura de testes unitários|2|5
+4|10|Técnica|Requisitos|Coleta errônea de requisitos|2|5
+2|8|Técnica|Requisitos|Alteração dos requisitos por parte do cliente|2|4
+5|8|Organizacional|Recursos|Abandono de membro da equipe|2|4
+8|6|Gerencial|Estimativas|Estimativas equivocadas de tempo de atividades|3|2
+6|3|Organizacional|Priorização|Priorização errônea dos requisitos|1|3
+7|3|Organizacional|Dependência|Impossibilidade de acesso ao banco de dados da aplicação|1|3
+
+### 5. Planejamento de respostas aos riscos
 
 
+Cód.|Risco|Descrição do risco|Ação|Descrição da ação|Responsável
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
+10|16|Atraso no cumprimento das atividades do cronograma|Prevenir|Monitoramento diário das atividades da equipe em relação às atividades do cronograma do projeto, auxílio mútuo quando percebido risco de atraso|Julliana
+1|15|Dificuldade na implementação da Linguagem|Mitigar|Realizar treinamentos e produzir e disponibilizar tutoriais|Túlio
+9|12|Risco não comunicado|Prevenir|Incentivar a comunicação de riscos entre os membros da equipe|Augusto
+3|10|Falta de cobertura de testes unitários|Prevenir|Monitorar a cobertura destes testes, não aceitar trabalho não testado como trabalho completo|Ricardo
+4|10|Coleta errônea de requisitos|Previnir|Todos os requisitos coletados devem ser validados com o cliente.|Ricardo
+2|8|Alteração dos requisitos por parte do cliente|Aceitar|Analisar todos os requisitos afetados por meio da rastreabilidade e realizar as alterações necessárias, adequando o trabalho às novas decisões|Julliana
+5|8|Abandono de membro da equipe|Aceitar|Redistribuir o trabalho entre os membros restantes da equipe|Augusto
+8|6|Estimativas equivocadas de tempo de atividades|Prevenir|Alocar um gestor experiente para a elaboração do cronograma|Gustavo
+6|3|Priorização errônea dos requisitos|Mitigar|Reanalisar a priorização dos requisitos e realocar esforços para os requisitos de maior prioridade|Julliana
+7|3|Impossibilidade de acesso ao banco de dados da aplicação|Aceitar|Criar e utilizar um banco de dados próprio com novos dados não relacionados à aplicação web|Túlio
 
+ 
