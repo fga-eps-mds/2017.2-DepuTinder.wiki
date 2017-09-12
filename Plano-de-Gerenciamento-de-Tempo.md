@@ -58,6 +58,10 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 &emsp;&emsp;As entradas desse processo são o plano de gerenciamento do cronograma, lista de atividades, os atributos das atividades, os requisitos de recursos das atividades, o calendário dos recursos, a declaração do escopo do projeto, o registro dos riscos e a estrutura analítica dos recursos.<br>
 &emsp;&emsp;As saídas do processo são as estimativas das durações das atividades e as atualizações nos documentos do projeto.<br></p>
 
+* **Técnica utilizada para estimativa**: Estimativa de três pontos (PERT).
+&emsp;&emsp;Essa técnica é utilizada quando há incertezas ou riscos na estimativa de duração das atividades do projeto, assim estima-se tempos otimistas(tO), pessimistas(tP) e provável(tPr) para cada atividade gerando uma faixa aproximada para a duração.<br>
+&emsp;&emsp;Para o cálculo dessa faixa será utilizado a <b>Distribuição Triangular<b>: tE = (tO + tP + tPr)/3 <br>
+
 #### 2.6 Desenvolver o cronograma
 
 <p align="justify">&emsp;&emsp;É o processo que analisa as sequências das atividades, suas durações, recursos necessários e restrições do cronograma visando criar o modelo do cronograma do projeto. O principal benefício é a geração de um primeiro modelo de cronograma.<br>
