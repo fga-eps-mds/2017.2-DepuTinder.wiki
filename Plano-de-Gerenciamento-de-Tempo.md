@@ -26,6 +26,8 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 
 ----
 
+![PGT](https://i.imgur.com/AUn7ukK.png)
+
 #### 2.1 Planejar o gerenciamento do cronograma
 
 <p align="justify">&emsp;&emsp;Este processo estabelece políticas, procedimentos e a documentação do cronograma do projeto. A principal vantagem desse processo é  o fornecimento de orientação e instruções de como o cronograma será gerenciado ao decorrer do projeto.<br>
