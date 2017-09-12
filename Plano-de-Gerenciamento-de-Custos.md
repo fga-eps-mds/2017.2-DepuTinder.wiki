@@ -40,3 +40,8 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 
 #### 2.3 Determinar o orçamento
 
+<p align="justify">&emsp;&emsp;É o processo que agrega os custos estimados de cada atividade para gerar uma linha base dos custos. As principais entradas são as estimativas de custos das atividades, os registros dos riscos e  os acordos com o cliente. Como principais saídas esse processo gera a linha base de custos e os requisitos de recursos financeiros do projeto.<br>
+
+#### 2.4 Controlar os custos
+
+ <p align="justify">&emsp;&emsp;É o processo de monitoramento e controle do andamento do projeto que é utilizado para atualizar o orçamento e fazer um gerenciamento de mudanças feita na linha de base de custos. 
