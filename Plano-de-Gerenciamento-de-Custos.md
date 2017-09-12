@@ -46,7 +46,7 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 
  <p align="justify">&emsp;&emsp;É o processo de monitoramento e controle do andamento do projeto, que é utilizado para atualizar o orçamento e fazer um gerenciamento de mudanças feita na linha de base de custos.<br>
 &emsp;&emsp;O método de controle utilizado será a <b>Gestão de Valor Agregado (GVA)</b> que define três dimensões importantes para cada pacote de trabalho:<br>
-* **VA - Valor Agregado**: custo orçado para as tarefas.<br>
-* **VP - Valor Planejado**: valor planejado para ser gasto.<br>
-* **CR - Custo Real**: valor já gasto.<br><br>.
-&emsp;&emsp;Depois de calculado essas três dimensões será analisados alguns indicadores que mostram a situação do projeto.<br>
+* **Valor Agregado(VA)**: custo orçado para as tarefas.<br>
+* **Valor Planejado(VP)**: valor planejado para ser gasto.<br>
+* **Custo Real(CR)**: valor já gasto.<br><br>
+&emsp;&emsp;Depois de calculado essas três dimensões serão analisados alguns indicadores que mostram a situação do projeto.<br>
