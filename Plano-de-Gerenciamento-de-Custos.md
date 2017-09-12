@@ -24,10 +24,16 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 
 ----
 
-![PGC](https://i.imgur.com/5IN8aDc.png)
+![PGC](https://i.imgur.com/Tbe6oM4.png)
 
 #### 2.1 Planejar o gerenciamento de custos
 
-<p align="justify">&emsp;&emsp;É o processo que estabelece as políticas, procedimentos e documentações para o gerenciamento, planejamento e controle relacionados aos custos do projeto. O principal artefato gerado nesse processo é o plano de gerenciamento de custos, que será utilizado como artefato de entrada para os demais processos do gerenciamento de custos.<br>
+<p align="justify">&emsp;&emsp;É o processo que estabelece as políticas, procedimentos e documentações para o gerenciamento, planejamento e controle relacionados aos custos do projeto. As principais entradas são o plano de gerenciamento de projeto e o termo de abertura. O principal artefato gerado nesse processo é o plano de gerenciamento de custos, que será utilizado como artefato de entrada para os demais processos do gerenciamento de custos.<br>
 
 #### 2.2 Estimar os custos
+
+<p align="justify">&emsp;&emsp;Esse processo é responsável por gerar uma estimativa dos recursos financeiros necessários para a execução das atividades do projeto. As principais entradas são o plano de gerenciamento de custos, o plano de gerenciamento do projeto, o cronograma e o registro de riscos. E o principal artefato de saída é o documento de estimativas de custos das atividades.<br>
+* **Técnica utilizada:** a técnica para estimar os custos utilizada será a <b>Estimativa de três pontos</b>. Essa técnica permite um aperfeiçoamento, uma vez que considera as incertezas e riscos nas estimativas, definindo uma faixa aproximada do custo da atividade. São coletados três parâmetros: o custo mais provável (cM), o custo otimista (cO) e o custo pessimista (cP). O cálculo será baseado na distribuição beta (PERT): cE = (cO + 4cM + cP)/6 .<br>
+
+#### 2.3 Determinar o orçamento
+
