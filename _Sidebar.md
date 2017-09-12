@@ -27,4 +27,5 @@
 - [Plano partes interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-partes-interessadas)
 - [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Escopo)
 - [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Tempo)
+- [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Custos)
 # Release 2
