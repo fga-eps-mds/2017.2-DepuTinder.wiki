@@ -59,7 +59,7 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 &emsp;&emsp;As saídas do processo são as estimativas das durações das atividades e as atualizações nos documentos do projeto.<br></p>
 
 * **Técnica utilizada para estimativa**: Estimativa de três pontos (PERT).<br>
-&emsp;&emsp;Essa técnica é utilizada quando há incertezas ou riscos na estimativa de duração das atividades do projeto, assim estima-se tempos otimistas(tO), pessimistas(tP) e provável(tPr) para cada atividade gerando uma faixa aproximada para a duração.<br>
+<p align="justify">&emsp;&emsp;Essa técnica é utilizada quando há incertezas ou riscos na estimativa de duração das atividades do projeto, assim estima-se tempos otimistas(tO), pessimistas(tP) e provável(tPr) para cada atividade gerando uma faixa aproximada para a duração.<br>
 &emsp;&emsp;Para o cálculo dessa faixa será utilizado a <b>Distribuição Triangular</b>: tE = (tO + tP + tPr)/3 <br>
 
 #### 2.6 Desenvolver o cronograma
@@ -73,6 +73,12 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 <p align="justify">&emsp;&emsp;É o processo que monitora o andamento das atividades do projeto para a atualização no seu progresso e gerenciamento de mudanças. Esse processo possibilita reconhecer os desvios do planejado e tomar medidas corretivas e preventivas, minimizando os riscos.<br>
 &emsp;&emsp;As principais entradas do processo é o próprio cronograma e o calendário do projeto.<br>
 &emsp;&emsp;As saídas obtidas são as informações sobre o desempenho do trabalho, as previsões de cronograma, que são estimativas de condições e eventos futuros, as solicitações de mudanças, atualizações no plano de gerenciamento do projeto e atualizações nos documentos do projeto.<br>
+
+### 3. Cronograma
+
+----
+
+<p align="justify">&emsp;&emsp; Deverá ser feita uma representação do cronograma para um acompanhamento do projeto por toda a equipe.<br></p>
 
 
 
