@@ -52,3 +52,11 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 * **Custo Real(CR)**: valor já gasto.<br><br>
 
 &emsp;&emsp;Depois de calculado essas três dimensões serão analisados alguns indicadores que mostram a situação do projeto.<br>
+
+* **VC - Variação de custos**: É a quantidade de déficit ou excedente orçamentário em um determinado momento.
+ <b>VC = VA - CR</b>.<br>
+* **VPR - Variação de prazos**: É a medida de desempenho do cronograma expressa como a diferença entre o valor agregado e o valor planejado. <b>VPR = VA - VP</b>.<br>
+* **IDC - Índice de desempenho de custos**: É a medida de eficiência de custos dos recursos orçados expressa como a relação valor agregado por custo real. <b>IDC = VA/CR</b>.<br>
+* **IDP - Índice de desempenho de prazos**: É a medida de eficiência do cronograma expressa como a relação valor agregado por valor planejado. <b>IDP = VA/VP</b>.<br>
+
+
