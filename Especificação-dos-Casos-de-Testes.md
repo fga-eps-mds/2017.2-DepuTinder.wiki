@@ -1,12 +1,10 @@
-# Especificação dos Casos de Testes
-
 #MeRepresenta
 
 #### Histórico de Versão
 
 Data|Versão|Descrição|Autores
 :---:|:------:|:-----:|:------:
-01/09/2017|1.0|Feita a especificação dos caso de uso 1 ao 11|Amanda Muniz e Vítor Cardoso
+09/09/2017|1.0|Feita a especificação dos casos de teste do 1 ao 17|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio e Luciana Ribeiro
 
 ## Casos de Uso
 
