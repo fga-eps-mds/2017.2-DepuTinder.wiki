@@ -33,7 +33,7 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 #### 2.2 Estimar os custos
 
 <p align="justify">&emsp;&emsp;Esse processo é responsável por gerar uma estimativa dos recursos financeiros necessários para a execução das atividades do projeto. As principais entradas são o plano de gerenciamento de custos, o plano de gerenciamento do projeto, o cronograma e o registro de riscos. E o principal artefato de saída é o documento de estimativas de custos das atividades.<br>
-* **Técnica utilizada:** a técnica para estimar os custos utilizada será a <b>Estimativa de três pontos</b>. Essa técnica permite um aperfeiçoamento, uma vez que considera as incertezas e riscos nas estimativas, definindo uma faixa aproximada do custo da atividade. São coletados três parâmetros: o custo mais provável (cM), o custo otimista (cO) e o custo pessimista (cP). O cálculo será baseado na distribuição beta (PERT): cE = (cO + 4cM + cP)/6 .<br>
+* **Técnica utilizada**: a técnica para estimar os custos utilizada será a <b>Estimativa de três pontos</b>. Essa técnica permite um aperfeiçoamento, uma vez que considera as incertezas e riscos nas estimativas, definindo uma faixa aproximada do custo da atividade. São coletados três parâmetros: o custo mais provável (cM), o custo otimista (cO) e o custo pessimista (cP). O cálculo será baseado na distribuição beta (PERT): cE = (cO + 4cM + cP)/6 .<br>
 
 #### 2.3 Determinar o orçamento
 
