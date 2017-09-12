@@ -5,7 +5,7 @@
 Data|Versão|Descrição|Responsável
 :---:|:------:|:-----:|:------:
 12/09/2017|1.0|Criação da estrutura do documento|Gustavo Braz
-
+12/09/2017|1.1|Modelagem do processo|Gustavo Braz
 
 ### 1. Introdução
 
@@ -22,3 +22,6 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 ### 2. Processo de gerenciamento de custos
 
 ----
+
+![PGC](https://i.imgur.com/tamXusp.png)
+
