@@ -77,15 +77,11 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 ### 3. Cronograma
 
 ----
-<p align="justify">&emsp;&emsp;Deverá ser feita uma representação do cronograma para um acompanhamento do projeto por toda a equipe o qual pode ser visto na imagem a seguir ou clicando [aqui](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B32BGDFYg58XV1AwNktYeEtYM0E#) .<br></p>
+<p align="justify">&emsp;&emsp;Deverá ser feita uma representação do cronograma para um acompanhamento do projeto por toda a equipe o qual será realizado um diagrama de precedência através da ferramenta Gantter, onde será possível visualizar as dependências entre as atividades do projeto, que pode ser visto na imagem a seguir
+ <br></p>
 
 ![img](https://i.imgur.com/xY7cT2N.png)
 
-### 4. Diagrama de precedência
-
-----
-
-<p align="justify">&emsp;&emsp;Será realizado um diagrama de precedência através da ferramenta Gantter, onde será possível visualizar as dependências entre as atividades do projeto.<br></p>
 
 ### 5. Referências
 
