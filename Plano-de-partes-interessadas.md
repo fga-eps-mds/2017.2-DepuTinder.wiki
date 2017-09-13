@@ -24,12 +24,13 @@ As reuniões presenciais são sempre aos sábados a tarde e algumas só de mds v
 
 	1.3.1. Registro das partes interessadas
 
-|ID| Engajamento| Descrição                                            |
-|D |Desinformado|Sem conhecimentos do projeto e impactos potenciais    |
-|R |Resistente	|Ciente do projeto e dos impactos potenciais e resiste às decisões |
-|N |Neutro      |Ciente do projeto e neutro em relação às decisões|
-|A |Apoiador	|Ciente do projeto e dos impactos potenciais e apoia as decisões|
-|L |Lidera	|Ciente do projeto e dos impactos potenciais e ativamente engajado em garantir o sucesso do projeto|      
+|ID| Engajamento| Descrição                                                              |
+|--|------------|------------------------------------------------------------------------|
+|D |Desinformado|Sem conhecimentos do projeto e impactos potenciais                      |
+|R |Resistente	|Ciente do projeto e dos impactos potenciais e resiste às decisões       |
+|N |Neutro      |Ciente do projeto e neutro em relação às decisões                       |
+|A |Apoiador	|Ciente do projeto e dos impactos potenciais e apoia as decisões         |
+|L |Lidera	|Ciente do projeto e ativamente engajado em garantir o sucesso do projeto|      
 
 
 
