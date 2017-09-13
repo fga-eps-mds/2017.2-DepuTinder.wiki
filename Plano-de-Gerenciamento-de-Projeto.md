@@ -9,12 +9,17 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
 ## 1. Ciclo de Vida do Projeto
 ### 1.1. Metodologia Tradicional
 
-## Estrutura Analítica do Projeto (EAP)
+## 2. Linha Base do Escopo
+### 2.1. Estrutura Analítica do Projeto (EAP)
 ![EAP Versão Inicial](http://i.imgur.com/rrYwEMw.png)
 
-## Definindo caminho crítico
+## 3. Linha Base do Tempo
+### Primeiro Passo
+O projeto em questão exige 10 horas de trabalho de cada integrante do grupo, o que significa que devem ser executadas várias atividades que juntas formam pacotes de trabalho e ao entregar todas totaliza o projeto inteiro. No entanto, existe dependência de atividades e a forma de analisa essas dependências é utilizando o caminho crítico no qual podemos ver o tempo mínimo e máximo de cada atividade como ilustra a imagem a seguir: 
 ![caminho crítico GPP](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/CPM-GPP%20(1).png)
-![caminho critico mds](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/MDS.png)
+             <p align="center">Figura 1 - Caminho crítico das atividades de GPP.  </p>
+
+<p align="justify">Figura 1 - Caminho crítico das atividades de MDS.  </p>
 ## Cronograma
 ![Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/Captura%20de%20tela%20de%202017-09-04%2019-55-57.png)
 ## Ferramentas utilizadas
@@ -46,7 +51,4 @@ Além disso uma ação preventiva é a  tabela de presença, a qual pode ser vis
 
   
 * Reparo de defeito
-
-
- 
 
