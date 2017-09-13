@@ -28,7 +28,7 @@
   - [Cronograma]()
 - [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Custos)
   - [Orçamento]()
-- [Plano de gerenciamento RH]()
+- [Plano de gerenciamento RH](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Processo-de-recursos-humanos)
 - [Plano de Gerenciamento de Risco]()
 - [Plano de Gerenciamento de Aquisições]()
 - [Plano de Gerenciamento de Qualidade]()
