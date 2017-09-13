@@ -14,14 +14,17 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
 ![EAP Versão Inicial](http://i.imgur.com/rrYwEMw.png)
 
 ## 3. Linha Base do Tempo
-### Primeiro Passo
+### Primeiro Passo: Caminho crítico
 O projeto em questão exige 10 horas de trabalho de cada integrante do grupo, o que significa que devem ser executadas várias atividades que juntas formam pacotes de trabalho e ao entregar todas totaliza o projeto inteiro. No entanto, existe dependência de atividades e a forma de analisa essas dependências é utilizando o caminho crítico no qual podemos ver o tempo mínimo e máximo de cada atividade como ilustra a imagem a seguir: 
 ![caminho crítico GPP](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/CPM-GPP%20(1).png)
              <p align="center">Figura 1 - Caminho crítico das atividades de GPP.  </p>
+Para ter acesso ao caminho crítico da equipe de desenvolvimento acesse o plano de gerenciamento de tempo clicando [aqui]() .
 
-<p align="justify">Figura 1 - Caminho crítico das atividades de MDS.  </p>
-## Cronograma
+### Segundo Passo: Cronograma
+Nosso cronograma é iterativo incremental, o que significa que ele é planejado a acada iteração apenas o que será feito naquela iteração, no caso de tarefas não desenvolvidas elas serão repetidas na próxima iteração.
 ![Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/Captura%20de%20tela%20de%202017-09-04%2019-55-57.png)
+
+
 ## Ferramentas utilizadas
 
 <p align="justify">A seguir é apresentada uma tabela com as ferramentas que foram utilizadas para a confecção do artefato. </p>
