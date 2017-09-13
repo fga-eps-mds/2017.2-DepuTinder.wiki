@@ -64,6 +64,7 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 ----
 
 <p align="justify">&emsp;&emsp;Através dos índices apresentados no tópico anterior é possível analisar o desempenho de acordo com as seguintes faixas de valores:<br>
+
 Valor|Representa
 :---:|:---------:
 IDC < 1|Custo mais alto do que planejado
