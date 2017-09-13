@@ -83,7 +83,7 @@ IDP > 1|Adiantado
 
 ----
 
-<b>Diogo Macêdo</b> , 01 de julho de 2014. Acessado em 12/09/2017. Disponível em <[http://www.diegomacedo.com.br/gerenciamento-do-tempo-do-projeto-pmbok-5a-ed/]>
+<b>Diogo Macêdo</b> , 01 de julho de 2014. Acessado em 12/09/2017. Disponível em 
 (http://www.diegomacedo.com.br/gerenciamento-do-tempo-do-projeto-pmbok-5a-ed/).
-<br>
-<b>Fabiana de Lima. Acessado em 12/09/2017. Disponível em <[http://www.devmedia.com.br/pmbok-trabalhando-com-gerenciamento-de-custos/31158]>(http://www.devmedia.com.br/pmbok-trabalhando-com-gerenciamento-de-custos/31158).
+<br><br>
+<b>Fabiana de Lima</b>. Acessado em 12/09/2017. Disponível em (http://www.devmedia.com.br/pmbok-trabalhando-com-gerenciamento-de-custos/31158).
