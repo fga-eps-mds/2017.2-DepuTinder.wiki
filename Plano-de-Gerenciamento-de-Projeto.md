@@ -7,7 +7,8 @@
 Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o gerenciamento do projeto, além disso auxiliar o controle e monitoramento do mesmo. Dessa forma, serão apresentados conceitos aplicado ao projeto, quais são nossos entregáveis que está descrito na EAP (você pode conferir como fizemos nossa EAP [clicando aqui](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Guia-sobre-EAP-WBS) ), cronograma e nosso controle e monitoramento.
  
 ## 1. Ciclo de Vida do Projeto
-### 1.1. Metodologia Tradicional
+Ciclo de vida do projeto é o conjunto de fases que um projeto passa desde seu início até seu término. As fases podem ser desmembradas por objetivos, resultados ou entregas intermediários, marcos específicos no escopo geral do trabalho, ou disponibilidade financeira. As fases são geralmente limitadas pelo tempo, com um início e término ou ponto de controle. Embora todos os projetos tenham um início e um fim definidos, as entregas e atividades específicas conduzidas neste ínterim poderão variar muito de acordo com o projeto. O ciclo de vida oferece uma estrutura básica para o gerenciamento do projeto, independentemente do trabalho específico envolvido. (PMBOK, pág 38)
+Esse projeto segue metodologia híbrida, sendo a primeira metade é guiada por princípios tradicionais(RUP) enquanto a segunda metade, ágeis.  
 
 ## 2. Linha Base do Escopo
 ### 2.1. Estrutura Analítica do Projeto (EAP)
