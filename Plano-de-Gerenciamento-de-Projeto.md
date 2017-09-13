@@ -10,7 +10,7 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
    Ciclo de vida do projeto é o conjunto de fases que um projeto passa desde seu início até seu término. As fases podem ser desmembradas por objetivos, resultados ou entregas intermediários, marcos específicos no escopo geral do trabalho, ou disponibilidade financeira. As fases são geralmente limitadas pelo tempo, com um início e término ou ponto de controle. Embora todos os projetos tenham um início e um fim definidos, as entregas e atividades específicas conduzidas neste ínterim poderão variar muito de acordo com o projeto. O ciclo de vida oferece uma estrutura básica para o gerenciamento do projeto, independentemente do trabalho específico envolvido. (PMBOK, pág 38)
 
 
-   Esse projeto segue metodologia híbrida, sendo a primeira metade é guiada por princípios tradicionais(RUP) enquanto a segunda metade, ágeis. Sendo que durante todo o processo será exercido o [controle e monitoramento]() do mesmo.  
+   Esse projeto segue metodologia híbrida, sendo a primeira metade é guiada por princípios tradicionais(RUP) enquanto a segunda metade, ágeis. Sendo que durante todo o processo será exercido o [controle e monitoramento](#4.MonitoramentoeControle) do mesmo.  
 
 ## 2. Linha Base do Escopo
 ### 2.1. Estrutura Analítica do Projeto (EAP)
@@ -28,7 +28,7 @@ Nosso cronograma é iterativo incremental, o que significa que ele é planejado 
 ![Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/Captura%20de%20tela%20de%202017-09-04%2019-55-57.png)
 
 
-## Ferramentas utilizadas
+## 3. Ferramentas utilizadas
 
 <p align="justify">A seguir é apresentada uma tabela com as ferramentas que foram utilizadas para a confecção do artefato. </p>
 
@@ -41,7 +41,7 @@ Nosso cronograma é iterativo incremental, o que significa que ele é planejado 
 | ![Gantter]() | Gantter | Utilizado para gerar o cronograma  etc. |
 | ![Draw.io]() | Draw.io| Utilizado para gerar os caminhos críticos |
 
-## Monitoramento e controle
+## 4. Monitoramento e Controle
 * Ações corretivas
  Quando um dos membros de gpp monitorou a execução do documento de visão observou-se que alguns membros apesar de muito técnicos, e entender o que deve ser documentado tem grande dificuldade de documentar. Alem disso,  A partir daí foi acordado que os trabalhos de mds façam paramento conforme demanda.Os pareamentos ocorridos foram:
 
