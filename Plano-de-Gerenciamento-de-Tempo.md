@@ -82,7 +82,7 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 
 ![img](https://i.imgur.com/xY7cT2N.png)
 
-Cronograma completo disponível clicaando [aqui](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B32BGDFYg58XV1AwNktYeEtYM0E#)
+Visualize cronograma completo clicando [aqui](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B32BGDFYg58XV1AwNktYeEtYM0E#)
 
 ### 5. Referências
 
