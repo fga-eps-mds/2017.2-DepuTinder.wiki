@@ -77,8 +77,9 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 ### 3. Cronograma
 
 ----
+<p align="justify">&emsp;&emsp;Deverá ser feita uma representação do cronograma para um acompanhamento do projeto por toda a equipe o qual pode ser visto na imagem a seguir ou clicando [aqui](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B32BGDFYg58XV1AwNktYeEtYM0E#).<br></p>
 
-<p align="justify">&emsp;&emsp;Deverá ser feita uma representação do cronograma para um acompanhamento do projeto por toda a equipe.<br></p>
+![img](https://i.imgur.com/xY7cT2N.png)
 
 ### 4. Diagrama de precedência
 
