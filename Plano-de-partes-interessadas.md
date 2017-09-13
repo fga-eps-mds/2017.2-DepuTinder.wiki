@@ -3,6 +3,7 @@
 | -----      | -----      | -----                                                          | -----           |
 |1.1         | 26/08/2017 | Criação do Documento                                           | Julliana|
 |1.2         | 26/08/2017 | Objetivos                                                      | Julliana|
+|1.3         | 13/09/2017 | Registro de partes interessadas                                | Julliana|
 ## Objetivos do documento
 Os projetos em geral tem partes interessadas que podem afetar o projeto de alguma maneira pode ser com positivamente ou negativamente. Esse projeto por exemplo, tem como uma de suas cliente uma design gráfica, o que agrega muito valor na perspectiva de aumentar a usabilidade. O papel do gerente de projetos é identificar e gerenciar essas partes interessadas e esse documento visa auxiliá-los nessa questão.
 
@@ -22,6 +23,16 @@ As reuniões presenciais são sempre aos sábados a tarde e algumas só de mds v
 ### 1.3. Identificar partes interessadas: Saídas
 
 	1.3.1. Registro das partes interessadas
+
+|ID| Engajamento| Descrição                                            |
+|D |Desinformado|Sem conhecimentos do projeto e impactos potenciais    |
+|R |Resistente	|Ciente do projeto e dos impactos potenciais e resiste às decisões |
+|N |Neutro      |Ciente do projeto e neutro em relação às decisões|
+|A |Apoiador	|Ciente do projeto e dos impactos potenciais e apoia as decisões|
+|L |Lidera	|Ciente do projeto e dos impactos potenciais e ativamente engajado em garantir o sucesso do projeto|      
+
+
+
 | Interessado                         | Cargo                | Papel no Projeto     |
 |-------------------------------------|----------------------|----------------------|
 Carla Silva Rocha Aguiar|Orientadora e avaliadora do Projeto e do Produto|Acompanhar e supervisionar o projeto e o produto
