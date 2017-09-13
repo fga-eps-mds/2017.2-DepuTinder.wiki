@@ -59,4 +59,21 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 * **IDC - Índice de desempenho de custos**: É a medida de eficiência de custos dos recursos orçados expressa como a relação valor agregado por custo real. <b>IDC = VA/CR</b>.<br>
 * **IDP - Índice de desempenho de prazos**: É a medida de eficiência do cronograma expressa como a relação valor agregado por valor planejado. <b>IDP = VA/VP</b>.<br>
 
+### 3. Regra de Medição e Desempenho
 
+----
+
+<p align="justify">&emsp;&emsp;Através dos índices apresentados no tópico anterior é possível analisar o desempenho de acordo com as seguintes faixas de valores:<br>
+Valor|Representa
+:---:|:---------:
+IDC < 1|Custo mais alto do que planejado
+IDC = 1|Custo igual ao planejado
+IDC > 1|Custo mais baixo do que o planejado
+<br>
+
+Valor|Representa
+:---:|:---------:
+IDP < 1|Atrasado
+IDP = 1|No prazo
+IDP > 1|Adiantado
+<br>
