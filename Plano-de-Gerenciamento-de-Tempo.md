@@ -86,9 +86,14 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 
 <p align="justify">&emsp;&emsp;Será realizado um diagrama de precedência através da ferramenta Gantter, onde será possível visualizar as dependências entre as atividades do projeto.<br></p>
 
+### 5. Referências
 
+----
 
+<b>Eduardo Montes</b>, 03 de Julho de 2017. Acessado em 04/09/2017. Disponível em (https://escritoriodeprojetos.com.br/gerenciamento-do-tempo-do-projeto)
+<br><br>
 
+<b>José Diego Mariano de Oliveira Passos</b>, 19 de Março de 2015. Acessado em 04/09/2017. Disponível em (https://www.tiespecialistas.com.br/2015/03/tudo-no-seu-tempo-determinado-gerenciamento-tempo-projeto-segundo-o-pmbok/)
 
 
 
