@@ -18,7 +18,7 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
 O projeto em questão exige 10 horas de trabalho de cada integrante do grupo, o que significa que devem ser executadas várias atividades que juntas formam pacotes de trabalho e ao entregar todas totaliza o projeto inteiro. No entanto, existe dependência de atividades e a forma de analisa essas dependências é utilizando o caminho crítico no qual podemos ver o tempo mínimo e máximo de cada atividade como ilustra a imagem a seguir: 
 ![caminho crítico GPP](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/CPM-GPP%20(1).png)
              <p align="center">Figura 1 - Caminho crítico das atividades de GPP.  </p>
-Para ter acesso ao caminho crítico da equipe de desenvolvimento acesse o plano de gerenciamento de tempo clicando [aqui]() .
+Para ter acesso ao caminho crítico da equipe de desenvolvimento acesse o plano de gerenciamento de tempo clicando [aqui](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Tempo) .
 
 ### Segundo Passo: Cronograma
 Nosso cronograma é iterativo incremental, o que significa que ele é planejado a acada iteração apenas o que será feito naquela iteração, no caso de tarefas não desenvolvidas elas serão repetidas na próxima iteração.
@@ -50,8 +50,5 @@ Nosso cronograma é iterativo incremental, o que significa que ele é planejado 
 
 
 * Ações preventivas:
-Além disso uma ação preventiva é a  tabela de presença, a qual pode ser vista clicando aqui.
-
-  
-* Reparo de defeito
+Além disso uma ação preventiva é a  tabela de presença, a qual pode ser vista [clicando aqui](https://docs.google.com/spreadsheets/d/1N4BsP9u3hmBSmcizk52pBltLMyVObi57FW-qKgsETLU/edit#gid=992335719) .
 
