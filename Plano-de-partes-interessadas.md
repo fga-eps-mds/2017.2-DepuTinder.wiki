@@ -35,22 +35,27 @@ As reuniões presenciais são sempre aos sábados a tarde e algumas só de mds v
 
 
 
-| Interessado                         | Cargo                | Papel no Projeto     |
-|-------------------------------------|----------------------|----------------------|
-Carla Silva Rocha Aguiar|Orientadora e avaliadora do Projeto e do Produto|Acompanhar e supervisionar o projeto e o produto
-João Paulo Ribeiro|Coach|Acompanha e auxilia a equipe
-Elida|Cliente|Apontar os principais requisitos do projeto e validá-los
-Marcela|Cliente|Apontar os principais requisitos do projeto e validá-los
-Silvia|Cliente|Apontar os principais requisitos do projeto e validá-los
-Julliana do Couto Almeida|Gerente              | Gerente do Projeto   |
-Tulio Coelho|Gerente              | Gerente do Projeto   |
-Gustavo Braz|Gerente              | Gerente do Projeto   |
-Ricardo Canela|Gerente              | Gerente do Projeto   |
-Augusto Moreno Vilarins|Gerente              | Gerente do Projeto   |
-Calebe Rios|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
-Amanda Muniz|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
-Luciana Albuquerque|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
-Gustavo Inácio|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
-Byron Kamal|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
-Vitor Cardoso|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
-Pedro Daniel|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software
+| Interessado                         | Cargo                | Papel no Projeto     |Engajamento|
+|-------------------------------------|----------------------|----------------------|-----------|
+Carla Silva Rocha Aguiar|Orientadora e avaliadora do Projeto e do Produto|Acompanhar e supervisionar o projeto e o produto|A
+João Paulo Ribeiro|Coach|Acompanha e auxilia a equipe|A
+Elida|Cliente|Apontar os principais requisitos do projeto e validá-los|A
+Marcela|Cliente|Apontar os principais requisitos do projeto e validá-los|A
+Silvia|Cliente|Apontar os principais requisitos do projeto e validá-los|A
+Julliana do Couto Almeida|Gerente              | Gerente do Projeto   |A
+Tulio Coelho|Gerente              | Gerente do Projeto   |A
+Gustavo Braz|Gerente              | Gerente do Projeto   |A
+Ricardo Canela|Gerente              | Gerente do Projeto   |A
+Augusto Moreno Vilarins|Gerente              | Gerente do Projeto   |A
+Calebe Rios|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software|A
+Amanda Muniz|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software|L
+Luciana Albuquerque|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software|A
+Gustavo Inácio|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software|A
+Byron Kamal|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software|A
+Vitor Cardoso|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software|A
+Pedro Daniel|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto desde a documentação até o software|A
+
+
+## Monitoramento e controle
+* Identificar ao longo do projeto se existem problemas de relacionamento ou engajamento entre a equipe, ou se problemas não são derivados de alguma parte interessada engajada de forma resistente.
+* Monitorar de forma individual as partes interessadas, a fim de identificar possíveis problemas de engajamento
