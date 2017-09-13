@@ -20,7 +20,6 @@
 
 ### Artefatos de Gestão
 - [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Termo-de-abertura)
-- [Orçamento]()
 - [Estrutura Analítica do Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Estrutura-Anal%C3%ADtica-do-Projeto)
 - [Cronograma]()
 - [Plano de Gerenciamento de projeto](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Projeto)
@@ -28,4 +27,5 @@
 - [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Escopo)
 - [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Tempo)
 - [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Custos)
+  - [Orçamento]()
 # Release 2
