@@ -5,13 +5,12 @@
 |1.2         | 26/08/2017 | Objetivos                                                      | Julliana|
 |1.3         | 13/09/2017 | Registro de partes interessadas                                | Julliana|
 ## Objetivos do documento
-Os projetos em geral tem partes interessadas que podem afetar o projeto de alguma maneira pode ser com positivamente ou negativamente. Esse projeto por exemplo, tem como uma de suas cliente uma design gráfica, o que agrega muito valor na perspectiva de aumentar a usabilidade. O papel do gerente de projetos é identificar e gerenciar essas partes interessadas e esse documento visa auxiliá-los nessa questão.
+Os projetos em geral tem partes interessadas que podem afetar o projeto de alguma maneira pode ser com positivamente ou negativamente. Esse projeto por exemplo, tem como uma de suas cliente uma design gráfica, o que agrega muito valor na perspectiva de aumentar a usabilidade. O papel do gerente de projetos é identificar e gerenciar essas partes interessadas e esse documento visa auxiliá-los nessa questão. 
 
 ## 1. Identificar partes interessadas
 ### 1.1. Identificar partes interessadas: entrada
-* [Termo de abertura](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Termo-de-abertura)
-* Documento de aquisição 
-* Ativos de processos organizacionais
+* [Termo de abertura](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Termo-de-abertura) é o primeiro documento feito no projeto, com ele é torna-se ciente de maneira documental o início o projeto.
+* [Documento de aquisição]() nesse documento está relatado a dificuldade do projeto progredir devido a falta de um instrumento da parte interessada.
 
 ### 1.2. Identificar partes interessadas: Ferramentas e técnicas
 
@@ -24,6 +23,7 @@ As reuniões presenciais são sempre aos sábados a tarde e algumas só de mds v
 ### 1.3. Identificar partes interessadas: Saídas
 
 	1.3.1. Registro das partes interessadas
+Partes interessadas são todas as pessoas que tem algum envolvimento com projeto e elas tem papéis a cumprir o que pode refletir no seu engajamento para realizar as atividades propostas. A seguir (na Tabela 1) mostra-se uma a descrição do engajamento, sua identificação(ID) e uma breve descrição para esclarecer o que significa cada sigla relatada.
 
 |ID| Engajamento| Descrição                                                              |
 |--|------------|------------------------------------------------------------------------|
@@ -33,6 +33,7 @@ As reuniões presenciais são sempre aos sábados a tarde e algumas só de mds v
 |A |Apoiador	|Ciente do projeto e dos impactos potenciais e apoia as decisões         |
 |L |Lidera	|Ciente do projeto e ativamente engajado em garantir o sucesso do projeto|      
 
+Tabela 1 - Descrição do engajamento.
 
 
 | Interessado                         | Cargo                | Papel no Projeto     |Engajamento|
