@@ -50,5 +50,4 @@ A Matriz de responsabilidade(MR) a seguir ilustra como a equipe alocou as respon
 * Organogramas do projeto.
 * Plano de gerenciamento de pessoal
 ## 3. Mobilizar a equipe do projeto
-## 4. Desenvolver a equipe do projeto
-## 5.Gerenciar a equipe do projeto
+Essa etapa consiste em motivar todos os membros da equipe para gerar bons resultados no projeto em questão. As evidencias que comprovam tal mobilização que foram utilizadas durante a relese 1 são: acompanhar o desenvolvimento das atividades da equipe de desenvolvimento e no caso da perda de produtividade, entender o motivo por trás e sugerir solução como pareamento, indicação de material complementar, treinamento, incentivo a proatividade para que o profissional "quebre a cabeça" resolvendo determinado problema e se torne claro aquela solução para problemas similares.
