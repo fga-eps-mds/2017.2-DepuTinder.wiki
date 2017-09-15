@@ -30,6 +30,6 @@
 - [Plano de Gerenciamento de Risco]()
 - [Plano de Gerenciamento de Aquisições]()
 - [Plano de Gerenciamento de Qualidade]()
-- [Plano de Gerenciamento de Configuração de Software]()
+- [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 
 # Release 2
