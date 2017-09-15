@@ -1,0 +1,1 @@
+![ProcessoGCS](https://i.imgur.com/1ORHpYU.png)
