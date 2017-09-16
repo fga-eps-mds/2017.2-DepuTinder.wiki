@@ -44,7 +44,7 @@ Elida|Cliente|Apontar os principais requisitos do projeto e validá-los|A
 Marcela|Cliente|Apontar os principais requisitos do projeto e validá-los|A
 Silvia|Cliente|Apontar os principais requisitos do projeto e validá-los|A
 Julliana do Couto Almeida|Gerente              | Gerente do Projeto   |A
-Tulio Coelho|Gerente              | Gerente do Projeto   |A
+Tulio Coelho|Gerente              | Gerente do Projeto   |L
 Gustavo Braz|Gerente              | Gerente do Projeto   |A
 Ricardo Canela|Gerente              | Gerente do Projeto   |A
 Augusto Moreno Vilarins|Gerente              | Gerente do Projeto   |A
