@@ -17,6 +17,7 @@
 - [Especificação dos Casos de Testes](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Especifica%C3%A7%C3%A3o-dos-Casos-de-Testes)  
   - [Relatório de Execução dos Testes]()
 - [Protótipo](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Prot%C3%B3tipo)
+- [Metas de Usabilidade](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Metas-de-Usabilidade)
 
 ### Artefatos de Gestão
 - [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Termo-de-abertura)
