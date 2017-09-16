@@ -13,10 +13,10 @@
 <p align="justify">&emsp;&emsp;O sistema possibilita que o usuário responda um questionário e consiga acessá-lo para realizar alterações, mesmo que realize logout no sistema e volte a acessar a aplicação depois de um tempo. O sistema atualiza o ranking sempre que uma resposta do questionário for alterada e o usuário consegue acessá-lo sempre que desejado. Porém, o usuário não altera o ranking diretamente.</p>
 
 #### 2.4. Utilidade
-<p align="justify">&emsp;&emsp;O sistema oferecerá um sistema de busca tanto para candidatos, como para proposições, ambos com filtragem.</p>
+<p align="justify">&emsp;&emsp;O sistema oferecerá um sistema de busca tanto para candidatos, como para proposições, ambos com filtragem. Dessa forma, o sistema trata-se de um software com objetivo claro do pra que ele sera utilizado.</p>
  
 #### 2.5. Aprendizagem
-<p align="justify">&emsp;&emsp;Um dos objetivos do projeto é que o sistema seja de fácil uso para qualquer tipo de usuário. Como o software não é desenvolvido para um uso diário, não precisará de um tutorial intensivo sobre a aplicação.</p>
+<p align="justify">&emsp;&emsp;Um dos objetivos do projeto é que o usuário seja capaz de aprender de forma eficaz como se utiliza o mesmo independente do tipo de usuário (experientes ou iniciantes). No entanto, como o software não é desenvolvido para um uso diário, não precisará de um tutorial intensivo sobre a aplicação.</p>
 
 #### 2.6. Memorização
 <p align="justify">&emsp;&emsp;O sistema será simplista, onde ele poderá responder o questionário e acessar seu ranking em um toque. O sistema conseguirá armazenar o ranking, para em qualquer momento o usuário consiga acessar ele, sem precisar responder o questionário de novo.</p>
