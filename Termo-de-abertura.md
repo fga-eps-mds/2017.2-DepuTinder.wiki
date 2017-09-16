@@ -14,23 +14,24 @@ Data|Versão|Descrição|Responsável
 
 ----
 
-<p align="justify">&emsp;&emsp;O presente documento visa introduzir e mostrar as características do projeto Me Representa. Será apresentada a visão geral do projeto, seus objetivos, quais motivações levaram ao seu desenvolvimento, os riscos envolvidos e os interessados no projeto a fim de reconhecer o início do mesmo.</p>
+<p align="justify">&emsp;&emsp;O presente documento visa introduzir e mostrar as características do projeto DepuTinder. Será apresentada a visão geral do projeto, seus objetivos, quais motivações levaram ao seu desenvolvimento, os riscos envolvidos e os interessados no projeto a fim de reconhecer o início do mesmo.</p>
 
 ### 2.Objetivo
 
 ----
 
-<p align="justify">&emsp;&emsp;O Me Representa tem como objetivo auxiliar o eleitor na hora de escolher seu candidato, visto que muitas vezes os votos são feitos sem muita pesquisa ou consciência. O aplicativo poderá ajudar na escolha de deputados e senadores, traçando semelhanças com o usuário ao indicar quais políticos votam nas leis conforme o pensamento do eleitor.</p>
+<p align="justify">&emsp;&emsp;O DepuTinder tem como objetivo auxiliar o eleitor na hora de escolher seu candidato, visto que muitas vezes os votos são feitos sem muita pesquisa ou consciência. O aplicativo poderá ajudar na escolha de deputados e senadores, traçando semelhanças com o usuário ao indicar quais políticos votam nas leis conforme o pensamento do eleitor.</p>
 
 ### 3.Visão Geral
 
 ----
 
-<p align="justify">&emsp;&emsp;Nesse tópico será abordado as principais características do produto Me Representa.</p>
+<p align="justify">&emsp;&emsp;Nesse tópico será abordado as principais características do produto DepuTinder.</p>
 
 #### 3.1 Descrição do problema
 
-<p align="justify">&emsp;&emsp;Esse projeto tem o propósito de resolver a falta de representatividade política, conforme ilustrado na figura 1.<br>
+<p align="justify">&emsp;&emsp;Esse projeto tem o propósito de resolver a falta de representatividade política, porque a população, em sua maioria, na época das eleições não encontram candidatos que realmente as represente,
+ por falta de informações acessíveis ou simplesmente não se sentirem motivadas para buscar informações que ajude em decisões eleitorais por não entender as ideologias do partido. Além disso, há um problema muito evidente que a sociedade no geral não sabe se os políticos cumpriram as promessas. A imagem a seguir ilustra tais problemas. <br>
 
 ![Imgur](http://i.imgur.com/lX3x03E.png)
 
