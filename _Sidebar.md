@@ -4,6 +4,7 @@
 - [Como lidar com o Planejamento de Processos Iterativos]()
 - [Como construímos nossa EAP]()
 - [Como construímos nosso Cronograma]()
+- [Postmortem](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Postmortem)
 
 
 # Release 1
