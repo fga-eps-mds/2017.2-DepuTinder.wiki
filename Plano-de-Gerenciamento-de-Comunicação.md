@@ -32,4 +32,13 @@ A comunicação da equipe deve acontecer se forma constante com o intuito de sem
 |Reunião presencial |Sábados 13: 00 ás 18:00 |Alinhar a equipe de acordo com o cronograma.     |Fixa          |
 |Reuniões Online    |Seg - Sex 20:00         |Reunião de execução das atividades.              | Opcional     |
 
+## Comunicação externa
+
+	A comunicação com o cliente é feita através de e-mail,e quando necessário, reuniões através da ferramenta Hangouts on air, que é um sistema de gravar as reuniões e disponibilizá-las pelo youtube para quando algum interessado não possa comparecer a reunião, possa assistir depois e ficar a par do que foi debatido. As informações sobre o projeto serão disponibilizados através dos artefatos produzidos baseados no processo Unificado (RUP). Estes documentos são:
+
+|Artefato                 | Objetivo               |
+|-------------------------|------------------------|
+|Termo de abertura do projeto| Formalizar o início do projeto.|
+|Documento de visão       | Alinhar a visão da equipe e dos steakholders sobre o projeto|
+|Documento de arquitetura | Apresentar uma visão arquitetural que especifica a implementação para o desenvolvedor.|
 
