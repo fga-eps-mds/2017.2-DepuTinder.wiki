@@ -19,15 +19,14 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
 
 ## 3. Linha Base do Tempo
 ### Primeiro Passo: Caminho crítico
-O projeto em questão exige 10 horas de trabalho de cada integrante do grupo, o que significa que devem ser executadas várias atividades que juntas formam pacotes de trabalho e ao entregar todas totaliza o projeto inteiro. No entanto, existe dependência de atividades e a forma de analisa essas dependências é utilizando o caminho crítico no qual podemos ver o tempo mínimo e máximo de cada atividade como ilustra a imagem a seguir: 
-![caminho crítico GPP](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/CPM-GPP%20(1).png)
-             <p align="center">Figura 1 - Caminho crítico das atividades de GPP.  </p>
+O projeto em questão exige 10 horas de trabalho de cada integrante do grupo, o que significa que devem ser executadas várias atividades que juntas formam pacotes de trabalho e ao entregar todas totaliza o projeto inteiro. No entanto, existe dependência de atividades e a forma de analisa essas dependências é utilizando o caminho crítico no qual podemos ver o tempo mínimo e máximo de cada atividade que pode ser vista no link a seguir: 
+[caminho crítico GPP](https://www.draw.io/?state=%7B%22ids%22:%5B%220B32BGDFYg58Xc0N3Uzd0TkFMTHc%22%5D,%22action%22:%22open%22,%22userId%22:%22105476627470287302835%22%7D)
+
 Para ter acesso ao caminho crítico da equipe de desenvolvimento acesse o plano de gerenciamento de tempo clicando [aqui](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Tempo) .
 
 ### Segundo Passo: Cronograma
 Nosso cronograma é iterativo incremental, o que significa que ele é planejado a acada iteração apenas o que será feito naquela iteração, no caso de tarefas não desenvolvidas elas serão repetidas na próxima iteração.
-![Cronograma](https://github.com/fga-gpp-mds/2017.2-Grupo5/blob/master/Captura%20de%20tela%20de%202017-09-04%2019-55-57.png)
-
+[Cronograma](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B32BGDFYg58XV1AwNktYeEtYM0E#)
 
 ## 3. Ferramentas utilizadas
 
