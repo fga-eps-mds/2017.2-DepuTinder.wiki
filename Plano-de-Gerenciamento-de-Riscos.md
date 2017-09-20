@@ -5,24 +5,51 @@ Data|Versão|Descrição|Responsável
 06/09/2017|1.0|Criação da estrutura do documento|Ricardo Canela
 14/09/2017|1.1|Elaboração da EAR e riscos|Ricardo Canela
 16/09/2017|1.2|Análise quantitativa, qualitativa e resposta para os riscos|Ricardo Canela
+20/09/2017|1.3|Refinando ident riscos com SWOT|Julliana Almeida 
 ### 1. Introdução
 
 Este documento tem por objetivo identificar e categorizar os riscos do projeto, realizar uma análise quantitativa e estabelecer estratégias de resposta aos riscos identificados, descrevendo o processo de gerenciamento dos riscos no projeto.
 
 
-### 2. Planejamento da Gerência de Riscos
+### 2. Identificação dos Riscos
+
+#### 2.1. SWOT 
+É uma ferramenta de análise de cenários que tem como base planejamento estratégicos para definir fatores internos e externos que são de suma importância para não afetar de forma significativa na execução do projeto. O acrônimo SWOT significa: Forças (Strengths), Fraquezas (Weaknesses), Oportunidades (Opportunities) e Ameaças (Threats). O ambiente interno mencionado preocupa-se com a integração e padronização dos processos, eliminação de redundância, foco na atividade principal, descrito nos tópicos **Forças** e **Fraquezas**. Já no ambiente externo - onde está relatado os outros dois tópicos: **Oportunidades** e **Ameaças** - existe uma confiabilidade nos dados, é realizada redução de erros. A seguir você pode ver como isso foi analisado no nosso projeto:
+
+![swot](https://i.imgur.com/eXKGH0L.jpg)
+
+#### 2.2. Listas de riscos
+
+Código|Categoria|Subcategoria|Decrição do risco
+:---:|:------:|:-----:|:------:
+1|Técnico|Tecnologia|Dificuldade na implementação da Linguagem
+2|Técnico|Requisitos|Alteração dos requisitos por parte do cliente
+3|Técnico|Qualidade|Falta de cobertura de testes unitários
+4|Técnico|Requisitos|Coleta errônea de requisitos
+5|Organizacional|Recursos|Abandono de membro da equipe
+6|Organizacional|Priorização|Priorização errônea dos requisitos
+7|Externo|Greve da UnB|Mudança de calendário por greve da UnB
+8|Gerenciamento do projeto|Estimativas|Estimativas equivocadas de tempo de atividades
+9|Externo|Cliente|Possibilidade de cliente não terem tempo para reuniões
+10|Gerenciamento do projeto|Controle|Atraso no cumprimento das atividades do cronograma
+11|Gerenciamento do projeto|Comunicação|Membros não utilizarem canal de comunicação
+12|Gerenciamento do projeto|Comunicação|Perda de aparelhos de comunicação dos membros
+13|Gerenciamento do projeto|Comunicação|Ausência ou atraso de resposta nos canais de comunicação
+
+
+### 3. Planejamento da Gerência de Riscos
 
 Levando em conta o PMBOK, este planejamento busca decidir como proceder em situações de risco para o projeto, para que qualquer acontecimento inesperado não resulte em grandes prejuízos de custo e prazo.
 
 
-#### 2.1. Categorização dos Riscos - EAR
+#### 3.1. Categorização dos Riscos - EAR
 
 A Estrutura Analítica de Riscos (EAR) permite a organização dos riscos em categorias que representam suas causas, resultando em uma estrutura hierárquica de categorias e sub-categorias.
  
 ![ear](https://i.imgur.com/RRhOlL1.png)
 
 
-#### 2.2. Descrição dos itens da EAR
+#### 3.2. Descrição dos itens da EAR
 ##### Técnico:
 
 Requisitos: Diz respeito aos riscos derivados ou que afetem os requisitos do projeto, como por exemplo, mudança de escopo, que pode ser advinda de uma má especificação dos requisitos.
@@ -56,25 +83,6 @@ Controle: Diz respeito aos riscos relacionados ao erro no controle do projeto, p
 Comunicação: Diz respeito aos riscos decorrentes de falhas de comunicação das equipes.
 
 Planejamento: Diz respeito aos riscos decorrente de erros no planejamento, como prazos muito curtos para atividades longas.
-
-### 3. Identificação dos Riscos
-
-Código|Categoria|Subcategoria|Decrição do risco
-:---:|:------:|:-----:|:------:
-1|Técnico|Tecnologia|Dificuldade na implementação da Linguagem
-2|Técnico|Requisitos|Alteração dos requisitos por parte do cliente
-3|Técnico|Qualidade|Falta de cobertura de testes unitários
-4|Técnico|Requisitos|Coleta errônea de requisitos
-5|Organizacional|Recursos|Abandono de membro da equipe
-6|Organizacional|Priorização|Priorização errônea dos requisitos
-7|Externo|Greve da UnB|Mudança de calendário por greve da UnB
-8|Gerenciamento do projeto|Estimativas|Estimativas equivocadas de tempo de atividades
-9|Externo|Cliente|Possibilidade de cliente não terem tempo para reuniões
-10|Gerenciamento do projeto|Controle|Atraso no cumprimento das atividades do cronograma
-11|Gerenciamento do projeto|Comunicação|Membros não utilizarem canal de comunicação
-12|Gerenciamento do projeto|Comunicação|Perda de aparelhos de comunicação dos membros
-13|Gerenciamento do projeto|Comunicação|Ausência ou atraso de resposta nos canais de comunicação
-
 
 
 ### 4. Análise Qualitativa e Quantitativa dos Riscos
@@ -144,7 +152,7 @@ Cód.|Risco|Descrição do risco|Ação|Descrição da ação|Responsável
 6|6|Priorização errônea dos requisitos|Mitigar|Reanalisar a priorização dos requisitos e realocar esforços para os requisitos de maior prioridade|Julliana
 8|6|Estimativas equivocadas de tempo de atividades|Prevenir|Alocar um gestor experiente para a elaboração do cronograma, utilizando a análise PERT|Gustavo
 13|6|Ausência ou atraso de resposta nos canais de comunicação|Mitigar|Conversar com o membro para aumentar assiduidade nos canais de comunicação|Túlio
-7|4|Mudança de calendário por greve da UnB|Mitigar|Reavaliar cronograma do projeto|Juliana
+7|4|Mudança de calendário por greve da UnB|Mitigar|Reavaliar cronograma do projeto|Julliana
 
 
 
