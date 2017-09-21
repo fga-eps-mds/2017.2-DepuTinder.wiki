@@ -26,5 +26,5 @@ Data|Versão|Descrição|Autores
 [#UC12 : Acessar dados das proposições](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC12:-Acessar-dados-das-proposi%C3%A7%C3%B5es)  
 [#UC13 : Acessar dados das votações](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC13:-Acessar-dados-das-vota%C3%A7%C3%B5es)  
 [#UC14 : Acessar dados dos candidatos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC14:-Acessar-dados-dos-candidatos)  
-[#UC15 : Realizar busca por parlamentares](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC16:-Realizar-busca-por-parlamentares)  
+[#UC15 : Realizar busca por parlamentares](hhttps://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC15:-Realizar-busca-por-parlamentares)  
 [#UC16 : Compartilhar ranking](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC17:-Compartilhar-ranking-em-redes-sociais)  
