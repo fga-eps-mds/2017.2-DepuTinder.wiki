@@ -22,7 +22,7 @@ Data|Versão|Descrição|Autores
 [#UC08 : Traçar perfil ideológico do usuário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC08-:-Tra%C3%A7ar-perfil-ideol%C3%B3gico-do-usu%C3%A1rio)  
 [#UC09 : Relacionar perfil do usuário com candidato](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC09-:-Relacionar-perfil-do-usu%C3%A1rio-com-candidato)  
 [#UC10 : Criar ranking dos candidatos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC10-:-Criar-ranking-dos-candidatos)  
-[#UC11 : Acessar ranking](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC10:-Acessar-ranking)  
+[#UC11 : Acessar ranking](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC11:-Acessar-ranking)  
 [#UC12 : Acessar dados das proposições](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC13:-Acessar-dados-das-proposi%C3%A7%C3%B5es)  
 [#UC13 : Acessar dados das votações](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC14:-Acessar-dados-das-vota%C3%A7%C3%B5es)  
 [#UC14 : Acessar dados dos candidatos](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC15:-Acessar-dados-dos-candidatos)  
