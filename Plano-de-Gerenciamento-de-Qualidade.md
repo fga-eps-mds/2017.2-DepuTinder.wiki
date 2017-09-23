@@ -1,149 +1,77 @@
-# MeRepresenta
+### 1. Introdução 
+Este documento descreve as métricas que serão utilizadas no processo de desenvolvimento do projeto MeRepresenta, bem como, as ferramentas utilizadas e as metas estabelecidas para o processo de medição.
 
-#### Histórico de versão
+### 2. Objetivos
+ A qualidade do projeto é um ponto de extrema importância para seu sucesso, o monitoramento deste atributo deve ser realizado com extremo rigor. Por esse motivo, a equipe de Medição e Análise elaborou um planejamento de todas as operações da qualidade. Para isso, foi construído um plano GQM.
 
-Data|Versão|Descrição|Responsável
-:---:|:------:|:-----:|:------:
-06/09/2017|1.0|Criação da estrutura do documento|Ricardo Canela
-14/09/2017|1.1|Elaboração da EAR e riscos|Ricardo Canela
-16/09/2017|1.2|Análise quantitativa, qualitativa e resposta para os riscos|Ricardo Canela
-### 1. Introdução
+### 3. Plano GQM
+#### 3.1 Goal
 
-Este documento tem por objetivo identificar e categorizar os riscos do projeto, realizar uma análise quantitativa e estabelecer estratégias de resposta aos riscos identificados, descrevendo o processo de gerenciamento dos riscos no projeto.
-
-
-### 2. Planejamento da Gerência de Riscos
-
-Levando em conta o PMBOK, este planejamento busca decidir como proceder em situações de risco para o projeto, para que qualquer acontecimento inesperado não resulte em grandes prejuízos de custo e prazo.
-
-
-#### 2.1. Categorização dos Riscos - EAR
-
-A Estrutura Analítica de Riscos (EAR) permite a organização dos riscos em categorias que representam suas causas, resultando em uma estrutura hierárquica de categorias e sub-categorias.
- 
-![ear](https://i.imgur.com/RRhOlL1.png)
-
-
-#### 2.2. Descrição dos itens da EAR
-##### Técnico:
-
-Requisitos: Diz respeito aos riscos derivados ou que afetem os requisitos do projeto, como por exemplo, mudança de escopo, que pode ser advinda de uma má especificação dos requisitos.
-
-Tecnologia: Diz respeito aos riscos derivados de problemas com as tecnologias utilizadas no projeto, como por exemplo, dificuldade de aprendizagem.
-
-Complexidade: Diz respeito aos riscos relacionados à complexidade de desenvolvimento do produto, por exemplo, dificuldade para implementar o produto com bom desempenho.
-
-Qualidade: Diz respeito à qualidade do produto, por exemplo, usabilidade, disponibilidade, entre outros.
-
-##### Externo:
-
-Cliente: Diz respeito aos riscos que envolvem cliente do projeto, como aprovação do produto.
-
-Greve da UnB: Diz respeito ao risco de atraso do projeto devido a greve da UnB.
-
-##### Organizacional:
-
-Dependências: Diz respeito às dependências do projeto, por exemplo, a API do Laboratório Hacker que provê os dados para o aplicativo.
-
-Recursos Humanos: Diz respeito aos riscos relacionados aos recursos humanos do projeto, como integrantes desmotivados ou que saiam da equipe.
-
-Priorização: Diz respeito aos riscos decorrente de erros na priorização do projeto, como planejar atividades para datas anteriores às suas dependências.
-
-##### Gerenciamento do projeto:
-
-Estimativa: Diz respeito aos riscos decorrente de erros de estimativa do projeto, como estimativas de esforço, tempo, custos, dentre outros.
-
-Controle: Diz respeito aos riscos relacionados ao erro no controle do projeto, por exemplo, não tomar medidas quanto à integrantes desmotivados.
-
-Comunicação: Diz respeito aos riscos decorrentes de falhas de comunicação das equipes.
-
-Planejamento: Diz respeito aos riscos decorrente de erros no planejamento, como prazos muito curtos para atividades longas.
-
-### 3. Identificação dos Riscos
-
-Código|Categoria|Subcategoria|Decrição do risco
-:---:|:------:|:-----:|:------:
-1|Técnico|Tecnologia|Dificuldade na implementação da Linguagem
-2|Técnico|Requisitos|Alteração dos requisitos por parte do cliente
-3|Técnico|Qualidade|Falta de cobertura de testes unitários
-4|Técnico|Requisitos|Coleta errônea de requisitos
-5|Organizacional|Recursos|Abandono de membro da equipe
-6|Organizacional|Priorização|Priorização errônea dos requisitos
-7|Externo|Greve da UnB|Mudança de calendário por greve da UnB
-8|Gerenciamento do projeto|Estimativas|Estimativas equivocadas de tempo de atividades
-9|Externo|Cliente|Possibilidade de cliente não terem tempo para reuniões
-10|Gerenciamento do projeto|Controle|Atraso no cumprimento das atividades do cronograma
-11|Gerenciamento do projeto|Comunicação|Membros não utilizarem canal de comunicação
-12|Gerenciamento do projeto|Comunicação|Perda de aparelhos de comunicação dos membros
-13|Gerenciamento do projeto|Comunicação|Ausência ou atraso de resposta nos canais de comunicação
-
-
-
-### 4. Análise Qualitativa e Quantitativa dos Riscos
-
-A análise qualitativa e quantitativa dos riscos do projeto é feita a partir da probabilidade de ocorrência, do impacto gerado e a partir desses dois valores a análise do grau de risco. As tabelas a seguir mostram como esses valores são definidos.
-
- 
-Probabilidade|% de certeza
+Analisar|Código de software
 :---:|:------:|
-1-Muito baixa|0 a 20%
-2-Baixa|20 a 40%
-3-Média|40 a 60%
-4-Alta|60 a 80%
-5-Muito Alta|> 80%
-
-O impacto varia levando em consideração a área impactada. Caso o risco gere impacto em mais de uma área, a com maior gravidade deve ser considerada.
-
- 
-Impacto|Muito baixo (1)|Baixo (2)|Médio (3)|Alto (4)|Muito alto (5)
-:-----:|:------:|:-----:|:------:|:-----:|:------:|
-Custo|Até 2% no orçamento|De 2 a 5% no orçamento|De 5 a 8% no orçamento|De 8 a 10% no orçamento|Acima de 10% no orçamento
-Tempo|Até 2% no prazo total|De 2 a 5% no prazo|De 5 a 8% no prazo|De 8 a 10% no prazo|Acima de 10% no prazo
-Escopo| |Mudança impactará no custo|Mudança impactará no custo e no tempo|Mudança impactará no custo, tempo e qualidade
-
-O grau de risco é definido pela multiplicação da probabilidade pelo impacto. Conforme tabela abaixo.
-
-![ear](https://i.imgur.com/UgqOw1k.png)
-
-Os graus de riscos serão priorizados da seguinte forma:
-##### (>14): risco elevado;
-##### (>5 e <15): risco médio;
-##### (<6): risco baixo.
+Com proposito de|controlar e melhorar
+Com respeito a|Manutenibilidade e confiabilidade
+Sobre o ponto de vista da|Equipe do projeto
+No contexto do|Projeto Me Representa
 
 
-Cód.|Risco|Categoria|Subcategoria|Descrição do risco|Prob.|Imp.
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:----:|
-10|16|Gerencial|Controle|Atraso no cumprimento das atividades do cronograma|4|4
-1|15|Técnica|Tecnologia|Dificuldade na implementação da Linguagem|3|5
-5|12|Organizacional|Recursos|Abandono de membro da equipe|3|4
-3|10|Técnica|Qualidade|Falta de cobertura de testes unitários|2|5
-4|10|Técnica|Requisitos|Coleta errônea de requisitos|2|5
-9|9|Externo|Cliente|Possibilidade de clientes não terem tempo para reunião|3|3
-11|9|Gerenciamento de projeto|Comunicação|Membros não utilizarem canais de comunicação|3|3
-2|8|Técnica|Requisitos|Alteração dos requisitos por parte do cliente|2|4
-12|8|Gerenciamento de projeto|Comunicação|Perda de aparelho de comunicação dos membros|2|4
-6|6|Organizacional|Priorização|Priorização errônea dos requisitos|2|3
-8|6|Gerencial|Estimativas|Estimativas equivocadas de tempo de atividades|3|2
-13|6|Gerenciamento de projeto|Comunicação|Ausência ou atraso de resposta nos canais de comunicação|2|3
-7|4|Externo|Greve da UnB|Mudança de calendário por greve da UnB|2|2
+#### 3.2 Questões
+
+##### O1Q1: Existe duplicidade de código?
+##### O1Q2: Como está a complexidade ciclomática do código?
+##### O1Q3: O quanto do código segue a folha de estilo?		
+##### O1Q4: Qual a taxa de cobertura de testes unitários?
+
+#### 3.3 Métricas
+
+O1Q1M1 | Indicador de código duplicado
+:------------------:|:------:|
+Objetivo da Medição|Identificar se foram encontrados códigos duplicados com massa de duplicidade similar ou idêntica.
+Fórmula|X = Y onde: Y = Massa de duplicidade de código
+Escala de Medição|Racional
+Coleta|Procedimento: A identificação de duplicidade de código é realizada de forma automática pela ferramenta Code Climate.
+Análise|Procedimento: Coletar o valor fornecido pela ferramenta e comparar com a meta. A massa de duplicidade entre trechos do código deve ser menor que a meta. Acima disso, é necessário que o time revise o trecho para analisar a necessidade de refatoração.
+Meta|Aceitável: A massa de duplicidade entre trechos do código deve ser menor que 40 para JavaScript e menor que 32 para Python  [2].
+
+O1Q2M1 | Indicador de complexidade ciclomática do código
+:------------------:|:------:|
+Objetivo da Medição|Realizar a contagem da complexidade ciclomática do código avaliando a quantidade de decisões em trechos de código.
+Fórmula|X = Y onde: Y = Número de caminhos independentes possíveis que percorrem  um algoritmo
+Escala de Medição|Ordinal
+Coleta|Procedimento: A contagem é realizada de forma automática pela ferramenta Code Climate.
+Análise|Procedimento: Coletar o valor fornecido pela ferramenta e verificar se está de acordo com a meta. Medida a ser tomada se o valor for até o aceitável: Manter as práticas de desenvolvimento a fim de evitar que a complexidade dos métodos cresça. Medida a ser tomada se o valor for maior que a meta: Direcionar atenção da equipe para a complexidade do código e criar pendências e tarefas de refatoração.
+Meta|Valor aceitável: Abaixo de 25. Valor alarmante: Maior ou igual a 25.
+
+O1Q3M1 | Indicador de conformidade do código a folha de estilo
+:------------------:|:------:|
+Objetivo da Medição|Identificar a porcentagem do código que está em conformidade com a folha de estilo definida pelo grupo.
+Fórmula|P = (C / T) * 100  onde:  P = porcentagem, C = porcentagem de linhas que estão em conformidade T  = número total de linhas que deveriam estar em conformidade
+Escala de Medição|Ordinal
+Coleta|Procedimento: A contagem será feita pela ferramenta codeclimate, que vai analisar o código em python baseado na folha de estilo pep8
+Análise|Procedimento: Coletar o valor fornecido pela ferramenta e compará-lo com a meta definida. Medida a ser tomada caso o valor obtido seja maior ou igual a meta (caso positivo): Continuar construindo o código baseado na folha de estilo. Medida a ser tomada caso o valor obtido seja menor do que a meta (caso negativo): Procurar pelas partes do código que não se adequam a folha de estilo e corrigi-las, a fim de se obter o valor estipulado como meta.
+Meta|Valor ótimo: Entre 81% e 100% Valor aceitável: Entre de 51% e 80% Valor alarmante: Menor ou igual a 50%
+
+O1Q4M1 |  Indicador da taxa de cobertura de teste unitários
+:------------------:|:------:|
+Objetivo da Medição|Identificar a porcentagem do código a qual foram realizados testes unitários.
+Fórmula|P = (M/T) * 100, sendo P a porcentagem, M o número de métodos feitos, T o número de métodos testados.
+Escala de Medição|Ordinal
+Coleta|Procedimento: A contagem será feita pela ferramenta Travis CI. 
+Análise|Procedimento: Coletar o valor fornecido pela ferramenta e compará-lo com a meta definida. Medida a ser tomada caso o valor obtido seja maior ou igual a meta (caso positivo): Continuar desenvolvendo testes para os blocos de códigos desenvolvidos, a fim de manter a cobertura igual ou maior do que a estipulada. Medida a ser tomada caso o valor obtido seja menor do que a meta (caso negativo): Procurar pelas partes do código que não possuem testes unitários e desenvolvê-los, a fim de obter a cobertura de testes unitários previamente estipulada.
+Meta|Valor ótimo: Acima de 90% Valor aceitável: Entre 70% e 90% Valor alarmante: Menor que 70%
 
 
 
-### 5. Planejamento de respostas aos riscos
+### 4. Ferramentas
 
+As métricas de código possui duas categorias, a análise estática e a análise dinâmica.  A análise estática é feita sem realizar a execução do código. A análise dinâmica, no entanto, requer a execução do código que está sendo medido.
+Conservar um ambiente de testes e integração contínua, é indispensável para todo e qualquer projeto de software. Garantir a qualidade e manter a produtividade com o foco em um entregável que agregue valor para o produto e livre de possíveis erros é de suma importância para o cliente.
 
-Cód.|Risco|Descrição do risco|Ação|Descrição da ação|Responsável
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
-10|16|Atraso no cumprimento das atividades do cronograma|Prevenir|Monitoramento diário das atividades da equipe em relação às atividades do cronograma do projeto, auxílio mútuo quando percebido risco de atraso|Julliana
-1|15|Dificuldade na implementação da Linguagem|Mitigar|Realizar treinamentos e produzir e disponibilizar tutoriais|Túlio
-5|12|Abandono de membro da equipe|Aceitar|Redistribuir o trabalho entre os membros restantes da equipe|Augusto
-3|10|Falta de cobertura de testes unitários|Prevenir|Monitorar a cobertura destes testes, não aceitar trabalho não testado como trabalho completo|Ricardo
-4|10|Coleta errônea de requisitos|Previnir|Todos os requisitos coletados devem ser validados com o cliente.|Ricardo
-9|9|Possibilidade de clientes não terem tempo para reunião|Mitigar|Marcar com antecedência as datas das reuniões|Ricardo
-11|9|Membros não utilizarem canais de comunicação|Mitigar|Incentivar membro a utilização do canal de comunicação|Augusto
-2|8|Alteração dos requisitos por parte do cliente|Aceitar|Analisar todos os requisitos afetados por meio da rastreabilidade e realizar as alterações necessárias, adequando o trabalho às novas decisões|Julliana
-12|8|Perda de aparelho de comunicação dos membros|Mitigar|Encontrar um meio de comunicação alternativo com o membro|Gustavo
-6|6|Priorização errônea dos requisitos|Mitigar|Reanalisar a priorização dos requisitos e realocar esforços para os requisitos de maior prioridade|Julliana
-8|6|Estimativas equivocadas de tempo de atividades|Prevenir|Alocar um gestor experiente para a elaboração do cronograma, utilizando a análise PERT|Gustavo
-13|6|Ausência ou atraso de resposta nos canais de comunicação|Mitigar|Conversar com o membro para aumentar assiduidade nos canais de comunicação|Túlio
-7|4|Mudança de calendário por greve da UnB|Mitigar|Reavaliar cronograma do projeto|Juliana
+#### 4.1 Travis
+O Travis possui integração com o Github, uma vez configurado, a cada commit um build é lançado pelo Travis de forma automática. Também conhecido como integração contínua, o processo de executar o build e testes a cada commit.
+Planejamos usar o Travis para a realização de testes unitários no projeto Me Representa.
+
+#### 4.2 Code Climate
+O Code Climate foi criado por Bryan Helmkamp, bastante conhecido por contribuições em vários projetos open source, incluindo o próprio Rails.
+O Code Climate funciona de maneira muito simples, após o cadastro do projeto público ou privado do Github na plataforma ele vai iniciar a verificá-lo até gerar um nota que vai de zero a quatro.
+Planejamos usar o Code Climate para analisar estaticamente a qualidade do código, onde será visto a complexidade ciclomática e a duplicidade de código. 
