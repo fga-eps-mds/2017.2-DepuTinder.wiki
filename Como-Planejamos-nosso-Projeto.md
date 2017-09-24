@@ -35,7 +35,9 @@ Para planejar as nossas iterações, utilizamos o caminho crítico de atividades
 
 Antes de planejar a primeira iteração de fato, nós mapeamos todas as atividades que seriam realizadas pela equipe de gestão e pela equipe de desenvolvimento. Para a construção do caminho crítico, utilizamos uma matriz de dependência entre as atividades, e as nossas estimativas de duração de cada atividade, obtidas pelo PERT. Para saber mais sobre caminhos críticos [acesse](https://en.wikipedia.org/wiki/Critical_path_method). Vale lembrar que adicionar tarefas já realizadas no caminho crítico, não faz muito sentido, seria como planejar o passado, portanto focamos em construir o caminho crítico apenas para as atividades que, naquele momento, ainda seriam realizadas. Como exemplo, a imagem abaixo representa o caminho crítico das principais atividades da equipe de gestão: 
 
-![Caminho Crítico](https://i.imgur.com/UFaBLjO.jpg) 
+![Caminho Crítico](https://i.imgur.com/UFaBLjO.jpg)
+
+A cada nova iteração, olhávamos para o caminho crítico e conseguíamos ter uma noção de quais tarefas deveriam ser incluídas na iteração seguinte. Portanto, utilizamos o caminho crítico até o final da primeira release. Com o caminho crítico, era claro quais atividades não poderiam ser atrasadas, quais poderiam ser adiadas e isso nos auxiliou muito a realizar um planejamento iteração a iteração, sem nos prejudicar com o acompanhamento de riscos.
 
 ## Bibliografia
 [1 - Como lidar com planejamento de projetos iterativos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-lidar-com-o-Planejamento-de-Projetos-Iterativos)
