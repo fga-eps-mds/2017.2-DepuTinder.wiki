@@ -4,21 +4,7 @@
 
 ## Considerações iniciais
 
-Esse documento tem como objetivo explicar e justificar a forma como planejamos nosso projeto, com base nos estudos que fizemos ao longo do semestre. Além de disponibilizar todo esse conhecimento obtido para que outras equipes possam utilizá-lo, e até contribuir para sua evolução. Ao longo do semestre tivemos algumas dúvidas muito pertinentes sobre como realizar o planejamento de um projeto iterativo, dúvidas como:
-
-* Qual deve ser a duração de cada fase?
-
-* Qual deve ser a duração das nossas iterações?
-
-* Como devemos planejar os marcos e as iterações do projeto?
-
-* Quantas iterações eu devo planejar? (1 por vez? 2 por vez? todas de uma vez?)
-
-Tudo isso será esclarecido nesse documento, com base em nossa bibliografia. **Alguns tópicos desse documento serão idênticos aos da bibliografia, sendo apenas uma tradução livre do mesmo, entretanto para a compreensão completa do tema e de suas atribuições, recomendamos fortemente a leitura do texto original [1](#bibliografia)**.  
-
-___
-
-## Índice
+Esse documento tem como objetivo esclarecer possíveis dúvidas sobre quais considerações levar em conta e como planejar um projeto iterativo. Tendo como suporte forte embasamento bibliográfico, o documento passa por esses tópicos abaixo:
 
 [1. Introdução](#1-introdução)
 
@@ -31,6 +17,9 @@ ___
 
 [5. Como construir o planejamento de iteração](#5-como-construir-o-planejamento-de-iteração)
 
+
+
+Tudo isso será esclarecido nesse documento, com base em nossa bibliografia. **Alguns tópicos desse documento serão idênticos aos da bibliografia, sendo apenas uma tradução livre do mesmo, entretanto para a compreensão completa do tema e de suas atribuições, recomendamos fortemente a leitura do texto original [1](#bibliografia)**.  
 ___
 
 ## 1. Introdução
