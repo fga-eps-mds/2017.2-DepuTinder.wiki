@@ -28,6 +28,7 @@ O planejamento em RUP é dirigido por processos, ou seja, o que precisa ser feit
 Essa abordagem dinâmica e iterativa de planejar, permite que você consiga atingir um equilíbrio entre seu objetivo e o que você precisa fazer para atingí-lo. O planejamento é adaptativo e é **dirigido por riscos e experiências passadas, tanto sobre o produto quanto sobre o processo em si.** [1](#bibliografia)
 
 Nem todos os ciclos possuem a mesma estrutura de desenvolvimento. A importância de cada fase, e o número de iterações necessárias para atingir seus objetivos pode variar muito. Entretanto existe uma linha do tempo típica para a duração de cada fase: [1](#bibliografia)
+
 ![timeline](https://i.imgur.com/Ccxyh3h.gif)
  
 ___
