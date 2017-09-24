@@ -4,9 +4,9 @@ Esse documento tem como objetivo justificar a construção da nossa EAP, mostran
 
 ## Índice 
 
-[1. O que foi considerado](1-o-que-foi-considerado)
+[1. O que foi considerado](#1-o-que-foi-considerado)
 
-[2. Processo de criação](2-processo-de-criação) 
+[2. Processo de criação](#2-processo-de-criação) 
 
 
 ## 1. O que foi considerado
