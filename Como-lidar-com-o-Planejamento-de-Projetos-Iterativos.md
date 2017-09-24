@@ -35,6 +35,22 @@ ___
 
 ## Planejamento de Projeto 
 
+Os principais gerentes de um projeto e os stakeholders externos estão pouco interessados nos detalhes de quem irá executar uma tarefa, e quando essa tarefa será executada. Geralmente, eles se importam mais com as datas de realease, eos principais marcos que irão acompanhar o projeto, quando as principais decisões percisam ser tomadas e onde eles podem encontrar o status de progresso do projeto, o escopo, as dificuldades e os recursos do mesmo. [1](#bibliografia) 
+ 
+O planejamento do projeto é um planejamento a 'grosso modo', e só existe um durante o desenvolvimento do projeto. O planejamento do proejto é responsável por capturar o escopo geral do projeto por ciclo.
+
+O planejamento do projeto contém os seguintes itens: 
+
+* **LifeCycle Objective (LCO):** marco atingido após o final da fase de concepção, quando o projeto já tem seu escopo definido.
+
+* **LifeCycle Architecture (LCA):** marco atingido ao final da fase de elaboração, quando a arquitetura está completa e os requisitos estão definidos.
+
+* **Initial Operational Capability (IOC):** marco atingido ao final da fase de construção, que determina o primeiro lançamento do produto (versão beta).
+
+* **Product Release (PR):** marco atingido ao final da fase de transição e do ciclo de desenvolvimento.
+
+* **Data dos menores marcos:** Esses marcos menores acontecem ao final decada iteração, incluindo os principais objetivos, quando, e se, forem conhecidos
+
 ## Planejamento de Iteração
 
 
