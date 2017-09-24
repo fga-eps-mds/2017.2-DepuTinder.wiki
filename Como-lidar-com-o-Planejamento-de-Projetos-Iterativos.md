@@ -1,6 +1,6 @@
 ## Considerações iniciais
 
-Esse documento tem como objetivo explicar e justificar a forma como planejamos nosso projeto, com base nos estudos que fizemos ao longo do semestre. ALém de disponibilizar todo esse conhecimento obtido para que outras equipes possam utilizá-lo, e até contribuir para sua evolução. Ao longo do semestre tivemos algumas dúvidas muito pertinentes sobre como realizar o planejamento de um projeto iterativo, dúvidas como: 
+Esse documento tem como objetivo explicar e justificar a forma como planejamos nosso projeto, com base nos estudos que fizemos ao longo do semestre. Além de disponibilizar todo esse conhecimento obtido para que outras equipes possam utilizá-lo, e até contribuir para sua evolução. Ao longo do semestre tivemos algumas dúvidas muito pertinentes sobre como realizar o planejamento de um projeto iterativo, dúvidas como: 
 
 * Qual deve ser a duração de cada fase?
 
