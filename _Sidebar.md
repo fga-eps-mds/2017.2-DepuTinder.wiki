@@ -1,8 +1,9 @@
-# Conhecimentos Gerais 
+# Conhecimentos Gerais e Justificativas
 
 - [Guia sobre EAP/WBS](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Guia-sobre-EAP-WBS)
-- [Como lidar com o Planejamento de Projetos Iterativos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-lidar-com-o-Planejamento-de-Projetos-Iterativos/)
+- [Planejamento de Projetos Iterativos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-lidar-com-o-Planejamento-de-Projetos-Iterativos/)
 - [Como construímos nossa EAP]()
+- [Como Planejamos nosso Projeto]()
 - [Como construímos nosso Cronograma]()
 
 
