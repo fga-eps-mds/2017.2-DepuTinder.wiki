@@ -37,7 +37,7 @@ Antes de planejar a primeira iteração de fato, nós mapeamos todas as atividad
 
 ![Caminho Crítico](https://i.imgur.com/UFaBLjO.jpg)
 
-A cada nova iteração, olhávamos para o caminho crítico e conseguíamos ter uma noção de quais tarefas deveriam ser incluídas na iteração seguinte. Portanto, utilizamos o caminho crítico até o final da primeira release. Com o caminho crítico, era claro quais atividades não poderiam ser atrasadas, quais poderiam ser adiadas e isso nos auxiliou muito a realizar um planejamento iteração a iteração, sem nos prejudicar com o acompanhamento de riscos.
+A cada nova iteração, olhávamos para o caminho crítico e conseguíamos ter uma noção de quais tarefas deveriam ser incluídas na iteração seguinte. Portanto, utilizamos o caminho crítico até o final da primeira release. Com o caminho crítico, era claro quais atividades não poderiam ser atrasadas, quais poderiam ser adiadas e isso nos auxiliou muito a realizar um planejamento iteração a iteração, sem nos prejudicar com a gestão de riscos.
 
 ## Bibliografia
 [1 - Como lidar com planejamento de projetos iterativos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-lidar-com-o-Planejamento-de-Projetos-Iterativos)
