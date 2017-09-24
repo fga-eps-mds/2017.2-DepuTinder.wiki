@@ -1,8 +1,41 @@
 ## Considerações iniciais.
 
 Esse documento tem como objetivo explicar e justificar a forma como planejamos nosso projeto, com base nos estudos que fizemos ao longo do semestre.
+____
+
+## Índice
+
+[1. O que foi considerado](#1-o-que-foi-considerado)
+
+[2. Processo de criação](#2-processo-de-criação)
+
+____
+
+## 1. O que foi considerado 
+
+A maioria de nossas considerações foram as recomendações feitas pelo artigo da IBM sobre projetos iterativos, portanto para entendê-las, recomendamos fortemente a leitura completa do nosso documento [Planejamento de Projetos Iterativos - IBM](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-lidar-com-o-Planejamento-de-Projetos-Iterativos);
+
+As principais considerações foram: 
+
+1. A duração das iterações foram definidas analisando, principalmente, a quantidade de membros na equipe de desenvolvimento e a necessidade de monitoramento e controle que gostaríamos de ter durante o desenvolvimento do projeto. [1](#bibliografia)
+
+2. As iterações foram planejadas uma de cada vez, e o acompanhamento dos riscos foi realizado com base no caminho crítico desenvolvido pela equipe. [1](#bibliografia)
 
 
+## 2. Processo de criação
+
+Como recomenda o artigo, nós realizamos dois planejamentos: O planejamento de projeto, definindo os principais marcos e a duração de cada fase, e o planejamento de iteração, que foi realizado a cada iteração.
+
+### Planejamento de Projeto 
+
+
+### Planejamento de Iteração 
+
+Para planejar as nossas iterações, utilizamos o caminho crítico de atividades, tanto da equipe de gestão quanto da equipe de desenvolvedores, gerando dois caminhos críticos distintos. Os caminhos críticos foram utilizados para a definição de quais tarefas seriam realizadas em cada iteração e nos ajudou a definir quais seriam nossas prioridades, além de nos auxiliar no acompanhamento dos riscos. 
+
+Antes de planejar a primeira iteração de fato, nós mapeamos todas as atividades que seriam realizadas pela equipe de gestão e pela equipe de desenvolvimento. Para a construção do caminho crítico, utilizamos uma matriz de dependência entre as atividades, e as nossas estimativas de duração de cada atividade, obtidas pelo PERT. Para saber mais sobre caminhos críticos [acesse](https://en.wikipedia.org/wiki/Critical_path_method). Vale lembrar que adicionar tarefas já realizadas no caminho crítico, não faz muito sentido, seria como planejar o passado, portanto focamos em construir o caminho crítico apenas para as atividades que, naquele momento, ainda seriam realizadas. Como exemplo, a imagem abaixo representa o caminho crítico das principais atividades da equipe de gestão: 
+
+![Caminho Crítico](https://i.imgur.com/UFaBLjO.jpg) 
 
 ## Bibliografia
 [1 - Como lidar com planejamento de projetos iterativos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-lidar-com-o-Planejamento-de-Projetos-Iterativos)
