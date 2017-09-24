@@ -3,7 +3,7 @@
 - [Guia sobre EAP/WBS](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Guia-sobre-EAP-WBS)
 - [Planejamento de Projetos Iterativos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-lidar-com-o-Planejamento-de-Projetos-Iterativos/)
 - [Como construímos nossa EAP](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-constru%C3%ADmos-nossa-EAP)
-- [Como Planejamos nosso Projeto]()
+- [Como Planejamos nosso Projeto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-Planejamos-nosso-Projeto)
 - [Como construímos nosso Cronograma]()
 
 
