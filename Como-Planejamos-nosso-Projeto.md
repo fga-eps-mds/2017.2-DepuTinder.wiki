@@ -32,6 +32,18 @@ Para o planejamento de projetos, estabelecemos os principais marcos que seriam a
 
 Como o contexto do projeto envolve uma equipe de desenvolvedores crus, pois a maioria deles nunca teve experiência em desenvolvimento de projetos do início ao fim, além de estarem habituados com poucas tecnologias, a fase de elaboração precisava ser maior e possuir mais iterações, como recomenda o artigo utilizado como base para nosso planejamento [1](#bibliografia)
 
+A duração das fases do nosso projeto, considerando que o ínicio do mesmo aconteceu na data 15/08/2017  e o final do projeto como um todo finalizaria 08/12/2017 (Segunda semana de Dezembro), totalizando 116 dias, temos que: 
+
+* Concepção(LCO): 15/08/2017 a 28/08/2017. Quantidade de dias: 14 Porcentagem em relação ao projeto: 12%  
+
+* Elaboração(LCA): 1/09/2017 a 29/09/2017. Quantidade de dias: 29 Porcentagem em relação ao projeto: 25%
+
+Dados interessantes, pois a porcentagem padrão de duração de fases do rup é dada por: 
+
+![fases](https://i.imgur.com/Ccxyh3h.gif).
+
+  
+
 Decidimos também que as nossas iterações teriam a duração de 1 semana, considerando a quantidade de membros no time de desenvolvimento e nossa necessidade por monitoramento e controle das atividades, pois quanto mais iterações você possui, maior é o controle que tem sob a equipe de desenvolvimento e das tarefas a serem desenvolvidas [1](#bibliografia). Também consideramos que o número de iterações deveria ser maior por conta do gerenciamento de riscos, já que no contexto da nossa disciplina existem muitos riscos associados, principalmente em déficit técnico. [1](#bibliografia)
 
 Com os dois marcos definidos, a quantidade e a duração das iterações definidas, concluímos o planejamento do projeto e adicionamos esses marcos no nosso cronograma [1](#bibliografia).
