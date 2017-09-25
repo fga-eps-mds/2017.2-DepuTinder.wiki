@@ -28,6 +28,13 @@ Como recomenda o artigo, nós realizamos dois planejamentos: O planejamento de p
 
 ### Planejamento de Projeto 
 
+Para o planejamento de projetos, estabelecemos os principais marcos que seriam atingidos dentro da primeira release, considerando que apenas duas fases do RUP seriam concluídas (Concepção e Elaboração), portando os marcos definidos foram LifeCycle Objective (LCO) e o LifeCycle Architecture (LCA), para saber mais sobre eles, acesse nossa bibliografia [1](#bibliografia). 
+
+Como o contexto do projeto envolve uma equipe de desenvolvedores crus, pois a maioria deles nunca teve experiência em desenvolvimento de projetos do início ao fim, além de estarem habituados com poucas tecnologias, a fase de elaboração precisava ser maior e possuir mais iterações, como recomenda o artigo utilizado como base para nosso planejamento [1](#bibliografia)
+
+Decidimos também que as nossas iterações teriam a duração de 1 semana, considerando a quantidade de membros no time de desenvolvimento e nossa necessidade por monitoramento e controle das atividades, pois quanto mais iterações você possui, maior é o controle que tem sob a equipe de desenvolvimento e das tarefas a serem desenvolvidas [1](#bibliografia). Também consideramos que o número de iterações deveria ser maior por conta do gerenciamento de riscos, já que no contexto da nossa disciplina existem muitos riscos associados, principalmente em défict técnico [1] (#bibliografia).
+
+Com os dois marcos definidos, a quantidade e a duração das iterações definidas, concluímos o planejamento do projeto e adicionamos esses marcos no nosso cronograma [1](#bibliografia).
 
 ### Planejamento de Iteração 
 
