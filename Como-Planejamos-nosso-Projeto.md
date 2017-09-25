@@ -34,9 +34,18 @@ Como o contexto do projeto envolve uma equipe de desenvolvedores crus, pois a ma
 
 A duração das fases do nosso projeto, considerando que o ínicio do mesmo aconteceu na data 15/08/2017  e o final do projeto como um todo finalizaria 08/12/2017 (Segunda semana de Dezembro), totalizando 116 dias, temos que: 
 
-* Concepção(LCO): 15/08/2017 a 28/08/2017. Quantidade de dias: 14 Porcentagem em relação ao projeto: 12%  
+* Concepção(LCO): 15/08/2017 a 28/08/2017. 
+      
+     **Quantidade de dias: 14** 
+      
+     **Porcentagem em relação ao projeto: 12%**  
 
-* Elaboração(LCA): 1/09/2017 a 29/09/2017. Quantidade de dias: 29 Porcentagem em relação ao projeto: 25%
+* Elaboração(LCA): 1/09/2017 a 29/09/2017. 
+
+    **Quantidade de dias: 29** 
+    
+    **Porcentagem em relação ao projeto: 25%**
+
 
 Dados interessantes, pois a porcentagem padrão de duração de fases do rup é dada por: 
 
