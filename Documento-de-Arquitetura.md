@@ -8,7 +8,7 @@
 |28/08/2017|1.2| Seções 1.1, 1.2, 1.3, 2, 2.1, 2.2 e 4.1 feitas ou alteradas|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Pedro Daniel, Vítor Cardoso|
 |29/08/2017|1.3|Revisão e ajustes|Amanda Muniz, Calebe Rios, Gustavo Inácio, Vítor Cardoso|
 |08/09/2017|1.4| Seções 4, 5, 6 e 7 feitas|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio e Luciana Ribeiro|
-|27/09/2017|2.2|Revisão geral|Calebe Rios|
+|27/09/2017|1.5|Revisão geral|Amanda Muniz e Calebe Rios|
 
 ## Sumário
 
@@ -88,62 +88,59 @@ Figura 3. Modelo do React+Redux.
 
 ### 4.2 Diagrama dos Casos de Uso
 
-![diagrama de caso de uso](https://user-images.githubusercontent.com/22080321/30236837-aa7fdf56-94f9-11e7-962a-fc46a94d2e24.png)
+![diagrama de caso de uso 1](https://user-images.githubusercontent.com/22080321/30927538-23b77d9a-a38f-11e7-8306-7118810f2e07.png)
 Figura 4. Diagrama dos Casos de Uso
 
 ### 4.2.1 Descrição dos Casos de Uso
 
 <p align="justify">&emsp;&emsp;A seguir são descritos os casos de uso presentes no diagrama:</p>
 
-<p align="justify">&emsp;&emsp;<b>UC01 - Cadastrar usuário</b>
+<p align="justify">&emsp;&emsp;<b>UC01 - Cadastrar usuário - </b>
 Este caso de uso permite ao usuário se cadastrar na aplicação. Esse cadastro poderá ser feito na própria aplicação utilizando contas do Facebook ou Google.</b>
 
-<p align="justify">&emsp;&emsp;<b>UC02 - Acessar cadastro</b>
+<p align="justify">&emsp;&emsp;<b>UC02 - Acessar cadastro - </b>
 O  usuário poderá acessar seu cadastro na aplicação.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC03 - Alterar cadastro</b>
+<p align="justify">&emsp;&emsp;<b>UC03 - Alterar cadastro - </b>
 O usuário poderá alterar alguma informação fornecida no cadastro anteriormente.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC04 - Remover cadastro</b>
+<p align="justify">&emsp;&emsp;<b>UC04 - Remover cadastro - </b>
 O usuário poderá remover seu cadastro do sistema.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC05 - Elaborar questionário</b>
+<p align="justify">&emsp;&emsp;<b>UC05 - Elaborar questionário - </b>
 O administrador poderá criar o questionário que deverá ser respondido pelo usuário comum.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC06 - Responder questionário</b>
+<p align="justify">&emsp;&emsp;<b>UC06 - Responder questionário - </b>
 O usuário poderá responder questionários referentes às proposições adquiridas nos dados abertos do governo.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC07 - Alterar resposta da questão</b>
+<p align="justify">&emsp;&emsp;<b>UC07 - Alterar resposta da questão - </b>
 O usuário poderá alterar as respostas da questão.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC08 - Traçar perfil ideológico do usuário</b>
-O sistema irá traçar o perfil ideológico dos usuários com base nos resultados dos questionários respondidos por eles.</p>
+<p align="justify">&emsp;&emsp;<b>UC08 - Listar respostas - </b>
+O sistema irá exibir o questionário respondido para o usuário.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC09 - Traçar perfil ideológico do candidato</b>
-O sistema irá traçar o perfil ideológico dos candidatos com base nas votações deles nas proposições. Já os candidatos que nunca participaram de votações deverão responder um questionário para formarem dados referentes aos seus posicionamentos políticos.</p>
+<p align="justify">&emsp;&emsp;<b>UC09 - Comparar respostas - </b>
+O sistema irá comparar as respostas dos usuários com as dos parlamentares.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC10 - Relacionar perfil do usuário com candidato</b>
-O sistema irá relacionar os usuários com os candidatos que melhor se adequem ao seu perfil ideológico.</p>
+<p align="justify">&emsp;&emsp;<b>UC10 - Criar ranking - </b>
+O sistema irá criar um ranking de parlamentares para cada usuário com base em seu perfil ideológico.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC11 - Criar ranking dos candidatos</b>
-O sistema irá criar um ranking de candidatos para cada usuário com base nos perfis ideológicos deles.</p>
-
-<p align="justify">&emsp;&emsp;<b>UC12 - Acessar ranking</b>
+<p align="justify">&emsp;&emsp;<b>UC11 - Acessar ranking - </b>
 Os atores irão acessar o ranking</p>
 
-<p align="justify">&emsp;&emsp;<b>UC13 - Acessar dados das proposições</b>
+<p align="justify">&emsp;&emsp;<b>UC12 - Acessar dados das proposições - </b>
 Os atores irão acessar dados referentes às proposições dos Dados abertos do governo.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC14 - Acessar dados das votações</b>
+<p align="justify">&emsp;&emsp;<b>UC13 - Acessar dados das votações - </b>
 Os atores irão acessar dados referentes às votações nos Dados Abertos do governo.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC15 - Acessar dados dos candidatos</b>
-	Os atores poderão acessar os dados principais dos candidatos.</p>
+<p align="justify">&emsp;&emsp;<b>UC14 - Acessar dados dos parlamentares - </b>
+Os atores poderão acessar os dados principais dos parlamentares.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC16 - Realizar busca por parlamentares</b>
-	Os atores poderão realizar busca pelos deputados.</p>
+<p align="justify">&emsp;&emsp;<b>UC15 - Realizar busca por parlamentares - </b>
+Os atores poderão realizar busca pelos deputados.</p>
 
-<p align="justify">&emsp;&emsp;<b>UC17 - Compartilhar ranking em redes sociais</b>
+<p align="justify">&emsp;&emsp;<b>UC17 - Compartilhar ranking em redes sociais - </b>
 O usuário poderá compartilhar seu ranking pessoal em redes sociais como Facebook e Google+.</p>
 
 ### 5. Visão Lógica
