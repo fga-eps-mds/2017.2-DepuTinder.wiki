@@ -40,11 +40,60 @@ Como foi dito anteriormente, construímos nossa EAP utilizando o método [Top-Do
 
 #### Definindo os principais entregáveis
 
-Para definição dos principais entregáveis, listamos todas as principais entregas necessárias para atingir o objetivo do projeto, e separamos esses entregáveis nas duas releases que acontecem durante a disciplina. Além disso, separamos os principais entregáveis pertencentes ao gerenciamento do projeto, pois os pacotes de trabalho referentes ao gerenciamento não pertencem apenas a uma das releases, mas acompanham todo o desenvolvimento do projeto.
+Para definição dos principais entregáveis, listamos todas as principais entregas necessárias para atingir o objetivo do projeto, e separamos esses entregáveis nas duas releases que acontecem durante a disciplina. Além disso, separamos os principais entregáveis pertencentes ao gerenciamento do projeto, pois os pacotes de trabalho referentes ao gerenciamento não pertencem apenas a uma das releases, mas acompanham todo o desenvolvimento do projeto. É bom lembrar que essa  identificação dos grandes entregáveis foi a identificação inicial, portanto diversos casos de uso e histórias de usuário não foram colocados em seus respectivos pacotes.
 
+1. Gerenciamento do Projeto
+   
+   1.1 Plano de Gerenciamento de Projeto
+   
+   1.2 Plano de Gerenciamento de Escopo
+   
+   1.3 Plano de Gerenciamento de Tempo
+   
+   1.4 Plano de Gerenciamento de Custos
+   
+   1.5 Plano de Gerenciamento de Gerenciamento dos Recursos Humanos
+   
+   1.6 Plano de Gerenciamento das Comunicações
+   
+   1.7 Plano de Gerenciamento de Riscos
+   
+   1.8 Plano de Gerenciamento de Aquisições
+   
+   1.9 Plano de Gerenciamento das Partes Interessadas
+   
+   1.10 Plano de Gerência e Configuração de Software
+   
+   1.11 Monitoramento e Controle
 
+2. Primeira Entrega
+  
+   2.1 Documento de Visão
 
+   2.2 Documento de Arquitetura
 
+   2.3 Especificação de Casos de Uso
+
+   2.4 Especificação dos Casos de Teste
+
+   2.5 Configuração de Ambiente
+
+   2.6 Treinamento de Tecnologia
+
+   2.7 Metas de Usabilidade
+
+   2.8 Protótipo de Alta Fidelidade
+   
+   2.9 Implementação 
+
+3. Segunda Entrega 
+
+   3.1 Transição de Metodologia
+ 
+   3.2 Implementação
+ 
+   3.3 Deploy
+   
 
 ## Bibliografia
 
