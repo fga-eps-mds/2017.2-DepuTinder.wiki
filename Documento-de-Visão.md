@@ -14,7 +14,7 @@ Data|Versão|Descrição|Autores
 28/08/2017|1.7|Revisão e ajustes dos itens 7 e 8|Amanda Muniz, Byron Kamal, Calebe Rios e Vitor Cardoso
 28/08/2017|2.0|Liberação de Baseline|Amanda Muniz, Calebe Rios e Gustavo Inácio
 01/09/2017|2.1|Revisão e Ajuste do item 8|Amanda Muniz, Byron Kamal, Calebe Rios e Vitor Cardoso
-27/09/2017|2.2|Revisão geral|Calebe Rios
+27/09/2017|2.2|Revisão geral|Amanda Muniz e Calebe Rios
 
 ## Sumário
 
@@ -316,25 +316,28 @@ Figura 5. Print da tela principal do app Candidaturas.
 
 ### 8. Precedência e Prioridade
 ---
+<p align="justify">&emsp;&emsp;O problema de falta de representatividade nos cargos eletivos (1), descrito no tópico 2.1 deste documento, possui quatro necessidades, presentes no tópico 3.4, sendo elas: acompanhamento dos representantes escolhidos (1.1), auxílio na decisão de voto dos eleitores brasileiros (1.2), imparcialidade nas informações obtidas (1.3) e facilidade na obtenção das informações reunidas (1.4). Essas necessidades se dividem em requisitos de alto nível, estes se encontram na tabela abaixo: </p>
+
 |Requisitos|Prioridade|
 |:---------|:--------:|
-|O sistema deve ser capaz de manter dados dos parlamentares|Alto|
-|O sistema deve ser capaz de manter dados das proposições do Congresso Nacional|Alto|
-|O sistema deve disponibilizar link para mais informações sobre as proposições|Baixo|
-|O sistema deve ser capaz de manter dados sobre as votações das proposições|Alto|
-|O sistema deve ser capaz de manter dados sobre o eleitor|Alto|
-|O sistema deve ser capaz de realizar questionários para usuários e armazenar as respostas com objetivo de comparações futuras|Alto|
-|O sistema deve ser capaz de comparar as respostas dos usuários, obtidas por meio dos questionários, com as respostas dos parlamentares, obtidas por meio das votações das proposições.|Alto|
-|O sistema deve ser capaz de criar um sistema de ranking de deputados, com base na porcentagem de concordância entre os usuários e os parlamentares. |Alto|
-|O sistema deve ser capaz de realizar busca por parlamentar|Médio|
-|O questionário do sistema deve ser construído com base em especialistas da área|Alto|
-|A disposição das informações obtidas no sistema deve ser imparcial|Alto|
-|O sistema deve ter integração com o facebook para registro e login de usuários|Baixo|
-|O sistema deve ter integração com o google para registro e login de usuários|Baixo|
-|O sistema deve ser capaz de compartilhar resultado em redes sociais|Baixo|
-|O sistema deve ser de fácil uso e acesso para a maioria dos eleitores brasileiros|Alto|
-|O sistema deve apontar, de forma clara e simples, quais deputados e partidos possuem maior semelhança ideológica com o eleitor|Alto|
+|1.1.1 O sistema deve ser capaz de manter dados dos parlamentares|Alto|
+|1.1.2 O sistema deve ser capaz de manter dados das proposições do Congresso Nacional|Alto|
+|1.1.3 O sistema deve disponibilizar link para mais informações sobre as proposições|Baixo|
+|1.1.4 O sistema deve ser capaz de manter dados sobre as votações das proposições|Alto|
+|1.2.1 O sistema deve ser capaz de manter dados sobre o eleitor|Alto|
+|1.2.2 O sistema deve ser capaz de realizar questionários para usuários e armazenar as respostas com objetivo de comparações futuras|Alto|
+|1.2.3 O sistema deve ser capaz de comparar as respostas dos usuários, obtidas por meio dos questionários, com as respostas dos parlamentares, obtidas por meio das votações das proposições.|Alto|
+|1.2.4 O sistema deve ser capaz de criar um sistema de ranking de deputados, com base na porcentagem de concordância entre os usuários e os parlamentares. |Alto|
+|1.2.5 O sistema deve ser capaz de realizar busca por parlamentar|Médio|
+|1.3.1 O questionário do sistema deve ser construído com base em especialistas da área|Alto|
+|1.3.2 A disposição das informações obtidas no sistema deve ser imparcial|Alto|
+|1.4.1 O sistema deve ter integração com o facebook para registro e login de usuários|Baixo|
+|1.4.2 O sistema deve ter integração com o google para registro e login de usuários|Baixo|
+|1.4.3 O sistema deve ser capaz de compartilhar resultado em redes sociais|Baixo|
+|1.4.4 O sistema deve ser de fácil uso e acesso para a maioria dos eleitores brasileiros|Alto|
+|1.4.5 O sistema deve apontar, de forma clara e simples, quais deputados e partidos possuem maior semelhança ideológica com o eleitor|Alto|
 
+<p align="justify">&emsp;&emsp;Observação: o código numérico presente na tabela de requisitos refere-se a rastreabilidade do mesmo. Onde, o primeiro dígito indica o problema, o segundo a necessidade e o terceiro ao requisito em si. Por exemplo, um requisito 1.1.2 indica que este é o segundo requisito, da primeira necessidade, do primeiro problema.</p>
 
 ### 9. Bibliografia
 ---
