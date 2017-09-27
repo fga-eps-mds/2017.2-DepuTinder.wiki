@@ -15,7 +15,7 @@ Este documento tem o objetivo de estabelecer indicativos a fim de facilitar o ge
 
 ## 2. Linha Base do Escopo
 ### 2.1. Estrutura Analítica do Projeto (EAP)
-![EAP Versão Inicial](http://i.imgur.com/rrYwEMw.png)
+![EAP Versão Inicial](https://i.imgur.com/aYdMmpv.png)
 
 ## 3. Linha Base do Tempo
 ### Primeiro Passo: Caminho crítico

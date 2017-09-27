@@ -36,6 +36,70 @@ Nós consideramos os seguintes itens para a construção de nossa EAP, são eles
 
 ## 2. Processo de criação
 
+Como foi dito anteriormente, construímos nossa EAP utilizando o método [Top-Down](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Guia-sobre-EAP-WBS#71-preparando-a-eap). Seguimos passo-a-passo o processo de construção seguindo o Top-Down, para mais informações acesse o link. 
+
+#### Definindo os principais entregáveis
+
+Para definição dos principais entregáveis, listamos todas as principais entregas necessárias para atingir o objetivo do projeto, e separamos esses entregáveis nas duas releases que acontecem durante a disciplina. Além disso, separamos os principais entregáveis pertencentes ao gerenciamento do projeto, pois os pacotes de trabalho referentes ao gerenciamento não pertencem apenas a uma das releases, mas acompanham todo o desenvolvimento do projeto. É bom lembrar que essa  identificação dos principais entregáveis foi a identificação inicial, portanto diversos casos de uso e histórias de usuário não foram colocados em seus respectivos pacotes, e não há nenhum problema nisso, já que a EAP é iterativa.
+
+**1. Gerenciamento do Projeto**
+   
+   - 1.1 Plano de Gerenciamento de Projeto
+   
+   - 1.2 Plano de Gerenciamento de Escopo
+   
+   - 1.3 Plano de Gerenciamento de Tempo
+   
+   - 1.4 Plano de Gerenciamento de Custos
+   
+   - 1.5 Plano de Gerenciamento de Gerenciamento dos Recursos Humanos
+   
+   - 1.6 Plano de Gerenciamento das Comunicações
+   
+   - 1.7 Plano de Gerenciamento de Riscos
+   
+   - 1.8 Plano de Gerenciamento de Aquisições
+   
+   - 1.9 Plano de Gerenciamento das Partes Interessadas
+   
+   - 1.10 Plano de Gerência e Configuração de Software
+   
+   - 1.11 Monitoramento e Controle
+
+**2. Primeira Entrega**
+  
+   - 2.1 Documento de Visão
+
+   - 2.2 Documento de Arquitetura
+
+   - 2.3 Especificação de Casos de Uso
+
+   - 2.4 Especificação dos Casos de Teste
+
+   - 2.5 Configuração de Ambiente
+
+   - 2.6 Treinamento de Tecnologia
+
+   - 2.7 Metas de Usabilidade
+
+   - 2.8 Protótipo de Alta Fidelidade
+   
+   - 2.9 Implementação 
+
+**3. Segunda Entrega** 
+
+   - 3.1 Transição de Metodologia
+ 
+   - 3.2 Implementação
+ 
+   - 3.3 Deploy
+   
+
+Após a identificação dos principais entregáveis contidos na lista acima, agrupamos alguns entregáveis relacionados em grupos maiores, por exemplo: Os itens 2.1 a 2.4 vão compor um pacote de trabalho correspondente a documentação da primeira entrega, os itens 2.5 a 2.6 vão compor um pacote de trabalho correspondente a viabilidade técnica da primeira entrega. A ideia de agrupar os principais entregáveis em pacotes é facilitar a compreensão do documento. Com essas considerações, nossa EAP ficou estruturada dessa forma: 
+
+![eapv1](https://i.imgur.com/aYdMmpv.png)
+
+
 
 ## Bibliografia
 
