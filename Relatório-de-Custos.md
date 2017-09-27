@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 
 ## 2. Gráfico Planejado x Real x Agregado
 
-![evm](https://i.imgur.com/a/hvYtM)
+![EVM](https://i.imgur.com/SpE6SzC.jpg)
 
 ## 3. Iteração 0 (15/08 - 28/08)
 
@@ -42,7 +42,7 @@ Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice
 :---:|:------:|:-----:|:------:
 -R$ 593,19|-R$ 1.099,57|0,84|0,73
 
-## 5. Iteração 2 ()
+## 5. Iteração 2 (09/09 - 16/09)
 
 <p align="justify">&emsp;&emsp;Na iteração 2 planejamos primeiramente fazer o que não foi terminado na iteração anterior (Identificar riscos, elaborar PG de custos e Identificar partes interessadas), e depois para GPP planejamos elaborar os planos de gerenciamento que ainda não tinham sido feitos. Para MDS foi designado os treinamentos de React avançado e treinamento de testes em React, além disso foi solicitado um empenho nos estudos das duas ferramentas (React e Django). 
 
@@ -56,7 +56,7 @@ Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice
 :---:|:------:|:-----:|:------:
 -R$ 325,53|R$ 36,17|0,87|0,95
 
-## 6. Iteração 3 ()
+## 6. Iteração 3 (16/09 - 23/09)
 
 <p align="justify">&emsp;&emsp;Na iteração 3 tivemos 3 atividades de dívida da iteração passada, sendo elas: Elaborar respostas para riscos, Elaborar plano de gerenciamento de riscos e Realizar análise quantitativa e qualitativa dos riscos. Planejamos fazer o último Plano de gerenciamento (aquisições). O principal acontecimento dessa iteração foi o começo do desenvolvimento do código do produto.
 
@@ -70,7 +70,7 @@ Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice
 :---:|:------:|:-----:|:------:
 R$ 0,00|-R$ 325,53|1,00|0,89
 
-## 7. Iteração 4 ()
+## 7. Iteração 4 (23/09 - 29/09)
 
 <p align="justify">&emsp;&emsp;Na iteração 4 
 
@@ -80,4 +80,4 @@ R$ 0,00|-R$ 325,53|1,00|0,89
 
 ## 8. Gráfico Índice de desempenho de Custo x Índice de desempenho de Prazo
 
-![IDCxIDP]()
+![IDCxIDP](https://i.imgur.com/P9Yox8x.jpg)
