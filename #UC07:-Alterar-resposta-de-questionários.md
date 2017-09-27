@@ -9,8 +9,7 @@
 2. O sistema disponibiliza uma tela com o questionário que já foi respondido.
 3. O usuário seleciona a resposta que deseja mudar.
 4. O usuário submete o questionário com as respostas atualizadas.
-5. O usuário retorna à tela inicial de sua conta.
-6. O caso de uso é encerrado.
+5. O caso de uso é encerrado.
  
 **Fluxo Alternativo:**
 1. O usuário seleciona a opção de responder.
