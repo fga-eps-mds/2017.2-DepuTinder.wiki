@@ -40,7 +40,7 @@ Como foi dito anteriormente, construímos nossa EAP utilizando o método [Top-Do
 
 #### Definindo os principais entregáveis
 
-Para definição dos principais entregáveis, listamos todas as principais entregas necessárias para atingir o objetivo do projeto, e separamos esses entregáveis nas duas releases que acontecem durante a disciplina. Além disso, separamos os principais entregáveis pertencentes ao gerenciamento do projeto, pois os pacotes de trabalho referentes ao gerenciamento não pertencem apenas a uma das releases, mas acompanham todo o desenvolvimento do projeto. É bom lembrar que essa  identificação dos grandes entregáveis foi a identificação inicial, portanto diversos casos de uso e histórias de usuário não foram colocados em seus respectivos pacotes.
+Para definição dos principais entregáveis, listamos todas as principais entregas necessárias para atingir o objetivo do projeto, e separamos esses entregáveis nas duas releases que acontecem durante a disciplina. Além disso, separamos os principais entregáveis pertencentes ao gerenciamento do projeto, pois os pacotes de trabalho referentes ao gerenciamento não pertencem apenas a uma das releases, mas acompanham todo o desenvolvimento do projeto. É bom lembrar que essa  identificação dos principais entregáveis foi a identificação inicial, portanto diversos casos de uso e histórias de usuário não foram colocados em seus respectivos pacotes, e não há nenhum problema nisso, já que a EAP é iterativa.
 
 **1. Gerenciamento do Projeto**
    
