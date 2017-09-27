@@ -1,4 +1,4 @@
-**Descrição:** O sistema irá criar um ranking de candidatos para cada usuário com base nos perfis ideológicos deles.
+**Descrição:** O sistema irá criar um ranking de parlamentares para cada usuário com base em seu perfil ideológico.
 
 **Ator principal:** Sistema.
 
