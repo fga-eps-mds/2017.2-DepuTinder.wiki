@@ -1,6 +1,4 @@
-# Documento de Visão
-
-#MeRepresenta
+#meRepresenta
 
 #### Histórico de Versão
 
@@ -16,6 +14,8 @@ Data|Versão|Descrição|Autores
 28/08/2017|1.7|Revisão e ajustes dos itens 7 e 8|Amanda Muniz, Byron Kamal, Calebe Rios e Vitor Cardoso
 28/08/2017|2.0|Liberação de Baseline|Amanda Muniz, Calebe Rios e Gustavo Inácio
 01/09/2017|2.1|Revisão e Ajuste do item 8|Amanda Muniz, Byron Kamal, Calebe Rios e Vitor Cardoso
+27/09/2017|2.2|Revisão geral|Calebe Rios
+
 ## Sumário
 
 1. [Introdução](#1-introdução)  
@@ -53,25 +53,26 @@ Data|Versão|Descrição|Autores
 9. [Bibliografia](#9-bibliografia)  
 
 ### 1. Introdução
-
 ----
 
-<p align="justify">&emsp;&emsp;O seguinte documento especifica de maneira geral as características da aplicação Web Me Representa, de forma a definir o escopo e os aspectos do projeto, tais como, a justificativa, o público alvo, as tecnologias e os problemas que a aplicação deve solucionar.</p>
+<p align="justify">&emsp;&emsp;O seguinte documento especifíca de maneira geral as características da aplicação proposta, de forma a definir o escopo e os aspectos do projeto, tais como, a justificativa, o público alvo, as tecnologias e os problemas que a aplicação deverá solucionar.</p>
 
 ### 1.1 Escopo
-<p align="justify">&emsp;&emsp;O projeto tem como finalidade suprir a falta de representatividade política com a qual a população brasileira vem sofrendo, auxiliando, de forma reflexiva, os eleitores em futuras votações do poder legislativo.De acordo com o gráfico a seguir, podemos ver que uma significativa maioria sente essa falta.
-<br>
+<p align="justify">&emsp;&emsp;O projeto tem como finalidade suprir a falta de representatividade política com a qual a população brasileira vem sofrendo. O software irá auxiliar, de forma reflexiva, os eleitores em futuras votações de parlamentares. De acordo com o gráfico a seguir, podemos ver que uma significativa maioria sente essa falta.</p>
+<br><br>
 
 ![Figura1](https://user-images.githubusercontent.com/1852287/29799232-9fc25f72-8c38-11e7-9b85-7cdc2f47ee96.png)
 
 Figura 1. Tabela com resultado da pesquisa com a porcentagem de pessoas que não se sentem representadas pelos atuais políticos brasileiros.
 <br><br>
-O software deve ser capaz de sistematizar as votações realizadas na Câmara e no Senado Federal para traçar o perfil dos candidatos, de forma que o usuário possa encontrar o representante governamental que melhor se assemelha ao seu posicionamento político. O aplicativo deve ainda exibir uma lista com informações sobres esses candidatos, visando ser totalmente imparcial. Através da sistematização das informações, o usuário poderá ter um acesso facilitado das informações, e de acordo com o gráfico abaixo, podemos ver um grande interesse nessa área.
-<br><br>
+
+<p align="justify">&emsp;&emsp;O software deve ser capaz armazenar os parlamentares e as votações realizadas na Câmara e no Senado Federal. O usuário irá responder um questionário de forma que irá cruzar os dados do próprio usuário com os dos parlamentares, para que o ele possa encontrar o representante governamental que melhor se assemelha ao seu posicionamento político. O aplicativo deve ainda exibir uma lista com informações sobres esses candidatos, visando ser totalmente imparcial. Através da sistematização das informações, o usuário poderá ter um acesso facilitado das informações, e de acordo com o gráfico abaixo, podemos ver um grande interesse nessa área.</p>
+<br>
+
 ![Figura2](https://user-images.githubusercontent.com/1852287/29799229-97e2378c-8c38-11e7-9158-7db4aab3494d.png)
 
 Figura 2. Tabela que mostra a porcentagem de pessoas que se interessam pela aplicação.
-<br><br>
+<br>
 
 </p>
 
@@ -79,16 +80,16 @@ Figura 2. Tabela que mostra a porcentagem de pessoas que se interessam pela apli
 
 ABREVIAÇÃO|DEFINIÇÃO
 :--------:|:-------
-Web App| Página da web que funciona apenas online. Pode ser acessado de qualquer navegador e funciona nas plataformas mobile e computador
-RUP| É um framework iterativo e incremental de desenvolvimento de software. Será o modelo de desenvolvimento usado na primeira parte da disciplina
-GPP| Gestão de Portfólio e Projeto de software. Os alunos de GPP são responsáveis pela gestão do projeto de software baseado nos princípios do PMBOK
-MDS| Métodos de Desenvolvimento de Software. Os alunos de MDS são responsáveis pelo desenvolvimentos do projeto de software
-PMBOK| Guia do PMI (Project Management Institute - em português: Instituto do Gerenciamento de Projetos) no qual há um compilado de princípios de gerenciamento de projetos. Este guia é dividido em três partes principais conceitos: o ciclo de vida do projeto, o processo administrativo do projeto e as áreas de conhecimento
-GNU GPLv3| Licença Pública Geral GNU. Ela quem dita as regras sobre como poderá ser feito a distribuição e o que pode ser feito no software
-ONGS| Organizações não-governamentais
+Web App| Página da web que funciona apenas online. Pode ser acessado de qualquer navegador e se adapta na tela, independente do seu tamanho.
+RUP| É um framework iterativo e incremental de desenvolvimento de software. Será o modelo de desenvolvimento usado na primeira parte da disciplina.
+GPP| Gestão de Portfólio e Projeto de Software. Os alunos de GPP são responsáveis pela gestão baseado nos princípios do PMBOK.
+MDS| Métodos de Desenvolvimento de Software. Os alunos de MDS são responsáveis pelo desenvolvimentos do projeto.
+PMBOK| Guia do PMI (Project Management Institute - em português: Instituto do Gerenciamento de Projetos) no qual há um compilado de princípios de gerenciamento de projetos. Este guia é dividido em três partes principais conceitos: o ciclo de vida do projeto, o processo administrativo do projeto e as áreas de conhecimento.
+GNU GPLv3| Licença Pública Geral GNU. Ela quem dita as regras sobre como poderá ser feito a distribuição e o que pode ser feito no software.
+ONGS| Organizações não-governamentais.
 
 ### 1.3 Visão Geral do Documento
-<p align="justify">&emsp;&emsp;Este documento explica detalhes da aplicação Me Representa, de forma a esclarecer suas características. Exibe, ainda, uma visão geral do projeto a fim de elucidar sucintamente todos os requisitos e funcionalidades do sistema. Inclusive, serão abordados os problemas a serem resolvidos pela aplicação e a forma de sua solução. Sendo assim, um documento de apoio para futuras implementações e dúvidas.</p>
+<p align="justify">&emsp;&emsp;Este documento explica detalhes da aplicação meRepresenta, de forma a esclarecer suas características. Exibe uma visão geral do projeto a fim de elucidar sucintamente todos os requisitos e funcionalidades do sistema. Inclusive, serão abordados os problemas a serem resolvidos pela aplicação e a forma de sua solução. Sendo assim, um documento de apoio para futuras implementações e dúvidas.</p>
 
 ### 2. Posicionamento
 ---
@@ -96,12 +97,12 @@ ONGS| Organizações não-governamentais
 
 <table class="tg">
   <tr>
-    <td class="tg-s6z2"><b>O problema de</b></td>
+    <td class="tg-s6z2"><b>O problema da</b></td>
     <td class="tg-031e">Ausência de representatividade e informações acessíveis sobre candidatos do poder legislativo para os eleitores brasileiros e/ou naturalizados.</td>
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Afeta</b></td>
-    <td class="tg-031e">Eleitores brasileiros.</td>
+    <td class="tg-031e">População brasileira.</td>
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Cujo impacto é</b></td>
@@ -109,7 +110,7 @@ ONGS| Organizações não-governamentais
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Uma boa solução seria</b></td>
-    <td class="tg-031e">Um ambiente web na qual os eleitores possam ter acesso às informações sobre candidatos do poder legislativo de forma acessível e imparcial.</td>
+    <td class="tg-031e">Um ambiente web na qual os eleitores possam ter acesso às informações sobre parlamentares de forma acessível e imparcial.</td>
   </tr>
 </table>
 
@@ -118,11 +119,11 @@ ONGS| Organizações não-governamentais
 <table class="tg">
   <tr>
     <td class="tg-s6z2"><b>Para</b></td>
-    <td class="tg-031e">Os eleitores e candidatos do poder legislativo.</td>
+    <td class="tg-031e">Os eleitores e parlamentares.</td>
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Que</b></td>
-    <td class="tg-031e">Queiram consultar dados sobre o posicionamento dos candidatos a fim de encontrar os que mais os representam. No caso do usuário ser o próprio candidato, analisar seu perfil.</td>
+    <td class="tg-031e">Queiram consultar dados sobre o posicionamento dos parlamentares a fim de encontrar os que mais os representam. No caso do usuário ser o próprio candidato, analisar seu perfil.</td>
   </tr>
   <tr>
     <td class="tg-s6z2"><b>O MeRepresenta</b></td>
@@ -130,7 +131,7 @@ ONGS| Organizações não-governamentais
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Que</b></td>
-    <td class="tg-031e">Permite aos eleitores realizarem consultas e traçarem o perfil dos candidatos que mais se adequem aos pensamentos e ideologias do usuário.</td>
+    <td class="tg-031e">Permite aos eleitores realizarem consultas, tanto de proposições como de parlamentares, e acessar um ranking de afinidade seu com os parlamentares.</td>
   </tr>
   <tr>
     <td class="tg-s6z2"><b>Diferente dos</b></td>
@@ -168,7 +169,7 @@ Pedro Daniel|Membro do grupo de desenvolvimento|Desenvolver e manter o projeto d
 ### 3.2 Resumo dos Usuários
 Nome|Descrição/Responsabilidades
 :--:|:-------------------------
-Eleitor Brasileiro|Usuário principal capaz de ver informações dos políticos e interagir com o aplicativo de forma a traçar um perfil de candidato que o represente.
+Eleitor Brasileiro|Usuário principal capaz de ver informações dos parlamentares e interagir com o aplicativo de forma a criar um ranking de palamentares que o represente.
 Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas pelos eleitores para que possam encontrar e interagir com dados dessas votações.
 
 
@@ -177,12 +178,11 @@ Administrador do aplicativo|Selecionar as votações nominais a serem utilizadas
 
 ### 3.4 Principais Necessidades dos Usuários ou dos Envolvidos
 
-
 <table class="tg">
   <tr>
     <td class="tg-s6z2"><b>Necessidade</b></td>
     <td class="tg-031e">Acompanhamento dos representantes escolhidos</td>
-    <td class="tg-031e">Ter informações sobre o comportamento de seus candidatos durante seus mandatos</td>
+    <td class="tg-031e">Auxílio na decisão de voto dos eleitores brasileiros</td>
     <td class="tg-031e">Imparcialidade nas informações obtidas</td>
     <td class="tg-031e">Facilidade na obtenção das informações reunidas</td>
 
@@ -251,7 +251,7 @@ Figura 5. Print da tela principal do app Candidaturas.
 ---
 ### 4.1 Perspectiva do Produto
 
-<p align="justify">&emsp;&emsp;A aplicação Web irá oferecer uma plataforma para acompanhamento das principais votações que ocorreram na Câmara dos deputados e no Senado Federal. De forma que o usuário possa ter uma visão imparcial desses resultados e consiga identificar os candidatos que melhor se adequem a sua ideologia política. O software é dependente de um Big Data que contém as informações sobre os votos. Essa informação será retirada a partir de dados abertos do Senado Federal e da Câmara dos Deputados e será filtrada para que possa ser utilizada na aplicação.  O ambiente necessário para o funcionamento do sistema é um navegador web e conexão com a internet.</p>
+<p align="justify">&emsp;&emsp;A aplicação Web irá oferecer uma plataforma para acompanhamento das principais votações que ocorreram na Câmara dos Deputados e no Senado Federal. De forma que o usuário possa ter uma visão imparcial desses resultados e consiga identificar os candidatos que melhor se adequem a sua ideologia política. O software é dependente de um Big Data que contém as informações sobre os votos. Essa informação será retirada a partir de dados abertos do Senado Federal e da Câmara dos Deputados e será filtrada para que possa ser utilizada na aplicação.  O ambiente necessário para o funcionamento do sistema é um navegador web e conexão com a internet.</p>
 
 ### 4.2 Licenciamento
 
@@ -260,7 +260,7 @@ Figura 5. Print da tela principal do app Candidaturas.
 <p align="justify">&emsp;&emsp;&emsp;2. A liberdade de mudar o software para abordar suas necessidades;
 <p align="justify">&emsp;&emsp;&emsp;3. A liberdade de poder compartilhar o software com qualquer pessoa;
 <p align="justify">&emsp;&emsp;&emsp;4. A liberdade de compartilhar as suas mudanças.
-<p align="justify">&emsp;&emsp;A escolha foi feita, principalmente, por se tratar de um projeto de software livre e de código aberto. E ainda, por ter a necessidade de que as distribuições feitas a partir desse projeto sejam obrigatoriamente de código aberto.
+<p align="justify">&emsp;&emsp;A escolha foi feita, principalmente, por se tratar de um projeto de software livre e de código aberto. E ainda, por ter a necessidade de que as distribuições feitas a partir desse projeto sejam obrigatoriamente de código aberto.</p>
 
 ### 5. Requisitos
 ---
@@ -273,9 +273,9 @@ Figura 5. Print da tela principal do app Candidaturas.
 
 <p align="justify">&emsp;&emsp;O questionário deverá ser construído com base em dois especialistas da área, com o intuito de que o sistema seja totalmente imparcial.</p>
 
-#### 5.3. Acompanhamento dos representantes escolhidos
+#### 5.3. Auxílio na decisão de voto dos eleitores brasileiros
 
-<p align="justify">&emsp;&emsp;O sistema deverá manter dados sobre os políticos e suas posições nas votações do legislativo, para que o acesso a essas informações seja acessível.</p>
+<p align="justify">&emsp;&emsp;O sistema deverá manter dados sobre os políticos e suas posições nas votações das proposições, para que possa ser gerado um ranking de parlamentares para cada usuário.</p>
 
 #### 5.4. Auxílio na decisão de voto dos eleitores brasileiros
 
@@ -318,24 +318,17 @@ Figura 5. Print da tela principal do app Candidaturas.
 ---
 |Requisitos|Prioridade|
 |:---------|:--------:|
-|O sistema deve ser capaz de manter dados dos deputados|Alto|
-|O sistema deve ser capaz de manter dados dos partidos|Alto|
-|O sistema deve ser capaz de manter dados das proposições da câmara dos deputados|Alto|
+|O sistema deve ser capaz de manter dados dos parlamentares|Alto|
+|O sistema deve ser capaz de manter dados das proposições do Congresso Nacional|Alto|
 |O sistema deve disponibilizar link para mais informações sobre as proposições|Baixo|
 |O sistema deve ser capaz de manter dados sobre as votações das proposições|Alto|
 |O sistema deve ser capaz de manter dados sobre o eleitor|Alto|
-|O sistema deve ser capaz de traçar perfis ideológicos para deputados com base nas votações|Alto|
-|O sistema deve ser capaz de traçar perfis ideológicos para partidos com base nas votações|Baixo|
-|O sistema deve ser capaz de traçar perfis ideológicos para usuários do sistema, por meio de um questionário|Alto|
-|O sistema deve ser capaz de relacionar perfis ideológicos entre usuários e deputados|Alto|
-|O sistema deve ser capaz de relacionar perfis ideológicos entre usuários e partidos|Baixo|
-|O sistema deve ser capaz de criar um sistema de ranking de deputados, com base na relação dos perfis ideológicos entre o usuário e o deputado|Alto|
-|O sistema deve ser capaz de criar um sistema de ranking de partidos, com base na relação dos perfis ideológicos entre o usuário e o partido|Baixo|
-|O sistema deve ser capaz de realizar busca por deputado|Médio|
-|O sistema deve ser capaz de realizar busca por partido|Médio|
+|O sistema deve ser capaz de realizar questionários para usuários e armazenar as respostas com objetivo de comparações futuras|Alto|
+|O sistema deve ser capaz de comparar as respostas dos usuários, obtidas por meio dos questionários, com as respostas dos parlamentares, obtidas por meio das votações das proposições.|Alto|
+|O sistema deve ser capaz de criar um sistema de ranking de deputados, com base na porcentagem de concordância entre os usuários e os parlamentares. |Alto|
+|O sistema deve ser capaz de realizar busca por parlamentar|Médio|
 |O questionário do sistema deve ser construído com base em especialistas da área|Alto|
 |A disposição das informações obtidas no sistema deve ser imparcial|Alto|
-|Os perfis ideológicos criados pelo sistema devem ser construídos com base em especialistas da área|Alto|
 |O sistema deve ter integração com o facebook para registro e login de usuários|Baixo|
 |O sistema deve ter integração com o google para registro e login de usuários|Baixo|
 |O sistema deve ser capaz de compartilhar resultado em redes sociais|Baixo|
@@ -361,6 +354,3 @@ Figura 5. Print da tela principal do app Candidaturas.
 
 >**Artigo Engenharia de Software 3 - Requisitos Não Funcionais**; Disponível em:
 <http://www.devmedia.com.br/artigo-engenharia-de-software-3-requisitos-nao-funcionais/9525>;Acesso em 28 de agosto de 2017.
-
-
-

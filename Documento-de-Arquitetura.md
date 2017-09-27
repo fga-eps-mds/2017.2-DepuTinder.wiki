@@ -1,15 +1,14 @@
-# Documento de arquitetura
+#meRepresenta
 
-#MeRepresenta
-
-### Histórico de versão
+#### Histórico de versão
 
 |Data|Versão|Descrição|Autor|
-|----|------|---------|-----|
+|:---:|:---:|:-------:|:---:|
 |26/08/2017|1.1|Seções 1.1, 1.5, 2, 2.1 e 2.2 feitas|Amanda Muniz, Gustavo Inácio, Luciana Ribeiro e Vítor Cardoso|
 |28/08/2017|1.2| Seções 1.1, 1.2, 1.3, 2, 2.1, 2.2 e 4.1 feitas ou alteradas|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio, Pedro Daniel, Vítor Cardoso|
 |29/08/2017|1.3|Revisão e ajustes|Amanda Muniz, Calebe Rios, Gustavo Inácio, Vítor Cardoso|
 |08/09/2017|1.4| Seções 4, 5, 6 e 7 feitas|Amanda Muniz, Byron Kamal, Calebe Rios, Gustavo Inácio e Luciana Ribeiro|
+|27/09/2017|2.2|Revisão geral|Calebe Rios|
 
 ## Sumário
 
@@ -38,17 +37,17 @@
 ---
 ### 1.1 Finalidade
 
-<p align="justify">&emsp;&emsp;Nesse documento será apresentada a visão sobre a arquitetura da aplicação web “Me Representa”, utilizando diferentes aspectos arquiteturais para ilustrar as características do software. O documento deve esclarecer, explicar e formalizar como será modelada a arquitetura do sistema, tendo como base os requisitos do sistema.</p>
+<p align="justify">&emsp;&emsp;Neste documento será apresentada a visão sobre a arquitetura da aplicação web meRepresenta, utilizando diferentes aspectos arquiteturais para ilustrar as características do software. O documento deve esclarecer, explicar e formalizar como será modelada a arquitetura do sistema, tendo como base os requisitos do sistema.</p>
 
 ### 1.2 Escopo
 <p align="justify">&emsp;&emsp;O objetivo deste documento é guiar os desenvolvedores na construção do projeto, para que todos os aspectos do desenvolvimento estejam bem definidos e que todos os envolvidos tenham onde recorrer em caso de dúvidas.</p>
 
 ### 1.3 Visão Geral
-<p align="justify">&emsp;&emsp;Este documento contém os detalhes sobre as características arquiteturais escolhidas pela equipe de desenvolvimento para a solução em software do projeto “Me Representa” . Nele está contido os seguintes pontos, respectivamente: Representação da Arquitetura, Metas e Restrições de Arquitetura, Visão de Casos de Uso, visão lógica,Visão de Lógica, Visão de Processos, Visão de Implantação, Visão de Implementação, Visão de Dados, tamanho e Desempenho, Qualidade e Referências bibliográficas.</p>
+<p align="justify">&emsp;&emsp;Este documento contém os detalhes sobre as características arquiteturais escolhidas pela equipe de desenvolvimento para a solução em software do projeto meRepresenta . Nele está contido os seguintes pontos, respectivamente: Representação da Arquitetura, Metas e Restrições de Arquitetura, Visão de Casos de Uso, Visão Lógica, Visão de Lógica, Visão de Processos, Visão de Implantação, Visão de Implementação, Visão de Dados, Tamanho e Desempenho, Qualidade e Referências bibliográficas.</p>
 
 ### 2. Representação da Arquitetura
 
-<p align="justify">&emsp;&emsp;O padrão de arquitetura será uma adaptação do Model-View-Controller, que separa as formas de interação entre software e usuário. Essa adaptação será o padrão <i>Model-Controller-Controller-View</i>. Para que isso ocorra existirá uma uma integração entre as tecnologias Django Rest framework versão 3 com uma combinação entre o React 15.4.0 e o Redux 3.7.2.</p>
+<p align="justify">&emsp;&emsp;O padrão de arquitetura será uma adaptação do Model-View-Controller, que separa as formas de interação entre software e usuário. Essa adaptação será o padrão <i>Model-Controller-Controller-View</i>. Para que isso ocorra existirá uma integração entre duas tecnologias, o Django Rest framework versão 3 e o React 15.4.0 com o Redux 3.7.2.</p>
 
 ### 2.1 Django Rest framework (versão 3)
 
@@ -64,7 +63,7 @@ Figura 1. Modelo do Django Rest Framework.
 <img src=https://camo.githubusercontent.com/9de527b9432cc9244dc600875b46b43311918b59/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f6d656469612d702e736c69642e65732f75706c6f6164732f3336343831322f696d616765732f323438343739302f415243482d5265647578322d657874656e6465642d7265616c2d6465636c657261746976652e676966 width="300"><br>
 Figura 2. Representação do funcionamentos do React+Redux.
 
-<p align="justify">&emsp;&emsp;Na camada <i>View</i>, ao ocorrer algum evento em algum componente React, é enviada uma <i>Action</i> para a <i>Store</i> que passará dois argumentos para a <i>Reducer</i>, o estado atual do componente e a ação realizada. A <i>Reducer</i> irá computar o próximo estado do componente. Desse modo é possível obter componentes conexos e independentes, gerando maior confiabilidade no sistema.</p>
+<p align="justify">&emsp;&emsp;Na camada <i>View</i>, ao ocorrer algum evento em algum componente React, é enviada uma <i>Action</i> para a <i>Store</i> que passará dois argumentos para a <i>Reducer</i>, o estado atual do componente e a ação realizada. A <i>Reducer</i> irá computar o próximo estado do componente. Desse modo é possível obter componentes conexos e independentes, gerando maior confiabilidade e manutenibilidade no sistema.</p>
 
 
 ![react-redux](https://user-images.githubusercontent.com/1852287/29901616-5f96eda8-8dcf-11e7-9fda-dd0fc0d814e4.png)
@@ -73,8 +72,8 @@ Figura 3. Modelo do React+Redux.
 
 ### 3. Metas e Restrições de Arquitetura
 ---
-<p align="justify">&emsp;&emsp;O sistema Me Representa será desenvolvido para ser funcional apenas quando o usuário estiver online para acessar o banco de dados da disciplina. Por rodar diretamente de um navegador, ela não está restrita a um sistema operacional ou plataforma.</p>
-<p align="justify">&emsp;&emsp;Será feita uma API com Django Rest Framework que tratará as informações presentes no banco de dados. Esses dados serão acessados pela Reducer, que é responsável por criar as rotas entre a Action e Store. O front-end será feito utilizando o React. O padrão que será utilizado Model-Controller-Controller-View, Dessa maneira, tudo que for desenvolvido pode ser refatorado com facilidade, caso seja necessário.</p>
+<p align="justify">&emsp;&emsp;O sistema Me Representa será desenvolvido para ser funcional apenas quando o usuário estiver online para acessar o banco de dados. Por rodar diretamente de um navegador, ela não está restrita a um sistema operacional ou plataforma.</p>
+<p align="justify">&emsp;&emsp;Será feita uma API com Django Rest Framework que tratará as informações presentes no banco de dados. Esses dados serão acessados pela Reducer, que é responsável por criar as rotas entre a Action e Store. O front-end será feito utilizando o React. O padrão que será utilizado Model-Controller-Controller-View, dessa maneira, tudo que for desenvolvido pode ser refatorado com facilidade, caso seja necessário.</p>
 <p align="justify">&emsp;&emsp;Será utilizado o ambiente Ubuntu 16.04, com Django Rest framework versão 3 e uma combinação entre o React 15.4.0 e o Redux 3.7.2.</p>
 <p align="justify">&emsp;&emsp;As equipes serão dividida, em primeiro momento, entre equipe de desenvolvimento e de gestão, obedecendo a metodologia RUP. No segundo momento, não haverá divisão de função, seguindo alguns princípios da metodologia ágil.</p>
 
@@ -153,7 +152,8 @@ O usuário poderá compartilhar seu ranking pessoal em redes sociais como Facebo
 
 ### 5.1.1 Diagrama de Classes
 
-![copy of diagrama de classe antigo](https://user-images.githubusercontent.com/22080321/30236839-d6107e00-94f9-11e7-86df-86b5d6a6db57.png)
+![diagrama de classe](https://user-images.githubusercontent.com/1852287/30897372-4768c8ec-a32c-11e7-9fa9-f6dfd2cbd87b.png)
+
 Figura 5. Diagrama de Classe.
 
 ### 5.1.2 Diagrama de Pacote
@@ -171,14 +171,13 @@ Figura 7. ME-R Conceitual
 
 ### 5.1.3.2 Lógico
 
-![logico](https://user-images.githubusercontent.com/22080321/30236848-491f0100-94fa-11e7-9316-89d6ee38825c.jpg)
+![logico](https://user-images.githubusercontent.com/1852287/30897509-041beafa-a32d-11e7-9437-3e0b8812b159.jpg)
 Figura 8. ME-R Lógico
 
 ### 6. Visão Lógica
 ---
-<p align="justify">&emsp;&emsp;A visão lógica da aplicação é composta por quatro pacotes principais: API, Controller, Redux e React.</p>
-<p align="justify">&emsp;&emsp;A API é responsável por fazer as requisições, a comunicação e os pedidos de acesso ao banco de dados, de forma geral ela é responsável por automatizar as modificações e acessos necessários aos dados.</p>
-<p align="justify">&emsp;&emsp;Controller faz o controle da entrada de dados e dependendo do tipo de entrada são gerados comandos para a View ou para a Model.</p>
+<p align="justify">&emsp;&emsp;A visão lógica da aplicação é composta por três pacotes principais: API, Redux e React.</p>
+<p align="justify">&emsp;&emsp;A API é responsável por fazer as requisições, a comunicação e os pedidos de acesso ao banco de dados, de forma geral ela é responsável por automatizar as modificações e acessos necessários aos dados. Possui também uma controller, que envia os dados para uma rota.</p>
 <p align="justify">&emsp;&emsp;O Redux é quem faz as requisições para a API, através das actions, e filtra os dados que vem dela, com as Reducers. Ele também deixa os dados disponíveis para o React através de sua Store.</p>
 <p align="justify">&emsp;&emsp;O React é uma biblioteca do JavaScript que utiliza dados, os quais podem ser atualizados sem a necessidade de atualizar a página. No software, ele é responsável por criar interfaces para usuários, isto é, é a parte responsável por interagir com o usuário. Estas interfaces são responsivas, isso quer dizer, elas se adequam ao dispositivo usado, seja mobile e/ou desktop.</p>
 
@@ -196,5 +195,3 @@ Figura 8. ME-R Lógico
 <https://nodejs.org/en/about/>; Acesso em 28 de agosto de 2017.
 
 >Data Flow; Disponível em: <http://redux.js.org/docs/basics/DataFlow.html>; Acesso em 28 de agosto de 2017.
-
-
