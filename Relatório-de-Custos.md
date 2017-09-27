@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 
 ## 2. Gráfico Planejado x Real x Agregado
 
-![evm](https://imgur.com/a/hvYtM)
+![evm](https://i.imgur.com/a/hvYtM)
 
 ## 3. Iteração 0 (15/08 - 28/08)
 
