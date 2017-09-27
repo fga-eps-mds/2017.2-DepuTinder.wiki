@@ -25,7 +25,7 @@
 - [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Projeto)
 - [Plano de Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-partes-interessadas)
 - [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Escopo)
-  - [Versões da EAP]()
+  - [Versões da EAP](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Vers%C3%B5es-da-EAP)
 - [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Tempo)
 - [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Custos)
 - [Plano de Gerenciamento RH](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Processo-de-recursos-humanos)
