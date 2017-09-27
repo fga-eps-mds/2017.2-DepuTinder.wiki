@@ -19,12 +19,12 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 
 # Cronograma de treinamentos
 
-Data|Carga Horaria|Descrição|Responsável
+Data|Horario|Descrição|Responsável
 :---:|:------:|:-----:|:------:
-02/09|2 horas|Treinamento de React(Básico)|Tulio Coelho
-06/09|3 horas|Treinamento React + Redux|Tulio Coelho
-13/09|2 horas|Treinamento react+redux (Avançado)|Gustavo Braz
-14/09|3 horas|Treinamento react+redux (Testes)|Julliana Almeida
+02/09|16 - 18|Treinamento de React(Básico)|Tulio Coelho
+06/09|16 - 18|Treinamento React + Redux|Tulio Coelho
+13/09|16 - 18|Treinamento react+redux (Avançado)|Tulio Coelho
+14/09|16 - 18|Treinamento react+redux (Testes)|Tulio Coelho
 
 # Execução dos treinamentos
 
@@ -32,23 +32,23 @@ Data|Carga Horaria|Descrição|Responsável
 
 - Overview de react
 
-- MVVC
-
-- Configuração de ambiente
-
-- React e Redux com requisiçoes a API
-
-- Props, State, Function, Arrow Function
+- Props, State, Component, Arrow Functions e JSX;
 
 **React + Redux**
 
 - Overview Redux
 
-- Action
+- Controller/View
+
+- Axios
+
+- Actions
 
 - Reducers
 
 - Store
+
+- Containers
 
 **React+Redux (Avançado)**
 
@@ -56,11 +56,14 @@ Data|Carga Horaria|Descrição|Responsável
 
 **React+Redux (Testes)**
 
-- Como fazer testes unitários
+- Mocha
 
-- Como criar testes automatizados de interface
+- Chai 
 
-- Exercícios práticos
+- Nyc 
+
+- Execução de testes
+
 
 # Recursos para os treinamentos
 
