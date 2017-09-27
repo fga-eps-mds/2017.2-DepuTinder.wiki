@@ -2,14 +2,12 @@
 
 **Ator principal:** Sistema.
 
-**Pré-requisitos:** É necessário que o sistema disponha dos dados referentes aos perfis dos candidatos e usuários.
+**Pré-requisitos:** É necessário que o sistema disponha do resultado das comparações das respostas do usuário e dos parlamentares.
 
 **Fluxo principal:** 
-1. O sistema acessa dados dos perfis do usuário e dos candidatos.
-2. O sistema relaciona os perfis.
-3. O sistema cria uma lista com candidatos com perfil semelhante ao do usuário.
-4. O sistema divide essa lista em grupos de acordo com o nível da porcentagem de compatibilidade entre usuário e candidatos.
-5. O sistema exibe esses grupos em forma de ranking.
+1. O sistema acessa o resultado das comparações das respostas.
+2. O sistema cria uma lista com os grupos de parlamentares compatíveis com o com perfil do usuário.
+5. O sistema exibe essa lista em forma de ranking.
 6. O caso de uso é encerrado.
 
 **Fluxo Alternativo:** Este caso de uso não possui fluxo alternativo.
