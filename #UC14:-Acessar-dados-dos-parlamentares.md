@@ -1,4 +1,4 @@
-**Descrição:** Os atores poderão acessar os dados principais dos candidatos.
+**Descrição:** Os atores poderão acessar os dados principais dos parlamentares.
 
 **Ator principal:** Sistema e usuário.
 
@@ -21,4 +21,4 @@
 2. O sistema preenche esses dados com valores padrão que não pertencem ao conjunto de valores reais.
 3. O caso de uso é encerrado. 
 
-**Pós-condição:** A base de dados do sistema possui os dados dos candidatos.
+**Pós-condição:** A base de dados do sistema possui os dados dos parlamentares.
