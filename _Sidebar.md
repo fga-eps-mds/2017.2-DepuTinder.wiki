@@ -30,7 +30,7 @@
 - [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Custos)
   - [Relatório de Custos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Relat%C3%B3rio-de-Custos)
 - [Plano de Gerenciamento RH](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Processo-de-recursos-humanos)
-  - [Plano de Treinamentos]()
+  - [Plano de Treinamentos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-treinamento)
 - [Plano de Gerenciamento de Risco](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Riscos)
 - [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-gerenciamento-de-aquisi%C3%A7%C3%B5es)
 - [Plano de Gerenciamento de Qualidade](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Qualidade)
