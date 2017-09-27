@@ -91,14 +91,16 @@ Data|Entrega
 
 #### 7.1 Custos com Recursos Humanos
 
-<p align="justify">&emsp;&emsp;O cálculo hora/aluno foi feito com base no Relatório de Gestão do ano de 2016 da UnB, onde é indicado o custo anual de R$ 11.020,00 para cada aluno. Levando em conta que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos para ser concluído, chegamos ao total de 720 horas anuais.<br><br>
+<p align="justify">&emsp;&emsp;O cálculo hora/aluno foi feito com base no Relatório de Gestão do ano de 2016 da UnB, onde é indicado o custo anual de R$ 26.040,00 para cada aluno do curso de engenharia de software. Levando em conta que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos para ser concluído, chegamos ao total de 720 horas anuais.<br><br>
 Custo médio por aluno/hora:<br>
-((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) ** ((R$ 11.020,00) ÷ ((240 ÷ 5 ) × 15)) = aproximadamente R$ 15 /h<br><br>
-Este valor serviu para estimarmos o custo da mão de obra, o cálculo foi feito utilizando a seguinte fórmula: 10hrs/semana × R$ 15/hr × 13 pessoas da equipe. Assim teremos que o custo por semana com mão de obra é de R$ 1.950,00.</p>
+((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) <br> ((R$ 26.040,00) ÷ ((240 ÷ 5 ) × 15)) = aproximadamente R$ 36,17 /h<br><br>
+Este valor serviu para estimarmos o custo da mão de obra do desenvolvefores, o cálculo foi feito utilizando a seguinte fórmula: 10hrs/semana × R$ 36,17/hr × 12 pessoas da equipe. Assim teremos que o custo por semana com mão de obra é de R$ 4.340,40.<br>
+Como o desenvolvimento dura o período letivo do segundo semestre de 2017, então será ao longo de 16 semanas. Assim temos um total de R$ 69.446,40 gasto com recursos humanos.<br>
+Adicionando também o custo de dois coaches que trabalham duas horas por semana (R$ 2.314,88) o total gasto com recursos humanos será de 71.761,28 reais. </p>
 
 #### 7.2 Custos com equipamentos e Serviços
 
-<p align="justify">&emsp;&emsp;Somando os valores das aquisições cada integrante, transporte e locação de espaço, temos um custo total de R$ 59.747, 65. O cálculo mais detalhado pode ser encontrado no Plano de Gerenciamento de Custos.</p>
+<p align="justify">&emsp;&emsp;Somando os valores das aquisições de uma máquina para cada integrante, internet e hospedagem anual do sistema, temos um custo total de R$ 25.928,60. O cálculo mais detalhado pode ser encontrado na planilha de orçamento.</p>
 
 #### 7.3 Estimativa
 
