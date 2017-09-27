@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 <p align="justify">&emsp;&emsp;O objetivo desse documento é apresentar os resultados obtidos na execução do plano de gerenciamento de custo em cada iteração do projeto. Onde é mostrado o quanto foi gasto em cada etapa e os índices de desempenho colhidos.<br><br>
 Os Dados completos sobre custos podem ser acessados no link abaixo:<br>
 
-[Planilha de Custos](https://docs.google.com/spreadsheets/d/1tncCQk4D1dZZDqzzAb0ITkqTNz48WsEu7gsRz5B_Zxs/)
+[Planilha de Custos](https://docs.google.com/spreadsheets/d/1tncCQk4D1dZZDqzzAb0ITkqTNz48WsEu7gsRz5B_Zxs/edit#gid=2048742773)
 
 ## 2. Gráfico Planejado x Real x Agregado
 
