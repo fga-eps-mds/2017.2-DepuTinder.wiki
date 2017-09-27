@@ -19,12 +19,12 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 
 # Cronograma de treinamentos
 
-Data|Horario|Descrição|Responsável
+Data|Carga Horaria|Descrição|Responsável
 :---:|:------:|:-----:|:------:
-02/09|16 - 18|Treinamento de React(Básico)|Tulio Coelho
-06/09|16 - 18|Treinamento React + Redux|Tulio Coelho
-13/09|16 - 18|Treinamento react+redux (Avançado)|Gustavo Braz
-14/09|16 - 18|Treinamento react+redux (Testes)|Julliana Almeida
+02/09|2 horas|Treinamento de React(Básico)|Tulio Coelho
+06/09|3 horas|Treinamento React + Redux|Tulio Coelho
+13/09|2 horas|Treinamento react+redux (Avançado)|Gustavo Braz
+14/09|3 horas|Treinamento react+redux (Testes)|Julliana Almeida
 
 # Execução dos treinamentos
 
