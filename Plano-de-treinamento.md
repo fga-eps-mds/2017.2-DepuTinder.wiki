@@ -26,6 +26,42 @@ Data|Horario|Descrição|Responsável
 13/09|16 - 18|Treinamento react+redux (Avançado)|Gustavo Braz
 14/09|16 - 18|Treinamento react+redux (Testes)|Julliana Almeida
 
+# Execução dos treinamentos
+
+**React (Básico)**
+
+- Overview de react
+
+- MVVC
+
+- Configuração de ambiente
+
+- React e Redux com requisiçoes a API
+
+- Props, State, Function, Arrow Function
+
+**React + Redux**
+
+- Overview Redux
+
+- Action
+
+- Reducers
+
+- Store
+
+**React+Redux (Avançado)**
+
+- Exercícios práticos
+
+**React+Redux (Testes)**
+
+- Como fazer testes unitários
+
+- Como criar testes automatizados de interface
+
+- Exercícios práticos
+
 # Recursos para os treinamentos
 
 Estes eventos são realizados em local pré-definido anteriormente, devidamente reservados, com o intuito de facilitar a presença de todos da equipe.
