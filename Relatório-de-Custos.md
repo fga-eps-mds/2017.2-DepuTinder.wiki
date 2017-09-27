@@ -12,7 +12,7 @@ Data|Versão|Descrição|Autor
 
 ## 2. Gráfico Planejado x Real x Agregado
 
-![evm]()
+![evm](https://imgur.com/a/hvYtM)
 
 ## 3. Iteração 0 (15/08 - 28/08)
 
@@ -69,6 +69,10 @@ Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice
 Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice de desempenho de custos
 :---:|:------:|:-----:|:------:
 R$ 0,00|-R$ 325,53|1,00|0,89
+
+## 7. Iteração 4 ()
+
+<p align="justify">&emsp;&emsp;Na iteração 4 
 
 ## 7. Gráfico Variação de Custo x Variação de Prazo
 
