@@ -101,7 +101,7 @@ Adicionando também o custo de dois coaches que trabalham duas horas por semana 
 
 #### 7.2 Custos com equipamentos e Serviços
 
-<p align="justify">&emsp;&emsp;Somando os valores das aquisições de uma máquina para cada integrante, internet e hospedagem anual do sistema, temos um custo total de R$ 25.928,60. O cálculo mais detalhado pode ser encontrado na [Planilha de orçamento](https://docs.google.com/spreadsheets/d/1fKbC-WMVZ82VaMO6R1JnjA7-b96gGQGwZ7k8WXKBG4w/).</p>
+<p align="justify">&emsp;&emsp;Somando os valores das aquisições de uma máquina para cada integrante, internet e hospedagem anual do sistema, temos um custo total de R$ 25.928,60. O cálculo mais detalhado pode ser encontrado na [Planilha de orçamento](https://docs.google.com/spreadsheets/d/1fKbC-WMVZ82VaMO6R1JnjA7-b96gGQGwZ7k8WXKBG4w/) .</p>
 
 #### 7.3 Estimativa
 
