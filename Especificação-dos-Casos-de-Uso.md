@@ -20,7 +20,7 @@ Data|Versão|Descrição|Autores
 [#UC05 : Elaborar questionário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC05-:-Elaborar-question%C3%A1rio)  
 [#UC06 : Responder questionário](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC06-:-Responder-question%C3%A1rio)  
 [#UC07 : Alterar resposta da questão](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/%23UC07:-Alterar-resposta-de-question%C3%A1rios)  
-[#UC08 : Lista respostas](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC08-:-Listar-respostas)  
+[#UC08 : Listar respostas](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC08-:-Listar-respostas)  
 [#UC09 : Comparar respostas](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC09-:-Comparar-respostas)  
 [#UC10 : Criar ranking](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC10-:-Criar-ranking)  
 [#UC11 : Acessar ranking](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/%23UC11:-Acessar-ranking)  
