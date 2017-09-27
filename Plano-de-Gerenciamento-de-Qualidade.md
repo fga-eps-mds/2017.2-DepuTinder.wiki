@@ -75,3 +75,6 @@ Planejamos usar o Travis para a realização de testes unitários no projeto Me 
 O Code Climate foi criado por Bryan Helmkamp, bastante conhecido por contribuições em vários projetos open source, incluindo o próprio Rails.
 O Code Climate funciona de maneira muito simples, após o cadastro do projeto público ou privado do Github na plataforma ele vai iniciar a verificá-lo até gerar um nota que vai de zero a quatro.
 Planejamos usar o Code Climate para analisar estaticamente a qualidade do código, onde será visto a complexidade ciclomática e a duplicidade de código. 
+
+### 5. Medição e análise
+Esse documento foi embasado no trabalho realizado pela equipe de medição e análise, que se encontra completo no link: https://github.com/FGA-MED/Me-representa/wiki
