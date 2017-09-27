@@ -9,6 +9,7 @@ Data|Versão|Descrição|Responsável
 22/08|1.2|Adição dos tópicos de 5 e 6|Gustavo
 22/08|1.3|Descrição do problema|Julliana
 22/08|1.4|Revisar tópicos 1 a 4|Julliana
+27/09|1.5|Revisão do orçamento|Gustavo Braz
 
 ### 1.Introdução
 
@@ -94,18 +95,20 @@ Data|Entrega
 <p align="justify">&emsp;&emsp;O cálculo hora/aluno foi feito com base no Relatório de Gestão do ano de 2016 da UnB, onde é indicado o custo anual de R$ 26.040,00 para cada aluno do curso de engenharia de software. Levando em conta que cada crédito corresponde a 15 horas mensais, e que o curso requer 240 créditos para ser concluído, chegamos ao total de 720 horas anuais.<br><br>
 Custo médio por aluno/hora:<br>
 ((custo anual por aluno)))÷((Créditos da Engenharia de Software ÷ 5 anos) × 15 horas por crédito) <br> ((R$ 26.040,00) ÷ ((240 ÷ 5 ) × 15)) = aproximadamente R$ 36,17 /h<br><br>
-Este valor serviu para estimarmos o custo da mão de obra do desenvolvefores, o cálculo foi feito utilizando a seguinte fórmula: 10hrs/semana × R$ 36,17/hr × 12 pessoas da equipe. Assim teremos que o custo por semana com mão de obra é de R$ 4.340,40.<br>
-Como o desenvolvimento dura o período letivo do segundo semestre de 2017, então será ao longo de 16 semanas. Assim temos um total de R$ 69.446,40 gasto com recursos humanos.<br>
+&emsp;&emsp;Este valor serviu para estimarmos o custo da mão de obra do desenvolvefores, o cálculo foi feito utilizando a seguinte fórmula: 10hrs/semana × R$ 36,17/hr × 12 pessoas da equipe. Assim teremos que o custo por semana com mão de obra é de R$ 4.340,40.<br>
+&emsp;&emsp;Como o desenvolvimento dura o período letivo do segundo semestre de 2017, então será ao longo de 16 semanas. Assim temos um total de R$ 69.446,40 gasto com recursos humanos.<br>
 Adicionando também o custo de dois coaches que trabalham duas horas por semana (R$ 2.314,88) o total gasto com recursos humanos será de 71.761,28 reais. </p>
 
 #### 7.2 Custos com equipamentos e Serviços
 
-<p align="justify">&emsp;&emsp;Somando os valores das aquisições de uma máquina para cada integrante, internet e hospedagem anual do sistema, temos um custo total de R$ 25.928,60. O cálculo mais detalhado pode ser encontrado na planilha de orçamento.</p>
+<p align="justify">&emsp;&emsp;Somando os valores das aquisições de uma máquina para cada integrante, internet e hospedagem anual do sistema, temos um custo total de R$ 25.928,60. O cálculo mais detalhado pode ser encontrado na [Planilha de orçamento](https://docs.google.com/spreadsheets/d/1fKbC-WMVZ82VaMO6R1JnjA7-b96gGQGwZ7k8WXKBG4w/).</p>
 
 #### 7.3 Estimativa
 
-<p align="justify">&emsp;&emsp;O custo total estimado consiste no somatório entre os custos de Recursos Humanos e Equipamentos e serviços, o resultado é expresso pela fórmula abaixo:<br><br>
-Recursos Humanos + Equipamentos e Serviços = R$ 31.824,00 + R$ 52.728,00 = R$ 84.552,00</p>
+<p align="justify">&emsp;&emsp;O custo total estimado consiste no somatório entre os custos de Recursos Humanos e Equipamentos e serviços, além da adição de uma taxa de 10%, que é uma faixa de segurança. O resultado é expresso pela fórmula abaixo:<br><br>
+(Recursos Humanos + Equipamentos e Serviços)*1,1 = (R$ 71.761,28 + R$ 25.928,60)*1,1 = R$ 107.458,87</p>
+
+[Planilha de orçamento](https://docs.google.com/spreadsheets/d/1fKbC-WMVZ82VaMO6R1JnjA7-b96gGQGwZ7k8WXKBG4w/)
 
 ### 8. Interessados
 
