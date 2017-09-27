@@ -36,6 +36,15 @@ Nós consideramos os seguintes itens para a construção de nossa EAP, são eles
 
 ## 2. Processo de criação
 
+Como foi dito anteriormente, construímos nossa EAP utilizando o método [Top-Down](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Guia-sobre-EAP-WBS#71-preparando-a-eap). Seguimos passo-a-passo o processo de construção seguindo o Top-Down, para mais informações acesse o link. 
+
+#### Definindo os principais entregáveis
+
+Para definição dos principais entregáveis, listamos todas as principais entregas necessárias para atingir o objetivo do projeto, e separamos esses entregáveis nas duas releases que acontecem durante a disciplina. Além disso, separamos os principais entregáveis pertencentes ao gerenciamento do projeto, pois os pacotes de trabalho referentes ao gerenciamento não pertencem apenas a uma das releases, mas acompanham todo o desenvolvimento do projeto.
+
+
+
+
 
 ## Bibliografia
 
