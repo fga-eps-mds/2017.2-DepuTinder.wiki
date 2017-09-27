@@ -6,6 +6,7 @@ Data|Versão|Descrição|Responsável
 :---:|:------:|:-----:|:------:
 04/09/2017|1.0|Criação da estrutura do documento|Gustavo Braz
 04/09/2017|1.1|Adição do processo| Gustavo Braz
+27/09/2017|1.2|Revisão e correção| Gustavo Braz
 
 ### 1. Introdução
 
@@ -60,7 +61,7 @@ Iniciação|Planejamento|Execução|Monitoramento e Controle|Encerramento
 
 * **Técnica utilizada para estimativa**: Estimativa de três pontos (PERT).<br>
 <p align="justify">&emsp;&emsp;Essa técnica é utilizada quando há incertezas ou riscos na estimativa de duração das atividades do projeto, assim estima-se tempos otimistas(tO), pessimistas(tP) e provável(tPr) para cada atividade gerando uma faixa aproximada para a duração.<br>
-&emsp;&emsp;Para o cálculo dessa faixa será utilizado a <b>Distribuição Triangular</b>: tE = (tO + tP + tPr)/3 <br>
+&emsp;&emsp;Para o cálculo dessa faixa será utilizado a <b>Distribuição Beta</b>: tE = (tO + 4tPr + tP)/6 <br>
 
 #### 2.6 Desenvolver o cronograma
 
