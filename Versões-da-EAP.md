@@ -1,6 +1,8 @@
 # Considerações 
 Como resultado do plano de gerenciamento de escopo, temos como o principal artefato gerado, a estrutura analítica do projeto.
+
 __
+
 ## Versão inicial da EAP, elaborada ainda quando os casos de uso não estavam definidos.
 ![EAPV1](https://i.imgur.com/aYdMmpv.png)
 __
