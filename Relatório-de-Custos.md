@@ -5,6 +5,7 @@ Data|Versão|Descrição|Autor
 27/09/2017|0.1|Criação do documento|Gustavo Braz
 27/09/2017|0.2|Adição das iterações|Gustavo Braz
 27/09/2017|0.3|Adição dos gráficos|Gustavo Braz
+27/09/2017|1.0|Revisão|Gustavo Braz
 
 ## 1. Objetivo
 
