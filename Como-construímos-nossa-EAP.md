@@ -95,6 +95,11 @@ Para definição dos principais entregáveis, listamos todas as principais entre
    - 3.3 Deploy
    
 
+Após a identificação dos principais entregáveis contidos na lista acima, agrupamos alguns entregáveis relacionados em grupos maiores, por exemplo: Os itens 2.1 a 2.4 vão compor um pacote de trabalho correspondente a documentação da primeira entrega, os itens 2.5 a 2.6 vão compor um pacote de trabalho correspondente a viabilidade técnica da primeira entrega. A ideia de agrupar os principais entregáveis em pacotes é facilitar a compreensão do documento. Com essas considerações, nossa EAP ficou estruturada dessa forma: 
+
+
+
+
 ## Bibliografia
 
  [1 - Guia sobre EAP/WBS com base no PMI](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Guia-sobre-EAP-WBS)
