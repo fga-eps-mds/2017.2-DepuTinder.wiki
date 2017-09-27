@@ -75,7 +75,17 @@ R$ 0,00|-R$ 325,53|1,00|0,89
 
 ## 7. Iteração 4 (23/09 - 29/09)
 
-<p align="justify">&emsp;&emsp;Na iteração 4 
+<p align="justify">&emsp;&emsp;A iteração 4 teve 6 dias de duração devido à data da apresentação da primeira release. O planejado foi elaborar o plano de gerenciamento de qualidade, fazer a integração contínua e cobertura de testes. Para a equipe de desenvolvimento foi planejado fazer o caso de uso #09(Comparar Respostas) e o #10(Criar Ranking). Além disso foi planejado a refatoração de documentos tanto de MDS quanto de GPP.
+
+* Horas Planejadas: 70 horas
+* Horas Gastas: 69 horas
+* Valor Planejado: R$ 2.531,90
+* Custo Real: R$ 2.495,73
+* Valor Agregado: R$ 2.170,20
+
+Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice de desempenho de custos
+:---:|:------:|:-----:|:------:
+-R$ 361,70|-R$ 325,53|0,86|0,87
 
 ## 7. Gráfico Variação de Custo x Variação de Prazo
 
