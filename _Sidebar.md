@@ -22,12 +22,12 @@
 
 ### Artefatos de Gestão
 - [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Termo-de-abertura)
-- [Plano de Gerenciamento de projeto](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Projeto)
-- [Plano partes interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-partes-interessadas)
+- [Plano de Gerenciamento de Projeto](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Projeto)
+- [Plano de Partes Interessadas](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-partes-interessadas)
 - [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Escopo)
 - [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Tempo)
 - [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Custos)
-- [Plano de gerenciamento RH](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Processo-de-recursos-humanos)
+- [Plano de Gerenciamento RH](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Processo-de-recursos-humanos)
   - [Plano de Treinamentos]()
 - [Plano de Gerenciamento de Risco](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Riscos)
 - [Plano de Gerenciamento de Aquisições](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-gerenciamento-de-aquisi%C3%A7%C3%B5es)
