@@ -12,10 +12,7 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 
 |Nome|GitHub|
 |----|------|
-|Julliana do Couto Almeida|[@Jullianaa](https://github.com/Jullianaa)|
 |Tulio Alves Coelho|[@tulioc](https://github.com/tulioc)|
-|Ricardo Lima Canela|[@ricardocanela](https://github.com/ricardocanela)|
-|Gustavo Vieira Braz Gonçalves|[@gustavo2795](https://github.com/gustavo2795)|
 
 # Cronograma de treinamentos
 
