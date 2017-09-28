@@ -18,10 +18,10 @@ Os responsáveis por ministrar os treinamentos serão os membros da disciplina d
 
 Data|Horario|Descrição|Responsável
 :---:|:------:|:-----:|:------:
-02/09|16 - 18|Treinamento de React(Básico)|Tulio Coelho
-06/09|16 - 18|Treinamento React + Redux|Tulio Coelho
-13/09|16 - 18|Treinamento react+redux (Avançado)|Tulio Coelho
-14/09|16 - 18|Treinamento react+redux (Testes)|Tulio Coelho
+02/09|18 - 22|Treinamento de React(Básico)|Tulio Coelho
+06/09|18 - 22|Treinamento React + Redux|Tulio Coelho
+13/09|18 - 22|Treinamento react+redux (Avançado)|Tulio Coelho
+14/09|18 - 22|Treinamento react+redux (Testes)|Tulio Coelho
 
 # Execução dos treinamentos
 
