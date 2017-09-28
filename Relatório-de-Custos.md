@@ -95,3 +95,8 @@ Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice
 ## 8. Gráfico Índice de desempenho de Custo x Índice de desempenho de Prazo
 
 ![IDCxIDP](https://i.imgur.com/P9Yox8x.jpg)
+
+### Considerações:
+
+<p align="justify">&emsp;&emsp;Como podemos observar no gráfico, nossa equipe ficou atrasada boa parte da primeira etapa do projeto, conseguindo ficar no prazo apenas no final da iteração 3, onde o índice de desempenho de prazo chegou à 1.<br>
+Em relação aos custos é notável que houve uma grande variação ao decorrer dessas 5 iterações.
