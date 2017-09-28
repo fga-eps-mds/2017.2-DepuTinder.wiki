@@ -27,6 +27,7 @@
 - [Plano de Gerenciamento de Escopo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Escopo)
   - [Versões da EAP](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Vers%C3%B5es-da-EAP)
 - [Plano de Gerenciamento de Tempo](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Plano-de-Gerenciamento-de-Tempo)
+  - [Link para Cronograma](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B32BGDFYg58XV1AwNktYeEtYM0E)
 - [Plano de Gerenciamento de Custos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Custos)
   - [Relatório de Custos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Relat%C3%B3rio-de-Custos)
 - [Plano de Gerenciamento RH](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Processo-de-recursos-humanos)
