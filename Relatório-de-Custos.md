@@ -16,7 +16,7 @@ Os Dados completos sobre custos podem ser acessados no link abaixo:<br>
 
 ## 2. Gráfico Planejado x Real x Agregado
 
-![EVM](https://i.imgur.com/SpE6SzC.jpg)
+![EVM](https://i.imgur.com/7dJXibr.png)
 
 ## 3. Iteração 0 (15/08 - 28/08)
 
@@ -90,11 +90,11 @@ Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice
 
 ## 7. Gráfico Variação de Custo x Variação de Prazo
 
-![VCxVP](https://i.imgur.com/FIr88Wa.jpg)
+![VCxVP](https://i.imgur.com/mrjUJnx.png)
 
 ## 8. Gráfico Índice de desempenho de Custo x Índice de desempenho de Prazo
 
-![IDCxIDP](https://i.imgur.com/P9Yox8x.jpg)
+![IDCxIDP](https://i.imgur.com/KFlzd2G.png)
 
 ### Considerações:
 
