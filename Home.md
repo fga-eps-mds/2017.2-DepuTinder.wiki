@@ -10,6 +10,7 @@ Bem vindo ao MeRepresenta!
 |Tulio Alves Coelho|[@tulioc](https://github.com/tulioc)|
 |Ricardo Lima Canela|[@ricardocanela](https://github.com/ricardocanela)|
 |Gustavo Vieira Braz Gonçalves|[@gustavo2795](https://github.com/gustavo2795)|
+|Augusto Moreno Vilarins|[@augustovilarins](https://github.com/augustovilarins)|
 
 ## Equipe de MDS
 
