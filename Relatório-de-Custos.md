@@ -94,7 +94,7 @@ Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice
 
 ## 8. Gráfico Índice de desempenho de Custo x Índice de desempenho de Prazo
 
-![IDCxIDP](https://i.imgur.com/KFlzd2G.png)
+![IDCxIDP](https://i.imgur.com/75QkbTJ.png)
 
 ### Considerações:
 
