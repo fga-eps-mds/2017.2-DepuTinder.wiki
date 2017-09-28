@@ -98,5 +98,5 @@ Variação de prazo|Variação de custos|Índice de desempenho de prazos|Índice
 
 ### Considerações:
 
-<p align="justify">&emsp;&emsp;Como podemos observar no gráfico, nossa equipe ficou atrasada boa parte da primeira etapa do projeto, conseguindo ficar no prazo apenas no final da iteração 3, onde o índice de desempenho de prazo chegou perto de 1.<br>
+<p align="justify">&emsp;&emsp;Como podemos observar no gráfico, nossa equipe ficou atrasada boa parte da primeira etapa do projeto, conseguindo ficar no prazo apenas no final da iteração 2, onde o índice de desempenho de prazo chegou perto de 1.<br>
 Em relação aos custos é notável que houve uma grande variação ao decorrer dessas 5 iterações.
