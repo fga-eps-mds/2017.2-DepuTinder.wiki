@@ -1,4 +1,4 @@
-# Conhecimentos Gerais e Justificativas (1ª Release)
+# Conhecimentos Gerais (1ª Release)
 
 - [Guia sobre EAP/WBS](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Guia-sobre-EAP-WBS)
 - [Planejamento de Projetos Iterativos](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-lidar-com-o-Planejamento-de-Projetos-Iterativos/)
@@ -6,7 +6,7 @@
 - [Como Planejamos nosso Projeto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-Planejamos-nosso-Projeto)
 - [Como construímos nosso Cronograma](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-constru%C3%ADmos-nosso-cronograma)
 
-# Conhecimentos Gerais e Justificativas (2ª Release)
+# Conhecimentos Gerais (2ª Release)
 
 - [Como passar feedback?]()
 
