@@ -14,10 +14,33 @@ A ideia é que durante o desenvolvimento do projeto, o feedback passe de anônim
 ## Técnicas para Feedback
 
 ### Sanduíche
+1. Inicie com algum elogio
+2. Apresente o ponto de insatisfação
+3. Encerre com um reforço positivo
 
+Observações: Evite usar conjunções adversativas entre os blocos de fala. Ex "Gosto muito de você, mas". Esse tipo de formulação faz a pessoa entrar na defensiva e ignorar tudo oq havia sido dito antes.
+ 
 ### Wrap
 
+1. Contexto
+2. Observações
+3. Sentimentos
+4. Apresente os objetivos esperados com esse feedback
+5. Faça sugestões/ofereça ajuda
+
 ### SCI
+
+1. Descreva a situação
+2. Descreva o comportamento
+3. Descreva o impacto que esse comportamento gerou.
+
+### Recomendações gerais
+
+* Não seja emotivo
+* Tente se comportar de forma natural
+* Fale sobre fatos
+* Pergunte antes de expor sua opinião 
+* Seja Breve
 
 # Bibliografia
 
