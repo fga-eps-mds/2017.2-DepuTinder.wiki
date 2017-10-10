@@ -9,6 +9,7 @@
 # Conhecimentos Gerais (2ª Release)
 
 - [Como passar FeedBack?](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-passar-Feedback%3F)
+- [Blog do Time](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Blog-do-Time)
 
 # Release 1
 ### Artefatos de Desenvolvimento
