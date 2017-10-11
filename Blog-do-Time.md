@@ -59,5 +59,7 @@ new_file.close() # fecho o arquivo
 
 # o arquivo csv fica salvo na pasta raiz
 
-
 ```
+
+#### Exemplo do CSV resultante
+![csv](https://i.imgur.com/sKejfvI.png)
