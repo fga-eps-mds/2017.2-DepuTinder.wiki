@@ -23,3 +23,41 @@ Sério galera, leiam, conteúdo muito bom sobre scrum e metodologias ágeis em g
 
 
 ______________
+## Implementação simples de request para csv em python 
+
+Para executar o código, basta ```python3 nomedoarquivo.py```
+
+
+```Python
+import csv
+import json
+from urllib.request import urlopen
+
+
+response_data = urlopen("https://dadosabertos.camara.leg.br/api/v2/deputados?siglaPartido=pt&ordenarPor=nome").read().decode('utf-8') # eh necessario especificar o utf
+data = json.loads(response_data) # json loads salva seus dados em um dicionario
+
+# print no data resultaria em um objeto 'dados' com um array de deputados dentro 
+
+print (data['dados'][0]) # exemplo de um deputado
+
+
+new_file = open("data.csv", "w") # abro o arquivo csv
+csv_file = csv.writer(new_file) # defino o csv_writer no meu arquivo criado
+csv_file.writerow(["Link da Foto", "Nome", "UF", "Partido"]) # crio o header do arquivo (titulo das colunas)
+
+for deputy in data['dados']: #para cada objeto dentro do array de dados, eu escrevo uma linha com as infos
+	csv_file.writerow(
+			[
+				deputy["urlFoto"],
+				deputy["nome"],
+				deputy["siglaUf"],
+				deputy["siglaPartido"]
+		        ])
+
+new_file.close() # fecho o arquivo
+
+# o arquivo csv fica salvo na pasta raiz
+
+
+```
