@@ -63,3 +63,5 @@ new_file.close() # fecho o arquivo
 
 #### Exemplo do CSV resultante
 ![csv](https://i.imgur.com/sKejfvI.png)
+
+______________
