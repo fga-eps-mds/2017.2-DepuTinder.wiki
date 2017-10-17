@@ -65,3 +65,13 @@ new_file.close() # fecho o arquivo
 ![csv](https://i.imgur.com/sKejfvI.png)
 
 ______________
+
+## Dica para verificação de objetos no React
+
+Para fazer a verificação se um objeto esta vazio, pode-se utilizar a seguinte linha:
+
+```JavaScript
+Object.keys(obj).length === 0
+```
+
+Onde ```obj = ao seu objeto```.
