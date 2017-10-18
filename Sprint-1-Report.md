@@ -1,6 +1,6 @@
 # Introdução
 
-** Página em construção, foi adicionado apenas o esqueleto básico do que será tratado no documento, sem muitos detalhes. Durante a semana o scrumMaster da sprint em questão irá adicionar detalhes ao documento de Report.**
+**Página em construção, foi adicionado apenas o esqueleto básico do que será tratado no documento, sem muitos detalhes. Durante a semana o scrumMaster da sprint em questão irá adicionar detalhes ao documento de Report.**
 
 ## Indicadores Utilizados
 
@@ -46,6 +46,7 @@ Alguns dados serão omitidos nesse report, pois são dados pessoais e a ideia n�
 * Comunicação não seccionada
 * Acompanhamento da saúde do time com HealthCheck
 * Blog do Time
+* Dinâmica de Feedbacks
 * A equipe se sentiu mais empoderada em relação a 1º Release
 
 ## Problemas Identificados
