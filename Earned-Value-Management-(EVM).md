@@ -1,14 +1,14 @@
 ## Acompanhamento da EVM
 
-Em cada resultado das _sprints_ encontra-se uma análise da EVM até aquele momento. Para ver a EVM completa, basta acessar esse link: [EVM](https://docs.google.com/spreadsheets/d/1k_5oynE1tvI4ORwGLH7iwfpzPNKEk36xORZX2CVl27M/edit#gid=0). Nas seções abaixo será descrita como foi executada a EVM.
+<p align="justify">&emsp;&emsp;Em cada resultado das _sprints_ encontra-se uma análise da EVM até aquele momento. Até a quarta sprint foi utilizado tamanho de camisa(muito pequena, pequena, media, grande e muito grande), a partir da quinta sprint passou a se usar pontos. Para ver a EVM completa, basta acessar esse link: [EVM](https://docs.google.com/spreadsheets/d/1k_5oynE1tvI4ORwGLH7iwfpzPNKEk36xORZX2CVl27M/edit#gid=0). Nas seções abaixo será descrita como foi executada a EVM.</p>
 
 ## Sprints
 
-Conforme definido no [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Termo-de-abertura), o custo de um integrante da equipe de desenvolvimento na metodologia ágil equivale a R$ 361,70 por semana. A partir deste valor, foi definido que o custo de uma _sprint_ com duração de uma semana seria R$ 4340,40 , já que a equipe é composta por 12 integrantes. Como foi previsto o desenvolvimento durante 9 semanas, o valor planejado para a release (BAC) foi de R$ 39.063,60.
+<p align="justify">&emsp;&emsp;Conforme definido no [Termo de Abertura](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Termo-de-abertura), o custo de um integrante da equipe de desenvolvimento na metodologia ágil equivale a R$ 361,70 por semana. A partir deste valor, foi definido que o custo de uma _sprint_ com duração de uma semana seria R$ 4340,40 , já que a equipe é composta por 12 integrantes. Como foi previsto o desenvolvimento durante 9 semanas, o valor planejado para a release (BAC) foi de R$ 39.063,60.</p>
 
 ## Valor Planejado (PV) e Custo Real (AC)
 
-A EVM foi toda baseada no valor da _sprint_, ou seja, independentemente de quantos pontos fossem planejados para aquela _sprint_ específica, o custo dela não mudaria. Ou seja, o custo real não seria abaixo e nem acima do que foi planejado, ele seria igual, mesmo que a equipe não entregasse ou entregasse além do que foi planejado.
+<p align="justify">&emsp;&emsp;A EVM foi toda baseada no valor da _sprint_, ou seja, independentemente de quantos pontos fossem planejados para aquela _sprint_ específica, o custo dela não mudaria. Ou seja, o custo real não seria abaixo e nem acima do que foi planejado, ele seria igual, mesmo que a equipe não entregasse ou entregasse além do que foi planejado.</p>
 
 ## Valor Agregado (EV)
 
