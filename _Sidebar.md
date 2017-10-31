@@ -1,3 +1,12 @@
+# Conhecimentos Gerais (2ª Release)
+
+- [Como passar FeedBack?](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-passar-Feedback%3F)
+- [Blog do Time](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Blog-do-Time)
+
+# Release 2
+
+- [Sprint 1 Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Sprint-1-Report)
+
 # Conhecimentos Gerais (1ª Release)
 
 - [Guia sobre EAP/WBS](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Guia-sobre-EAP-WBS)
@@ -5,11 +14,6 @@
 - [Como construímos nossa EAP](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-constru%C3%ADmos-nossa-EAP)
 - [Como Planejamos nosso Projeto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-Planejamos-nosso-Projeto)
 - [Como construímos nosso Cronograma](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-constru%C3%ADmos-nosso-cronograma)
-
-# Conhecimentos Gerais (2ª Release)
-
-- [Como passar FeedBack?](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-passar-Feedback%3F)
-- [Blog do Time](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Blog-do-Time)
 
 # Release 1
 ### Artefatos de Desenvolvimento
@@ -41,7 +45,3 @@
 - [Plano de Comunicação](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Comunica%C3%A7%C3%A3o)
 - [Plano de Gerenciamento de Configuração de Software](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Plano-de-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software)
 - [Postmortem](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Postmortem)
-
-# Release 2
-
-- [Sprint 1 Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Sprint-1-Report)
