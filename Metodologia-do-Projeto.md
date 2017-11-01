@@ -12,6 +12,8 @@ A imagem a seguir ilustra uma história de usuário.
 
 Figura 1 - Exemplo de uma história de Usuário
 
+É importante ressaltar que cada história é desenvolvida durante vídeo conferências (as streams) e tem um responsável sendo que qualquer membro da equipe pode contribuir em qualquer história mas se um membro é responsável por uma história significa que ele é obrigado a focar na mesma para garantir a entrega.
+
 ## Papéis
 
 Os papéis desempenhados durante o projeto foram os de: _Scrum Master_, _Product Owner_ e _Development_. Na tabela abaixo estão descritas as funções de cada papel na execução deste projeto.
@@ -25,4 +27,27 @@ Os papéis desempenhados durante o projeto foram os de: _Scrum Master_, _Product
 |Conversar com responsáveis de UC       |                                 |                                  |
 |Fazer slide da sprint                  |                                 |                                  |
 	
-.
+## Reuniões Diárias
+
+Por questões de horários muito distintos entre os membros, as reuniões foram previstas para acontecerem duas vezes por semana (terça e quinta) sempre as 16 horas. Além disso ocorrem dailys escritos onde todos os dias o Bot do slack apita para dizer o que foi feito ontem, o que se pretende fazer hoje e existe algum problema a relatar. No caso do membro participar da reunião online, não é preciso responder o Bot naquele dia.
+
+## Reunião Semanal
+
+<p align="justify">&emsp;&emsp;Ao final de cada _sprint_ a equipe se reunia para fazer a Revisão de _Sprint_, Retrospectiva e o Planejamento da próxima _sprint_. Na Retrospectiva, a equipe conversava acerca dos pontos positivos, negativos e propostas de melhoria que deveriam ocorrer para melhor andamento do projeto. No planejamento, eram escritas as _tasks_ de cada história pela equipe, e então divididas entre o time de _development_.</p>
+
+## Artefatos
+
+Dois artefatos foram produzidos e gerenciados pelo _Product Owner_: o _Backlog_ do Produto, que contém todas as histórias derivadas, e o _Backlog_ da _Sprint_, com as histórias planejadas para a _sprint_ atual.
+
+## Duração das Sprints
+
+Pelo contexto da disciplina foram executadas sprints de apenas uma semana.
+
+## Kanban
+
+Foi utilizado o _Kanban_ para a equipe ter uma melhor visibilidade do projeto. Para facilitar esta visualização, foi usada a ferramenta _ZenHub_ conectada ao Git. Na aba de _Boards_ é possível ver o que a equipe tinha para fazer "_To Do_", o que estava sendo feito "_Doing_", o que estava pronto "_Done_" e o que havia sido aceito pelo PO, e portanto estava com issue fechada "_Closed_". Foi utilizado labels para identificar caraterísticas de cada história como na figura a seguir.
+
+![Imgur](https://i.imgur.com/vDqXwt5.png)
+
+
+
