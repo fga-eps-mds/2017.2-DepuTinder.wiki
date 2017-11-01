@@ -6,8 +6,14 @@
 - [Metodologia do Projeto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Metodologia-do-Projeto)
 
 # Release 2
+**Sprint 1**
 
-- [Sprint 1 Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Sprint-1-Report)
+- [ Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Sprint-1-Report)
+
+**Sprint 4**
+
+- [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-4)
+
 
 # Conhecimentos Gerais (1ª Release)
 
