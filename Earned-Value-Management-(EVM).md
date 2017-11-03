@@ -1,6 +1,6 @@
 ## Acompanhamento da EVM
 
-<p align="justify">&emsp;&emsp;Em cada resultado das _sprints_ encontra-se uma análise da EVM até aquele momento. Até a quarta sprint foi utilizado tamanho de camisa(muito pequena, pequena, media, grande e muito grande), a partir da quinta sprint passou a se usar pontos. Para ver a EVM completa, basta acessar esse link: [EVM](https://docs.google.com/spreadsheets/d/1k_5oynE1tvI4ORwGLH7iwfpzPNKEk36xORZX2CVl27M/edit#gid=0). Nas seções abaixo será descrita como foi executada a EVM.</p>
+Em cada resultado das _sprints_ encontra-se uma análise da EVM até aquele momento. Até a quarta sprint foi utilizado tamanho de camisa(muito pequena, pequena, media, grande e muito grande), a partir da quinta sprint passou a se usar pontos. Para ver a EVM acesse o link: [EVM](https://docs.google.com/spreadsheets/d/1k_5oynE1tvI4ORwGLH7iwfpzPNKEk36xORZX2CVl27M/edit#gid=0). Nas seções abaixo será descrita como foi executada a EVM. 
 
 ## Sprints
 
