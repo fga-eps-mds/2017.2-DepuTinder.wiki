@@ -24,6 +24,8 @@
 
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-4)
 
+- [Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Report-Sprint-4)
+
 
 # Conhecimentos Gerais (1ª Release)
 
