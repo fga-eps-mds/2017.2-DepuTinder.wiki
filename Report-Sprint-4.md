@@ -29,7 +29,7 @@
 
 ### 1.2 Burndown
 
-![Imgur](https://i.imgur.com/1jLbIKi.png)
+![Imgur](https://i.imgur.com/lYTSusk.png)
 
 ### 1.3 Velocity
 ![Imgur](https://i.imgur.com/xef7vyy.png)
@@ -48,5 +48,4 @@ O desenvolvimento das histórias está com a produtividade concentrada em alguns
 
 ## 2. EVM
 
-
-
+![Imgur](https://i.imgur.com/yduOzZn.png)
