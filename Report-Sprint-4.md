@@ -1,5 +1,6 @@
 ## Introdução
 Essa Sprint foi realizada durante: (28/10/2017 - 03/11/2017) e finalizada com duas histórias concluídas como ilustra a imagem a seguir:
+
 ![Imgur](https://i.imgur.com/9aQUIjV.png)
 
 ## Indicadores Utilizados: 
