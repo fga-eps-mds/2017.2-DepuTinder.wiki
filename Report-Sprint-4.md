@@ -1,7 +1,7 @@
 ## Introdução
-Essa Sprint foi realizada durante: (28/10/2017 - 03/11/2017) e finalizada com duas histórias concluídas como ilustra a imagem a seguir:
+Essa Sprint foi realizada durante: (04/11/2017 - 10/11/2017) e finalizada com duas histórias concluídas como ilustra a imagem a seguir:
+![Imgur](https://i.imgur.com/aS76izZ.png)
 
-![Imgur](https://i.imgur.com/9aQUIjV.png)
 
 ## Indicadores Utilizados: 
 
@@ -20,35 +20,34 @@ Essa Sprint foi realizada durante: (28/10/2017 - 03/11/2017) e finalizada com du
 
 
 ### 1.1  Burndown
-![Imgur](https://i.imgur.com/lYTSusk.png)
+![Imgur](https://i.imgur.com/AQLvpei.png)
 
 ### 1.2 Velocity
-![Imgur](https://i.imgur.com/xef7vyy.png)
-
-### 1.3 Retrospectiva
-![Imgur](https://i.imgur.com/9n4C7Sv.png)
+!
 
 ### 1.4 HealthCheck
-![Imgur](https://i.imgur.com/ekZDv6g.png)
+![Imgur](https://i.imgur.com/tOPjJ5L.png)
 
 ### 1.5 Quadro de conhecimento
-![Imgur](https://i.imgur.com/XCq4SIL.png)
+![Imgur](https://i.imgur.com/RX4mJlm.png)
 
 ## 1.6. EVM
-
-![Imgur](https://i.imgur.com/yduOzZn.png)
+![Imgur](https://i.imgur.com/CAS3pfJ.png)
 
 ## Acertos Identificados
-Aprendizado mais rápido devido ao pareamento
+* Mais histórias foram entregues e geralmente só era metade
+* MDS engajada
+* Equipe está consciente dos códigos produzidos
+* Menor dependência entre os membros
 
 ## Problemas Identificados
-Produtividade concentrada em alguns membros
-Falta de proatividade
-Ausêcia dos membros em reuniões
+* Pessoas perdidas no time no que estava acontecendo na sprint
+* Problemas Técnicos
 
-## Decisões Tomadas
-Reunião de emergência para alinhamento da equipe
-Equipes menores para cada história
+## Decisões Tomadaas
+* Todo mundo tem que entender o que ta acontecendo na sprint
+* Estabelecer mesmo horário para dailys 
+ 
 
 
 
