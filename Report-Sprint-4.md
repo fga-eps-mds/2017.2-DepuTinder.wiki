@@ -1,53 +1,42 @@
-## Introdução
-Essa Sprint foi realizada durante: (04/11/2017 - 10/11/2017) e finalizada com duas histórias concluídas como ilustra a imagem a seguir:
-![Imgur](https://i.imgur.com/aS76izZ.png)
+Introdução
 
+Essa Sprint foi realizada durante: (28/10/2017 - 03/11/2017) e finalizada com duas histórias concluídas como ilustra a tabela a seguir:
+![Imgur](https://i.imgur.com/nJEOy60.png)
 
-## Indicadores Utilizados: 
+Indicadores Utilizados:
 
-1.1. [Burndown](#1-2-Burndown)
+1.1. [Burndown](#1-1-Burndown)
 
-1.2. [Velocity](#1-3-Velocity)
+1.2. [Velocity](#1-2-Velocity)
 
-1.3. [Retrospectiva](#1-4-Retrospectiva)
+1.3. [HealthCheck](#1-3-HealthCheck)
 
-1.4. [HealthCheck](#1-5-HealthCheck)
+1.4. [Quadro de conhecimento](#1-4-Quadro-de-conhecimento)
 
-1.5 [Quadro de conhecimento](#1-6-Quadro-de-conhecimento)
+1.5. [EVM](#1-5-EVM)
 
+----
 
----- 
+## 1.1. Burndown
+![Imgur](https://i.imgur.com/CgBkUvm.png)
 
-
-### 1.1  Burndown
-![Imgur](https://i.imgur.com/AQLvpei.png)
-
-### 1.2 Velocity
+## 1.2. Velocity
 !
 
-### 1.4 HealthCheck
-![Imgur](https://i.imgur.com/tOPjJ5L.png)
+## 1.3. HealthCheck
+![Imgur](https://i.imgur.com/ianK1AX.png)
 
-### 1.5 Quadro de conhecimento
-![Imgur](https://i.imgur.com/RX4mJlm.png)
+## 1.4. Quadro de conhecimento
+![Imgur](https://i.imgur.com/BXe5aJt.png)
 
-## 1.6. EVM
-![Imgur](https://i.imgur.com/CAS3pfJ.png)
+## 1.5. EVM
+![Imgur](https://i.imgur.com/g5rkX3T.png)
 
 ## Acertos Identificados
-* Mais histórias foram entregues e geralmente só era metade
-* MDS engajada
-* Equipe está consciente dos códigos produzidos
-* Menor dependência entre os membros
+* Aprendizado mais rápido devido ao pareamento
 
 ## Problemas Identificados
-* Pessoas perdidas no time no que estava acontecendo na sprint
-* Problemas Técnicos
+* Produtividade concentrada em alguns membros Falta de proatividade Ausêcia dos membros em reuniões
 
-## Decisões Tomadaas
-* Todo mundo tem que entender o que ta acontecendo na sprint
-* Estabelecer mesmo horário para dailys 
- 
-
-
-
+## Decisões Tomadas
+* Reunião de emergência para alinhamento da equipe Equipes menores para cada história
