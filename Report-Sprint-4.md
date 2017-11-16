@@ -21,7 +21,7 @@ Indicadores Utilizados:
 ![Imgur](https://i.imgur.com/CgBkUvm.png)
 
 ## 1.2. Velocity
-!
+![Imgur](https://i.imgur.com/X1cApwy.png)
 
 ## 1.3. HealthCheck
 ![Imgur](https://i.imgur.com/ianK1AX.png)
