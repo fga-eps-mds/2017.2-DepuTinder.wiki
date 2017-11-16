@@ -47,6 +47,7 @@ Essa Sprint foi realizada durante: (04/11/2017 - 10/11/2017) e finalizada com du
 ## Decisões Tomadaas
 * Todo mundo tem que entender o que ta acontecendo na sprint
 * Estabelecer mesmo horário para dailys 
+* Reuniões online para que mais membros compareçam 
  
 
 
