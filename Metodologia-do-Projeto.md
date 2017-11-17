@@ -64,4 +64,6 @@ Foi utilizado o _Kanban_ para a equipe ter uma melhor visibilidade do projeto. P
 ![Imgur](https://i.imgur.com/vDqXwt5.png)
 
 
+## Labels utilizadas
 
+![Imgur](https://i.imgur.com/eGKniqy.png)
