@@ -20,7 +20,7 @@
 
 ## 1. Papéis
 
-![Imgur](https://imgur.com/gSI8II5)
+![Imgur](https://i.imgur.com/gSI8II5.jpg)
 
 ----
 
