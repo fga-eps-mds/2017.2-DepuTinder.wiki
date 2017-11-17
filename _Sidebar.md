@@ -4,6 +4,7 @@
 - [Blog do Time](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Blog-do-Time)
 - [EVM](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Earned-Value-Management-(EVM))
 - [Metodologia do Projeto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Metodologia-do-Projeto)
+  - [Backlog-do-Produto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Backlog-do-Produto)
 
 # Release 2
 **Sprint 1**
