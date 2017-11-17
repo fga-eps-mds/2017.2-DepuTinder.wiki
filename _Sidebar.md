@@ -31,6 +31,10 @@
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-5)
 - [Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Report-Sprint-5)
 
+**Sprint 6**
+
+- [Planejamento]()
+- [Report]()
 
 # Conhecimentos Gerais (1ª Release)
 
