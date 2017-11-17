@@ -5,6 +5,7 @@
 - [EVM](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Earned-Value-Management-(EVM))
 - [Metodologia do Projeto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Metodologia-do-Projeto)
   - [Backlog do Produto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Backlog-do-Produto)
+- [Como codeClimate nos auxilia?](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-o-codeClimate-nos-auxilia%3F)
 
 # Release 2
 **Sprint 1**
