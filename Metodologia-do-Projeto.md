@@ -4,6 +4,20 @@
 
 ![Imgur](https://i.imgur.com/zIfWxzr.png)
 
+## Daily Scrum
+Consiste nas reuniões diárias a cada dia da sprint. Tais reuniões tiveram de ser adaptadas, para que a equipe não deixasse de realizar estas pequenas reuniões. A adaptação consistia no canal slack,no entanto a equipe não se adptou muito bem e começou a se utilizar um grupo no telegram exclusivo para as dailys para manter a equipe alinhada sobre o que estava sendo feito, dificuldades e entregas.
+
+## Product Backlog
+Lista contendo todas as funcionalidades desejadas para um produto.
+
+## Papéis
+Scrum Master (rotacionado entre a equipe de GPP), Product Owner (representados por Elida, Silvia e Marcela) e Scrum Team (equipe de desenvolvimento). 
+
+## Sprint Retrospective
+Ocorre ao final de uma Sprint e serve para identificar o que funcionou bem, o que pode ser melhorado e que ações serão tomadas para melhorar. 
+
+## Sprint Planning Meeting
+Uma reunião na qual estão presentes o Product Owner(membro responsável em falar com as clientes para a equipe qual a posição das clientes visto que elas não tinham disponibilidade para reuniões fixas ), o Scrum Master e todo o Scrum Team, bem como qualquer pessoa interessada que esteja representando a gerência ou o cliente. Essa reunião serve para que o PO priorize as funcionalidades do backlog que devem ser implementadas na sprint que se iniciará.
 
 ## História de usuário
 A imagem a seguir ilustra uma história de usuário.
