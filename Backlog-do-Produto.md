@@ -1,6 +1,6 @@
 |US	|Descrição          |            |Pontos |
 |-------|-------------------|------------|-------|
-|1	|TokenAuthentication|	         |8      |
+|1	|[TokenAuthentication](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/35)|	         |8      |
 |2	|User SignUp        |            |8      |
 |3	|FacebookIntegration|            |5      |
 |4	|Google Integration |            |5      |
