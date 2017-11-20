@@ -42,6 +42,10 @@ Alguns dados serão omitidos nesse report, pois são dados pessoais e a ideia n�
 * Qualidade do código de acordo com o  CodeClimate: **4.0 GPA**
 * Quantidade de issues registrados no CodeClimate: **15 issues**
 
+## Velocity
+
+![Velocity1](https://i.imgur.com/vlHdRdP.png)
+
 ## Acertos Identificados
 
 * Organização no github com esquema de issues
