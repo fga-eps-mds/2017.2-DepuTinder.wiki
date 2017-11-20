@@ -1,5 +1,5 @@
 ## Introdução
-Essa Sprint foi realizada durante: (04/11/2017 - 10/11/2017) e finalizada com duas histórias concluídas como ilustra a imagem a seguir:
+Essa Sprint foi realizada durante: (04/11/2017 - 10/11/2017) e finalizada com três histórias concluídas como ilustra a imagem a seguir:
 ![Imgur](https://i.imgur.com/aS76izZ.png)
 
 
