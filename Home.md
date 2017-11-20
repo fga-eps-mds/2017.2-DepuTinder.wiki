@@ -1,6 +1,7 @@
 2017.2-Grupo5
 
 Bem vindo ao MeRepresenta!
+Acesse nosso [canal](https://www.youtube.com/channel/UCYqe73Rp6Bp-HHNs2VfJWng) no youtube para acompanhar nossas reuniões online!
 
 ## Equipe de GPP
 
