@@ -1,6 +1,6 @@
 ## Introdução
-Essa Sprint foi realizada durante: (04/11/2017 - 10/11/2017) e finalizada com três histórias concluídas como ilustra a imagem a seguir:
-![Imgur](https://i.imgur.com/aS76izZ.png)
+Essa Sprint foi realizada durante: (11/11/2017 - 17/11/2017) e finalizada com apenas uma história concluída como ilustra a imagem a seguir:
+![Imgur](https://i.imgur.com/SUSDMGJ.png)
 
 
 ## Indicadores Utilizados: 
@@ -36,15 +36,12 @@ Essa Sprint foi realizada durante: (04/11/2017 - 10/11/2017) e finalizada com tr
 
 ## Acertos Identificados
 * Dailys com áudio no grupo do Telegram funcionaram bem.
-* MDS engajada
-* Equipe está consciente dos códigos produzidos
-* Menor dependência entre os membros
 
 ## Problemas Identificados
 * Desinteresse em boa parte do grupo nas reuniões
-* Problemas Técnicos
+* Poucos participantes na sprint review e sprint planning
 
-## Decisões Tomadaas
-* Todo mundo tem que entender o que ta acontecendo na sprint
-* Estabelecer mesmo horário para dailys 
-* Reuniões online para que mais membros compareçam 
+## Decisões Tomadas
+* Motivar a entrega de histórias com premiações
+* Realizar um super pairing durante a semana
+* Um acompanhamento pessoal de cada membro por parte do scrum master
