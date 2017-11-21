@@ -32,7 +32,7 @@ Essa Sprint foi realizada durante: (11/11/2017 - 17/11/2017) e finalizada com ap
 ![Imgur](https://i.imgur.com/RX4mJlm.png)
 
 ## 1.6. EVM
-![Imgur](https://i.imgur.com/CAS3pfJ.png)
+![Imgur](https://i.imgur.com/KAgB1AL.png)
 
 ## Acertos Identificados
 * Dailys com áudio no grupo do Telegram funcionaram bem.
@@ -45,3 +45,6 @@ Essa Sprint foi realizada durante: (11/11/2017 - 17/11/2017) e finalizada com ap
 * Motivar a entrega de histórias com premiações
 * Realizar um super pairing durante a semana
 * Um acompanhamento pessoal de cada membro por parte do scrum master
+
+## Análise do Scrum Master
+Nessa sprint houve um grande desânimo na maioria dos membros do grupo, afetando toda a produtividade. Além disso houve a escolha da maior história do nosso backlog para ser feita durante a sprint, entretanto gastou-se muito tempo para testar novas bibliotecas que ajudariam na elaboração, e com isso não foi concluída. A reunião de retrospectiva não foi eficiente pois poucos membros participaram (apenas 5). Para a próxima semana será feito um acompanhamento mais pessoal em cada pessoa do grupo, e algumas medidas para motivar a entrega de histórias serão aplicadas, como por exemplo uma "premiação" por cada ponto entregue.
