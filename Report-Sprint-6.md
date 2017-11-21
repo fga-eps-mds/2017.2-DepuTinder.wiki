@@ -15,6 +15,8 @@ Essa Sprint foi realizada durante: (11/11/2017 - 17/11/2017) e finalizada com ap
 
 1.5 [Quadro de conhecimento](#1-6-Quadro-de-conhecimento)
 
+1.6 [Cobertura de Teste](1-7-Cobertura-de-teste)
+
 
 ---- 
 
@@ -33,6 +35,9 @@ Essa Sprint foi realizada durante: (11/11/2017 - 17/11/2017) e finalizada com ap
 
 ## 1.6. EVM
 ![Imgur](https://i.imgur.com/KAgB1AL.png)
+
+## 1.7 Cobertura de testes
+![testes](https://i.imgur.com/eFZOKT7.png)
 
 ## Acertos Identificados
 * Dailys com áudio no grupo do Telegram funcionaram bem.
