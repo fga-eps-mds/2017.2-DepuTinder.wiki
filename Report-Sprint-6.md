@@ -20,7 +20,7 @@ Essa Sprint foi realizada durante: (11/11/2017 - 17/11/2017) e finalizada com ap
 
 
 ### 1.1  Burndown
-![Imgur](https://i.imgur.com/AQLvpei.png)
+![Imgur](https://i.imgur.com/E7N5klh.png)
 
 ### 1.2 Velocity
 ![Imgur](https://i.imgur.com/6N2xnPe.png)
