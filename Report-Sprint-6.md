@@ -23,7 +23,7 @@ Essa Sprint foi realizada durante: (11/11/2017 - 17/11/2017) e finalizada com ap
 ![Imgur](https://i.imgur.com/E7N5klh.png)
 
 ### 1.2 Velocity
-![Imgur](https://i.imgur.com/6N2xnPe.png)
+![Imgur](https://i.imgur.com/yHw2Qxi.png)
 
 ### 1.4 HealthCheck
 ![Imgur](https://i.imgur.com/TY5tinv.png)
