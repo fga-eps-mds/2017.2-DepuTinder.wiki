@@ -6,12 +6,11 @@ Com a entrega da segunda release, o objetivo deste documento, é registrar quais
 
 
 ## 3. Pontos fracos da equipe
-
-Dificuldade com a linguagem
-Membros trabalhando mais que os outros
-Falta e falhas de comunicação entre a equipe
-Trabalhar em equipe
-A partir da sprint 4 a estrutura dos resultados nomeado como report foram alterados além de ser adicionado novas métricas como velocity e burdawn para planejar as sprints seguintes.
+* Dificuldade com a linguagem
+* Membros trabalhando mais que os outros
+* Falta e falhas de comunicação entre a equipe
+* Trabalhar em equipe
+* A partir da _sprint 4_ a estrutura dos resultados nomeado como report foram alterados além de ser adicionado novas métricas como velocity e burdawn para planejar as sprints seguintes.
  
 ## 4. Lições aprendidas
 
