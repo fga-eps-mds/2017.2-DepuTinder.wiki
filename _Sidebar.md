@@ -6,6 +6,7 @@
 - [Metodologia do Projeto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Metodologia-do-Projeto)
   - [Backlog do Produto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Backlog-do-Produto)
 - [Como codeClimate nos auxilia?](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-o-codeClimate-nos-auxilia%3F)
+- [Postmortem](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Postmortem---release-2)
 
 # Release 2
 **Sprint 1**
