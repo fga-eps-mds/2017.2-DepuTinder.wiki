@@ -9,7 +9,7 @@
 
 # Release 2
 **Sprint 1**
-
+- [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-1)
 - [ Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Sprint-1-Report)
 
 **Sprint 2**
