@@ -14,7 +14,7 @@
 - [ Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Sprint-1-Report)
 
 **Sprint 2**
-
+- [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-2)
 - [Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Sprint-2-Report)
 
 **Sprint 3**
