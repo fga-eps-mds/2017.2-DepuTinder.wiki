@@ -40,6 +40,11 @@
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-6)
 - [Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Report-Sprint-6)
 
+**Sprint 7**
+
+- [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-7)
+- [Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Report-Sprint-7)
+
 # Conhecimentos Gerais (1ª Release)
 
 - [Guia sobre EAP/WBS](https://github.com/fga-gpp-mds/2017.2-Grupo5/wiki/Guia-sobre-EAP-WBS)
