@@ -34,7 +34,7 @@ Essa Sprint foi realizada durante: (11/11/2017 - 17/11/2017) e finalizada com ap
 ![Imgur](https://i.imgur.com/RX4mJlm.png)
 
 ## 1.6. EVM
-![Imgur](https://i.imgur.com/KAgB1AL.png)
+![Imgur](https://i.imgur.com/HAZtiH9.png)
 
 ## 1.7 Cobertura de testes
 ![testes](https://i.imgur.com/eFZOKT7.png)
