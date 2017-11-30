@@ -10,3 +10,11 @@
 ![Imgur](https://i.imgur.com/zBBACgV.png)
 
 Como não foi configurado valores específicos são utilizados valores default que podem ser visualizados no [link](https://docs.codeclimate.com/v1.0/docs/default-analysis-configuration) 
+
+
+## GPL 4
+<p align="justify">&emsp;&emsp; O _Code Climate_ introduziu métricas radicalmente simples para a qualidade do código: uma média de nota (GPA) de 0 a 4,0 para repositórios e uma classificação de letras para cada arquivo.
+
+* **Manutenção:** uma estimativa da dívida técnica no repo com base em nossa avaliação padronizada de 10 pontos que analisa a duplicação, a complexidade e as questões estruturais.
+
+* **Cobertura de teste:** a porcentagem de linhas cobertas em comparação com o número total de linhas de código. </p>
