@@ -34,9 +34,11 @@ Indicadores Utilizados:
 
 ## Acertos Identificados
 * Aprendizado mais rápido devido ao pareamento
+* Elaboração da EVM
 
 ## Problemas Identificados
 * Produtividade concentrada em alguns membros Falta de proatividade Ausêcia dos membros em reuniões
 
 ## Decisões Tomadas
-* Reunião de emergência para alinhamento da equipe Equipes menores para cada história
+* Reunião de emergência para alinhamento da equipe 
+* Equipes menores para cada história
