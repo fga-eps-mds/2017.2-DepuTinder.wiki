@@ -4,7 +4,6 @@
 - [Blog do Time](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Blog-do-Time)
 - [EVM](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Earned-Value-Management-(EVM))
 - [Metodologia do Projeto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Metodologia-do-Projeto)
-  - [Backlog do Produto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Backlog-do-Produto)
 - [Como codeClimate nos auxilia?](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-o-codeClimate-nos-auxilia%3F)
 - [Cores](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Cores)
 - [Postmortem](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Postmortem---release-2)
@@ -14,6 +13,7 @@
 **Geral**
 
 - [Planejamento da Release](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-da-release)
+- [Backlog do Produto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Backlog-do-Produto)
 
 **Sprint 1**
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-1)
