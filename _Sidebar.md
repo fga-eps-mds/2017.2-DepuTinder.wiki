@@ -2,7 +2,6 @@
 
 - [Como passar FeedBack?](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-passar-Feedback%3F)
 - [Blog do Time](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Blog-do-Time)
-- [EVM](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Earned-Value-Management-(EVM))
 - [Metodologia do Projeto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Metodologia-do-Projeto)
 - [Como codeClimate nos auxilia?](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-o-codeClimate-nos-auxilia%3F)
 - [Cores](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Cores)
@@ -15,6 +14,7 @@
 - [Planejamento da Release](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-da-release)
 - [Backlog do Produto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Backlog-do-Produto)
 - [Padrão de Qualidade](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Padr%C3%A3o-de-qualidade)
+- [Agile EVM](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Earned-Value-Management-(EVM))
 
 **Sprint 1**
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-1)
