@@ -8,7 +8,7 @@
 
 ## 2. Épicos e Histórias de Usuário
 
-A descrição e pontuação das histórias de usuário e histórias técnicas podem ser encontradas no [Backlog do Produto.]() No diagrama a seguir, é mostrada a rastreabilidade entre os épicos e histórias técnicas e de usuário identificadas.
+A descrição e pontuação das histórias de usuário e histórias técnicas podem ser encontradas no [Backlog do Produto.](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Backlog-do-Produto) No diagrama a seguir, é mostrada a rastreabilidade entre os épicos e histórias técnicas e de usuário identificadas.
 
 ## 3. Papéis
 
