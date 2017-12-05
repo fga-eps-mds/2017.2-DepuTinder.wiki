@@ -14,6 +14,7 @@
 
 - [Planejamento da Release](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-da-release)
 - [Backlog do Produto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Backlog-do-Produto)
+- [Padrão de Qualidade](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Padr%C3%A3o-de-qualidade)
 
 **Sprint 1**
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-1)
