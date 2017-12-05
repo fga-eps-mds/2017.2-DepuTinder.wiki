@@ -10,6 +10,10 @@
 - [Postmortem](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Postmortem---release-2)
 
 # Release 2
+
+**Geral**
+-[Planejamento da Release](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-da-release)
+
 **Sprint 1**
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-1)
 - [ Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Sprint-1-Report)
