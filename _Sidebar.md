@@ -15,6 +15,7 @@
 - [Backlog do Produto](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Backlog-do-Produto)
 - [Padrão de Qualidade](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Padr%C3%A3o-de-qualidade)
 - [Agile EVM](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Earned-Value-Management-(EVM))
+- [Release Notes](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Release-Notes)
 
 **Sprint 1**
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-1)
