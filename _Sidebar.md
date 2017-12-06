@@ -55,6 +55,7 @@
 **Sprint 8**
 
 - [Planejamento](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Planejamento-Sprint-8)
+- [Report](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Report-da-sprint-8)
 
 # Conhecimentos Gerais (1ª Release)
 
