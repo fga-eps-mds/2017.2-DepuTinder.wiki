@@ -1,5 +1,7 @@
-## Scrum
+## Sobre o projeto
+![Imgur](https://i.imgur.com/QRkxytS.png)
 
+## Scrum
 <p align="justify">&emsp;&emsp;A dinâmica do _scrum_ assume que existe uma lista de itens que deve ser desenvolvida para gerar o produto, também chamada de _backlog_ do produto a qual é ordenada por prioridade onde cada item é uma história de usuário. É a partir dessa lista que o time decide quais histórias serão desenvolvidas naquele momento, sendo assim uma das principais atividades do _Product Owner_ é manter essa lista atualizada em ordem de prioridade dessa forma o time sempre vai agregar o maior valor possível. Essa priorização é feita através de medição por valor votando para cada história relevância, urgência e tendência, conforme ilustra a imagem abaixo:</p>
 
 ![Imgur](https://i.imgur.com/zIfWxzr.png)
