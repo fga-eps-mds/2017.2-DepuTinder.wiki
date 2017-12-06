@@ -1,8 +1,6 @@
 ## Introdução
-Essa Sprint foi realizada durante: (11/11/2017 - 17/11/2017) e finalizada com apenas uma história concluída como ilustra a imagem a seguir:
+Essa Sprint foi realizada durante: (18/11/2017 - 24/11/2017) e finalizada com apenas uma história concluída como ilustra a imagem a seguir:
 ![Imgur](https://i.imgur.com/SUSDMGJ.png)
-
-
 ## Indicadores Utilizados: 
 
 1.1. [Burndown](#1-2-Burndown)
