@@ -1,7 +1,5 @@
 # Introdução
 
-**Página em construção, foi adicionado apenas o esqueleto básico do que será tratado no documento, sem muitos detalhes. Durante a semana o scrumMaster da sprint em questão irá adicionar detalhes ao documento de Report.**
-
 Duração da Sprint: (7/10/2017 - 13/10/2017)
 
 ## Indicadores Utilizados
