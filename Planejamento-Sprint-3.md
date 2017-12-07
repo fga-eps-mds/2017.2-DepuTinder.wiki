@@ -25,7 +25,6 @@
 ----
 
 ## 2. Histórias da Sprint
-![Imgur](https://i.imgur.com/)
-
+![Imgur](https://i.imgur.com/uOVvxQb.png)
 
 
