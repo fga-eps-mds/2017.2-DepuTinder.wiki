@@ -15,12 +15,12 @@ Acesse nosso [canal](https://www.youtube.com/channel/UCYqe73Rp6Bp-HHNs2VfJWng) n
 
 ## Equipe de MDS
 
-|Nome|GitHub|
-|----|------|
+|Nome|GitHub|Email
+|----|------|--------|
 |Amanda Emily Muniz de Menezes|[@AmandaMuniz](https://github.com/AmandaMuniz)|
 |Byron Kamal Barreto Correa|[@byronkamal](https://github.com/byronkamal)|
 |Calebe Rios de Sousa Mendes|[@CalebeRios](https://github.com/CalebeRios)|
 |Gustavo Soares Inácio|[@gustavosinacio](https://github.com/gustavosinacio)|
 |Luciana Ribeiro Lins de Albuquerque|[@lucianaribeiro](https://github.com/lucianaribeiro)|
 |Pedro Daniel Carvalho Matias|[@pdaniel37](https://github.com/pdaniel37)|
-|Vítor Cardoso Xoteslem|[@vitorcx](https://github.com/vitorcx)|
+|Vítor Cardoso Xoteslem|[@vitorcx](https://github.com/vitorcx)|vitorcx010@gmail.com| 
