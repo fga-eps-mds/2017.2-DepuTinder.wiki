@@ -5,12 +5,12 @@ Acesse nosso [canal](https://www.youtube.com/channel/UCYqe73Rp6Bp-HHNs2VfJWng) n
 
 ## Equipe de GPP
 
-|Nome|GitHub|
-|----|------|
+|Nome|GitHub|Email
+|----|------|--------|
 |Julliana do Couto Almeida|[@Jullianaa](https://github.com/Jullianaa)|
 |Tulio Alves Coelho|[@tulioc](https://github.com/tulioc)|
 |Ricardo Lima Canela|[@ricardocanela](https://github.com/ricardocanela)|
-|Gustavo Vieira Braz Gonçalves|[@gustavo2795](https://github.com/gustavo2795)|
+|Gustavo Vieira Braz Gonçalves|[@gustavo2795](https://github.com/gustavo2795)|gustavo.unb27@gmail.com|
 |Augusto Moreno Vilarins|[@augustovilarins](https://github.com/augustovilarins)|
 
 ## Equipe de MDS
