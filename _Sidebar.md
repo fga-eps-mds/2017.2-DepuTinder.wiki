@@ -6,6 +6,7 @@
 - [Como codeClimate nos auxilia?](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Como-o-codeClimate-nos-auxilia%3F)
 - [Cores](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Cores)
 - [Postmortem](https://github.com/fga-gpp-mds/2017.2-DepuTinder/wiki/Postmortem---release-2)
+- [Video sobre o Produto](https://www.youtube.com/watch?v=o4Iel8kApaI)
 
 # Release 2
 
