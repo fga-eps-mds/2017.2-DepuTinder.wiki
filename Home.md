@@ -19,7 +19,7 @@ Acesse nosso [canal](https://www.youtube.com/channel/UCYqe73Rp6Bp-HHNs2VfJWng) n
 |----|------|--------|
 |Amanda Emily Muniz de Menezes|[@AmandaMuniz](https://github.com/AmandaMuniz)|amanda.muniiz@outlook.com|
 |Byron Kamal Barreto Correa|[@byronkamal](https://github.com/byronkamal)|byronkamal14@gmail.com|
-|Calebe Rios de Sousa Mendes|[@CalebeRios](https://github.com/CalebeRios)|
+|Calebe Rios de Sousa Mendes|[@CalebeRios](https://github.com/CalebeRios)|calebersmendes@gmail.com|
 |Gustavo Soares Inácio|[@gustavosinacio](https://github.com/gustavosinacio)|gsinacio94@gmail.com|
 |Luciana Ribeiro Lins de Albuquerque|[@lucianaribeiro](https://github.com/lucianaribeiro)|albuquerqueluciana54@gmail.com|
 |Pedro Daniel Carvalho Matias|[@pdaniel37](https://github.com/pdaniel37)|
