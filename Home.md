@@ -18,7 +18,7 @@ Acesse nosso [canal](https://www.youtube.com/channel/UCYqe73Rp6Bp-HHNs2VfJWng) n
 |Nome|GitHub|Email
 |----|------|--------|
 |Amanda Emily Muniz de Menezes|[@AmandaMuniz](https://github.com/AmandaMuniz)|
-|Byron Kamal Barreto Correa|[@byronkamal](https://github.com/byronkamal)|
+|Byron Kamal Barreto Correa|[@byronkamal](https://github.com/byronkamal)|byronkamal14@gmail.com|
 |Calebe Rios de Sousa Mendes|[@CalebeRios](https://github.com/CalebeRios)|
 |Gustavo Soares Inácio|[@gustavosinacio](https://github.com/gustavosinacio)|
 |Luciana Ribeiro Lins de Albuquerque|[@lucianaribeiro](https://github.com/lucianaribeiro)|
