@@ -1,7 +1,8 @@
-2017.2-Grupo5
+# Bem vindo ao DepuTinder!
+DepuTinder é como chamamos esse projeto webApp que tem a missão de encontrar políticos que realmente representam os eleitores. Acesse nosso [canal de reuniões](https://www.youtube.com/channel/UCYqe73Rp6Bp-HHNs2VfJWng). Para saber mais assista nosso vídeo no link a seguir:
 
-Bem vindo ao MeRepresenta!
-Acesse nosso [canal](https://www.youtube.com/channel/UCYqe73Rp6Bp-HHNs2VfJWng) no youtube para acompanhar nossas reuniões online!
+* ### [Vídeo](https://www.youtube.com/watch?v=o4Iel8kApaI)
+
 
 ## Equipe de GPP
 
