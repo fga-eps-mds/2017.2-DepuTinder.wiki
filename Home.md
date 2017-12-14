@@ -9,7 +9,7 @@ DepuTinder é como chamamos esse projeto webApp que tem a missão de encontrar p
 |Nome|GitHub|Email
 |----|------|--------|
 |Julliana do Couto Almeida|[@Jullianaa](https://github.com/Jullianaa)|julliana.coutoalmeida@gmail.com|
-|Tulio Alves Coelho|[@tulioc](https://github.com/tulioc)|
+|Tulio Alves Coelho|[@tulioc](https://github.com/tulioc)|tulioopc@gmail.com|
 |Ricardo Lima Canela|[@ricardocanela](https://github.com/ricardocanela)|ricardolimacanela@gmail.com|
 |Gustavo Vieira Braz Gonçalves|[@gustavo2795](https://github.com/gustavo2795)|gustavo.unb27@gmail.com|
 |Augusto Moreno Vilarins|[@augustovilarins](https://github.com/augustovilarins)|
