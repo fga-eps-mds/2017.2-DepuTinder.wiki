@@ -8,8 +8,6 @@
 
 **Critério para pontuação:** Tamanho de camisa
 
-**Quantidades de histórias adicionadas:** 0
-
 ----
 
 ## Sumário
