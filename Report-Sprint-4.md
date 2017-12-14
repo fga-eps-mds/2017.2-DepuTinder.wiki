@@ -18,7 +18,7 @@ Indicadores Utilizados:
 ----
 
 ## 1.1. Burndown
-![Imgur](https://i.imgur.com/CgBkUvm.png)
+![Imgur](https://i.imgur.com/WfgxPbM.png)
 
 ## 1.2. Velocity
 ![Imgur](https://i.imgur.com/YFQ1mxp.png)
