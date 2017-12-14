@@ -40,6 +40,10 @@ Alguns dados serão omitidos nesse report, pois são dados pessoais e a ideia n�
 * Qualidade do código de acordo com o  CodeClimate: **4.0 GPA**
 * Quantidade de issues registrados no CodeClimate: **15 issues**
 
+## Burndown
+
+![Burndown1](https://i.imgur.com/eneZjBg.png)
+
 ## Velocity
 
 ![Velocity1](https://i.imgur.com/vlHdRdP.png)
