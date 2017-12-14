@@ -1,8 +1,8 @@
 **Número da Sprint:** 2
 
-**Data de Início:** 21/10/2017
+**Data de Início:** 13/10/2017
 
-**Data de Término:** 27/10/2017
+**Data de Término:** 20/10/2017
 
 **Duração:** Uma semana
 
