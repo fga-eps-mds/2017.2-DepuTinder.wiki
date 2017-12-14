@@ -7,7 +7,7 @@
 |5	|[User SignIn](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/42)	  |5      |
 |6	|[Edit Account](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/40)	  |8      |
 |7	|[Remove Account](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/46)	  |5      |
-|8	|[Elaborate Questionnaire](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/44)|21     |
+|8	|[Elaborate Questionnaire](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/44)| 13   |
 |9	|[Access Ranking](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/64)	  |8      |
 |10	|[Access Preposition](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/41) |3      |
 |11	|[Access Voting Data](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/45) |3      |
@@ -17,4 +17,4 @@
 |15	|[Generate Ranking](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/49)   |8      |
 |16	|[Fetch Parlamentary Data](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/50)|8      |
 |17	|[Elaborate Question](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/51) |8      |
-|18	|[Create User](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/60)	  |3      |
+|18	|[Create User](https://github.com/fga-gpp-mds/2017.2-DepuTinder/issues/60)	  |5      |
